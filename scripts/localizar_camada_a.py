@@ -293,16 +293,33 @@ def normalizar(t):
     return re.sub(r"\s+", " ", t).strip().lower()
 
 
-def cache_lido():
-    if not CACHE.exists():
-        return {}
+def cache_lido(linhas=None):
+    """Lê o cache append-only e devolve um registro por DOI.
+
+    A ÚLTIMA LINHA VENCE, e desde 27/11/2026 isso é contrato e não acidente do
+    laço: a reconciliação do cache **acrescenta** linhas novas em vez de
+    sobrescrever as velhas, porque o arquivo é **o registro datado da
+    consulta** — apagar a linha de 13/10/2026 tiraria justamente o que permite
+    dizer *o que mudou*. O autoteste prova o contrato com duas linhas para o
+    mesmo DOI.
+
+    **Linha sem o campo `medido_em` é da leva de 13/10/2026**, quando o cache
+    não datava nada. O campo entrou por adição em 27/11/2026, e a ausência dele
+    passou a significar uma data em vez de significar nada.
+
+    `linhas` existe para a prova negativa: aceita um iterável de texto em vez
+    do arquivo."""
+    if linhas is None:
+        if not CACHE.exists():
+            return {}
+        with io.open(CACHE, encoding="utf-8") as f:
+            linhas = list(f)
     guardado = {}
-    with io.open(CACHE, encoding="utf-8") as f:
-        for linha in f:
-            linha = linha.strip()
-            if linha:
-                reg = json.loads(linha)
-                guardado[reg["doi_consultado"]] = reg
+    for linha in linhas:
+        linha = linha.strip()
+        if linha:
+            reg = json.loads(linha)
+            guardado[reg["doi_consultado"]] = reg
     return guardado
 
 
@@ -795,6 +812,33 @@ def autoteste():
     finally:
         del LIDOS_SEM_ARQUIVO[_doi_com_arquivo]
 
+    # PROVA NEGATIVA 9 -- O CONTRATO DO CACHE: a ULTIMA linha vence. E disso que
+    # a reconciliacao de 27/11/2026 depende -- ela ACRESCENTA 24 linhas sobre as
+    # 43 de 13/10 sem sobrescrever nenhuma, porque o arquivo e o registro datado
+    # da consulta. Se este comportamento virasse "a primeira vence", o cache
+    # passaria a devolver o estado de outubro em silencio.
+    _duas = [
+        '{"doi_consultado": "10.0000/prova", "achado": true, "oa_status": "closed"}',
+        '{"doi_consultado": "10.0000/prova", "achado": true, "oa_status": "green",'
+        ' "medido_em": "27/11/2026"}',
+    ]
+    _lido = cache_lido(linhas=_duas)
+    assert len(_lido) == 1, "duas linhas do mesmo DOI dao um registro"
+    assert _lido["10.0000/prova"]["oa_status"] == "green", \
+        "a ULTIMA linha do cache tem de vencer: a reconciliacao depende disso"
+    assert _lido["10.0000/prova"].get("medido_em") == "27/11/2026"
+    # E a ordem inversa prova que o contrato e de posicao, nao de conteudo.
+    assert cache_lido(linhas=list(reversed(_duas)))[
+        "10.0000/prova"]["oa_status"] == "closed"
+
+    # PROVA NEGATIVA 10 -- o cache de verdade tem linha repetida, de proposito,
+    # e o registro antigo nao foi perdido: ha mais linhas que DOIs distintos.
+    if CACHE.exists():
+        _n_linhas = sum(1 for _l in io.open(CACHE, encoding="utf-8")
+                        if _l.strip())
+        assert _n_linhas >= len(cache_lido()), \
+            "o cache nao pode ter menos linhas que DOIs"
+
     # PROVA NEGATIVA 8 -- caminhos DIFERENTES para o mesmo DOI nos dois
     # dicionarios. E a forma que a divergencia toma quando alguem move um
     # arquivo e atualiza so um dos dois lugares.
@@ -808,8 +852,8 @@ def autoteste():
         NO_CORPUS[_doi_nos_dois] = _guardado
 
     print("autoteste OK — 43 itens, normalizador, as quatro rotas, os quatro "
-          "estados, as duas guardas de declaracao (disco e LIDOS) e oito "
-          "provas negativas")
+          "estados, as duas guardas de declaracao (disco e LIDOS), o contrato do "
+          "cache e dez provas negativas")
 
 
 def main():

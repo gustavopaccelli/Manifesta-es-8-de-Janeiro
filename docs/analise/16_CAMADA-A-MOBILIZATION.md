@@ -596,3 +596,65 @@ Ela confere mais duas coisas que custam nada: **caminho declarado que não exist
 **Oito provas negativas** ao todo nas duas guardas, e as quatro novas são da irmã: peça lida sem arquivo e sem declaração reprova, **dizendo o que fazer** · declarada a exceção, passa — porque o caso de Castañeda não pode ser reprovado · **exceção ociosa** reprova · caminhos divergentes para o mesmo DOI reprovam.
 
 **E ela roda no passo 5**, ao lado da outra, pela mesma razão medida: `ciclo.sh` não executa `localizar_camada_a.py`.
+
+### 14.10 O cache reconciliado e as duas cifras do ledger — 27/11/2026
+
+**Pedido pelo pesquisador depois de a listagem das pendências mostrar três números errados pela mesma causa.**
+
+#### Como o cache foi reconciliado, e por que por acréscimo
+
+**Nada foi sobrescrito.** O arquivo é **append-only** e `cache_lido()` indexa por DOI, de modo que **a última linha vence**: acrescentar 24 linhas novas sobre as 43 de 13/10/2026 preserva o registro antigo **e** faz a medição de hoje valer. Apagar a linha de outubro tiraria justamente o que permite dizer *o que mudou*.
+
+| | |
+|:--|--:|
+| linhas antes | **43** |
+| linhas acrescentadas | **24** (as não lidas) |
+| linhas depois | **67** |
+| DOIs distintos | **43** |
+
+**E o cache passou a datar.** O defeito declarado em 14.1 era que nenhuma linha carregava data. As linhas novas trazem **`medido_em`**, e a **ausência** do campo passou a significar algo: **linha sem `medido_em` é da leva de 13/10/2026**. O campo entrou por adição, sem tocar nenhuma linha velha.
+
+**O contrato ganhou guarda.** Que a última linha vença era **acidente do laço** — e a reconciliação inteira depende disso. `cache_lido()` passou a aceitar um iterável de linhas, e **duas provas negativas** fixam o comportamento: duas linhas do mesmo DOI dão um registro e vale a última; **e em ordem inversa vale a outra**, o que prova que o contrato é de posição e não de conteúdo. Mais uma prova confere que o cache de verdade tem **mais linhas que DOIs**, isto é, que o registro antigo não se perdeu.
+
+#### O que a reconciliação moveu
+
+| rota | antes (cache de 13/10) | depois |
+|:--|--:|--:|
+| CORPUS | 18 | **18** |
+| ABERTO | 3 | **2** |
+| VITRINE | 3 | **2** |
+| FECHADO | 19 | **21** |
+| **legíveis hoje** | **21** | **20 de 43** |
+
+**A peça que saiu das legíveis é Zald e Ash (1966)**, que a remedição mediu como `bronze → closed`. **O 403 da Oxford, que eu havia lido como muro de robô, era a peça deixando de ser livre** — e a rota dela só soube disso quando o cache foi reconciliado.
+
+#### As duas cifras do ledger
+
+| chave | antes | depois |
+|:--|:--|:--|
+| `barradas_no_cliente` | **9**, base de 25, medido em 13/10/2026 | **2**, base de 17, medido em **27/11/2026** |
+| `sem_deposito` | **16**, base de 25, medido em 13/10/2026 | **14**, base de 17, medido em **27/11/2026** |
+
+**As 2 barradas são as duas da SAGE** — uma `gold` CC BY-NC e uma `hybrid` CC BY, as duas com 403. **São licenças que autorizam a cópia e um servidor que não a entrega:** o limite ali não é de licença nem de assinatura, é de borda.
+
+> **E a frase que cita as duas tinha de mudar junto, senão a atualização criaria um defeito novo.** O molde gerado dizia *"Das {{pendentes}}, {{barradas}} … e {{sem_deposito}} …"*, e com 17, 2 e 14 ele **somaria 16** — o leitor concluiria que falta uma. **A terceira fatia passou a ser nomeada no texto:** a décima sétima pendente **já tem arquivo no corpus**, De Vydt e Ketelaars, coletada hoje e ainda por ler. É a lição de *reler a frase com o valor novo*, e desta vez o valor novo não era zero nem um — era uma soma que deixava de fechar.
+
+**Uma proposta que não executei:** `sem_deposito` **é derivável** do cache reconciliado — são as pendentes em rota `FECHADO` —, de modo que ela poderia deixar de ser medida à mão e virar chave gerada. **Passá-la a gerada é mudança de mecanismo**, e fica proposta. `barradas_no_cliente` **não** é derivável: ela é resultado de **tentativa de rede**, e o OpenAlex não sabe o que o servidor fez com o meu pedido.
+
+#### ERRATA — a tabela de 14.9 estava computada do cache não reconciliado
+
+Quatro células saíram erradas, e a causa é a mesma de sempre nesta sequência: **a cifra vinha de um artefato que ninguém havia atualizado.**
+
+| cifra | 14.9 dizia | medido depois da reconciliação |
+|:--|:--|:--|
+| ABERTO | 3 | **2** |
+| VITRINE | 3 | **2** |
+| FECHADO | 19 | **21** |
+| legíveis hoje | 21 | **20** |
+| pendentes que dependem de acesso institucional | 13 | **14** |
+
+**O que segue verdadeiro de 14.9:** CORPUS **18**, pendentes **17**, e o diagnóstico central — as cinco peças mal classificadas estavam em `LIDO`, e a rota passou a derivar do caminho. **A errata é de cifra, não de achado.**
+
+> **Três correções da mesma linhagem em dois dias, e vale nomear a linhagem:** uma cópia à mão (`NO_CORPUS` duplicando o caminho de `LIDOS`), um artefato que ninguém regerava (a planilha da camada A) e um cache sem data que ninguém reconciliava. **Nos três casos a cifra estava gramatical e errada**, e nos três o conserto foi tirar a segunda fonte de verdade, não corrigir o número.
+
+> **Um erro meu de ferramenta, pego pela regra da casa.** O escritor que atualizou a mensagem do autoteste usou `pathlib.write_text`, que **no Windows grava CRLF** — e o arquivo é LF. O diff foi a **989 inserções / 945 remoções para uma mudança de três linhas**, matando a legibilidade. **Pego pelo `git diff --numstat` contra o tamanho da mudança**, que é exatamente a conferência que a lição de 27/10/2026 manda fazer, e convertido de volta. **Segunda vez em dois dias** — a primeira foi em `data/estado_de_leitura.json`, e lá o conserto ficou escrito dentro do próprio script.

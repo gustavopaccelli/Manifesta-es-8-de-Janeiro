@@ -550,3 +550,49 @@ Eu nomeei o arquivo obtido como `vanlaer-2020-...`. **A autoria é De Vydt e Ket
 > **E ela roda no passo 5 do ciclo, não no autoteste do próprio script.** `scripts/ciclo.sh` **não executa `localizar_camada_a.py`** — medido. `gerar_ordem_de_ataque.py` o **importa** para medir a camada A, e é lá que a conferência alcança toda execução. **Guarda que vive num autoteste que o ciclo não chama é função morta, e função morta é pior que guarda nenhuma** — a lição de 29/10/2026, quando `confere_esquema` foi escrita e nunca chamada.
 
 **Provado de fato, e não só no autoteste:** injetei um arquivo em `Fontes/05_Bibliografia-teorica/`, rodei o passo 5 e ele saiu com **código 1**, dizendo `APARECEU: PROVA-NEGATIVA-DA-GUARDA_2099.pdf` e fazendo a pergunta. Removido o arquivo, o passo volta a `autoteste OK`.
+
+### 14.9 A guarda irmã, de `LIDOS` — e ela achou um defeito que corrige esta própria seção
+
+**Pedida pelo pesquisador em 27/11/2026.** A guarda de 14.8 vigia o **disco**; esta vigia a **declaração**: peça declarada LIDA cujo arquivo não está no corpus.
+
+**Ela não pode ser simétrica, e isso está escrito no próprio `LIDOS`:** `LIDO` sem arquivo é **caso legítimo** aqui — a peça de Castañeda foi lida **on-line**, e leitura on-line não ancora página, porque `conferir_paginas.py` abre o PDF do corpus. Uma guarda que reprovasse toda peça lida sem arquivo reprovaria o caso certo.
+
+**Então ela não decide — exige que o desvio seja declarado.** É o desenho da checagem 9: a máquina não distingue *"li on-line de propósito"* de *"esqueci de pôr o arquivo"*, e por isso pede que a primeira seja escrita em `LIDOS_SEM_ARQUIVO`, com a razão. **O que ela reprova é o silêncio.** A lista nasce **vazia, por medição** — as 16 peças lidas declaram caminho e os 16 arquivos existem —, e o autoteste prova que está vazia por medição e não por esquecimento.
+
+Ela confere mais duas coisas que custam nada: **caminho declarado que não existe**, e **caminhos diferentes para o mesmo DOI** em `NO_CORPUS` e `LIDOS` — a forma que a divergência toma quando alguém move um arquivo e atualiza um dos dois lugares. E vigia a **exceção ociosa**, pela lição de 27/10: exceção declarada para peça que já tem arquivo reprova.
+
+#### O defeito que a medição dela encontrou, e ele estava vivo
+
+**Cinco peças tinham arquivo em `Fontes/`, os cinco arquivos existiam, e o script as classificava como ABERTO (3) e VITRINE (2)** — porque faltavam em `NO_CORPUS`, que era o único lugar de onde `rota()` tirava CORPUS. São Collier (2011), Mayntz (2004), González-Bailón *et al.* (2011), Castañeda e Jenks (2023) e Chen, Lukito e Koo (2023).
+
+**O comentário de `NO_CORPUS` já declarava a regra desde que ele nasceu** — *"declarar CORPUS aqui diz o que é verdade hoje: o arquivo está em `Fontes/`"*. **As cinco eram omissão, não desenho.**
+
+**O conserto é derivar, não pedir uma segunda declaração à mão:** `rota()` passou a chamar `arquivo_declarado()`, que olha `NO_CORPUS` **e** o caminho que `LIDOS` carrega, e confere que o arquivo existe. **Peça com arquivo no corpus é CORPUS porque o arquivo está lá, e não porque alguém lembrou de escrevê-la em dois dicionários.**
+
+#### ERRATA — as cifras que esta seção publicou hoje estavam subdeclaradas
+
+**A tabela de 14.2 e os números de 14.7 saíram do gerador defeituoso, e ficam corrigidos aqui.** O cruzamento verdadeiro, medido depois do conserto:
+
+| | CORPUS | ABERTO | VITRINE | FECHADO |
+|:--|--:|--:|--:|--:|
+| LIDO | **16** | — | — | — |
+| FICHA | — | 2 | 1 | 4 |
+| **PENDENTE** | **1** | 1 | 2 | **13** |
+| IMPEDIDO | 1 | — | — | 2 |
+
+| cifra | o que a seção dizia | medido |
+|:--|:--|:--|
+| CORPUS | 12 → 13 | **18** |
+| ABERTO | 6 | **3** |
+| VITRINE | 5 | **3** |
+| FECHADO | 20 → 19 | **19** |
+| **legíveis hoje** | **18 → 19** | **21 de 43** |
+| pendentes que dependem de acesso institucional | 14 | **13** |
+
+**O que NÃO muda:** os pendentes seguem **17**, e a frase de 14.2 — *"dos 17 pendentes, exatamente um estava em rota aberta"* — segue verdadeira, porque as cinco peças mal classificadas estavam todas em `LIDO`, não em `PENDENTE`. **A única pendente que mudou de rota foi a que entrou hoje**, De Vydt e Ketelaars, que passou a `CORPUS` por ter arquivo e segue `PENDENTE` por não ter sido lida — e é ela que tira uma das 14 fechadas.
+
+> **A lição, e é a terceira da mesma família num dia: a cifra errada vinha de uma segunda declaração à mão.** `NO_CORPUS` duplicava um fato que `LIDOS` já carregava — o caminho do arquivo —, e as duas cópias divergiram em cinco peças sem que nada reprovasse. **O conserto não foi acrescentar as cinco: foi fazer a rota derivar do caminho**, de modo que a divergência não tenha mais onde morar.
+
+**Oito provas negativas** ao todo nas duas guardas, e as quatro novas são da irmã: peça lida sem arquivo e sem declaração reprova, **dizendo o que fazer** · declarada a exceção, passa — porque o caso de Castañeda não pode ser reprovado · **exceção ociosa** reprova · caminhos divergentes para o mesmo DOI reprovam.
+
+**E ela roda no passo 5**, ao lado da outra, pela mesma razão medida: `ciclo.sh` não executa `localizar_camada_a.py`.

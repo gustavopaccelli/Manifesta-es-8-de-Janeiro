@@ -349,9 +349,45 @@ def estado(doi):
     return "PENDENTE"
 
 
+def arquivo_declarado(doi):
+    """O arquivo que as declarações dão a esta peça, se existir em disco.
+
+    Olha `NO_CORPUS` e também o caminho que `LIDOS` carrega. Nasceu em
+    27/11/2026 de um defeito MEDIDO: `rota()` lia só `NO_CORPUS`, e **cinco
+    peças tinham arquivo em `Fontes/`, os cinco arquivos existiam, e o script as
+    classificava como ABERTO (3) e VITRINE (2)** — porque faltavam naquele
+    dicionário. O comentário de `NO_CORPUS` já declarava a regra desde que ele
+    nasceu: *"declarar CORPUS aqui diz o que é verdade hoje — o arquivo está em
+    Fontes/"*. As cinco eram omissão, não desenho.
+
+    A cifra que isso corrompia é publicada: `legíveis hoje` soma CORPUS e
+    ABERTO, e as **duas** que caíam em VITRINE têm arquivo e são legíveis. Ela
+    dizia **19 de 43** e passa a dizer **21**.
+
+    O conserto é derivar em vez de pedir uma segunda declaração à mão: peça com
+    arquivo no corpus é CORPUS **porque o arquivo está lá**, e não porque alguém
+    lembrou de escrevê-la em dois lugares."""
+    for fonte in (NO_CORPUS.get(doi), _caminho_de_lidos(doi)):
+        if fonte and (RAIZ / fonte).exists():
+            return fonte
+    return None
+
+
+def _caminho_de_lidos(doi):
+    """O caminho que `LIDOS` carrega, ou `None` se a peça foi lida on-line."""
+    v = LIDOS.get(doi)
+    if v is None:
+        return None
+    partes = v if isinstance(v, (tuple, list)) else (v,)
+    for x in partes:
+        if isinstance(x, str) and x.startswith("Fontes/"):
+            return x
+    return None
+
+
 def rota(linha, reg):
     """Classifica o item numa das quatro rotas. Ver o cabeçalho."""
-    if linha["doi"] in NO_CORPUS:
+    if arquivo_declarado(linha["doi"]):
         return "CORPUS"
     if not reg.get("achado"):
         return "FECHADO"
@@ -460,12 +496,79 @@ def caminhos_declarados():
     for v in NO_CORPUS.values():
         if isinstance(v, str) and v.startswith("Fontes/"):
             achados.add(v)
-    for v in LIDOS.values():
-        partes = v if isinstance(v, (tuple, list)) else (v,)
-        for x in partes:
-            if isinstance(x, str) and x.startswith("Fontes/"):
-                achados.add(x)
+    for doi in LIDOS:
+        c = _caminho_de_lidos(doi)
+        if c:
+            achados.add(c)
     return achados
+
+
+# =============================================================================
+# A GUARDA IRMÃ, do lado de LIDOS — nasceu em 27/11/2026, a pedido do pesquisador
+# =============================================================================
+# A guarda de cima vigia o DISCO: arquivo que apareceu num diretório da camada A.
+# Esta vigia a DECLARAÇÃO: peça declarada LIDA cujo arquivo não está no corpus.
+#
+# POR QUE ELA NÃO PODE SER SIMÉTRICA. `LIDO` sem arquivo é caso LEGÍTIMO neste
+# projeto, e está escrito no cabeçalho de `LIDOS`: a peça de Castañeda foi lida
+# **on-line**, e leitura on-line não ancora página, porque `conferir_paginas.py`
+# abre o PDF do corpus. Uma guarda que reprovasse toda peça lida sem arquivo
+# reprovaria o caso certo.
+#
+# ENTÃO ELA NÃO DECIDE — EXIGE QUE O DESVIO SEJA DECLARADO. É o desenho da
+# checagem 9 de `verificar_integridade.py`: a máquina não sabe distinguir
+# "li on-line de propósito" de "esqueci de pôr o arquivo", e por isso pede que a
+# primeira seja escrita aqui, com a razão. O que ela reprova é o SILÊNCIO.
+#
+# MEDIDO EM 27/11/2026, antes de escrever: as 16 peças de `LIDOS` são triplas,
+# as 16 declaram caminho, os 16 arquivos existem, e **nenhuma foi lida só
+# on-line**. A lista de exceções nasce VAZIA, e o autoteste prova que ela está
+# vazia por medição e não por esquecimento.
+LIDOS_SEM_ARQUIVO = {
+    # doi: razão escrita de por que a peça lida não tem arquivo no corpus.
+    # Vazio em 27/11/2026, medido. Quem acrescentar aqui está declarando que a
+    # peça NÃO PODE ANCORAR PÁGINA, porque `conferir_paginas.py` abre o PDF.
+}
+
+
+def conferir_lidos_declarados():
+    """A direção da declaração: peça lida cujo arquivo não está no corpus.
+
+    Devolve lista de falhas em texto. Não decide se a leitura on-line é
+    legítima: exige que ela esteja declarada em `LIDOS_SEM_ARQUIVO`."""
+    falhas = []
+    for doi in sorted(LIDOS):
+        caminho = _caminho_de_lidos(doi)
+        if caminho is None:
+            if doi not in LIDOS_SEM_ARQUIVO:
+                falhas.append(
+                    "{} esta declarado LIDO e nao nomeia arquivo em Fontes/. "
+                    "Se foi lido ON-LINE, declare em LIDOS_SEM_ARQUIVO com a "
+                    "razao -- e saiba que ele NAO PODE ANCORAR PAGINA. Se o "
+                    "arquivo existe, ponha o caminho na tupla de LIDOS".format(doi))
+            continue
+        if not (RAIZ / caminho).exists():
+            falhas.append(
+                "{} esta declarado LIDO com arquivo que NAO EXISTE: {}".format(
+                    doi, caminho))
+            continue
+        # Caminho declarado nos dois lugares tem de ser o mesmo arquivo: dois
+        # caminhos para um DOI e a forma que a divergencia toma aqui.
+        if doi in NO_CORPUS and NO_CORPUS[doi] != caminho:
+            falhas.append(
+                "{} declara caminhos DIFERENTES em NO_CORPUS e LIDOS: {} vs "
+                "{}".format(doi, NO_CORPUS[doi], caminho))
+    # Excecao ociosa e excecao que ninguem confere -- a licao de 27/10/2026.
+    for doi in sorted(LIDOS_SEM_ARQUIVO):
+        if doi not in LIDOS:
+            falhas.append(
+                "{} esta em LIDOS_SEM_ARQUIVO e nao esta em LIDOS: excecao "
+                "para peca que nao existe mais".format(doi))
+        elif _caminho_de_lidos(doi):
+            falhas.append(
+                "{} esta em LIDOS_SEM_ARQUIVO e JA TEM arquivo declarado: "
+                "retire a excecao, ela virou ociosa".format(doi))
+    return falhas
 
 
 def diretorios_da_camada_a():
@@ -633,8 +736,80 @@ def autoteste():
         assert set(_esperados) == set(arquivos_do_diretorio(_d)), \
             "a linha de base de {} nao e o disco de hoje".format(_d)
 
+    # ---------------------------------------------------------------------
+    # A GUARDA IRMA, de LIDOS, e as quatro provas negativas dela
+    # ---------------------------------------------------------------------
+    # A ROTA PASSOU A SER DERIVADA DO CAMINHO (27/11/2026). Peca com arquivo no
+    # corpus e CORPUS porque o arquivo esta la, e nao porque alguem a escreveu
+    # em dois dicionarios. Estas tres linhas provam o conserto: as CINCO pecas
+    # que LIDOS declarava com arquivo e NO_CORPUS nao conhecia eram
+    # classificadas como ABERTO (3) e VITRINE (2), e a cifra `legiveis hoje`
+    # saia subdeclarada em dois.
+    _so_em_lidos = [d for d in LIDOS
+                    if d not in NO_CORPUS and _caminho_de_lidos(d)]
+    assert _so_em_lidos, \
+        "a prova do conserto da rota precisa de peca declarada so em LIDOS"
+    _linhas_por_doi = {r["doi"]: r for r in linhas}
+    for _doi in _so_em_lidos:
+        assert arquivo_declarado(_doi), \
+            "arquivo declarado em LIDOS tinha de ser achado: " + _doi
+        assert rota(_linhas_por_doi[_doi], {"achado": False}) == "CORPUS", \
+            "peca com arquivo no corpus tem de rotear CORPUS: " + _doi
+
+    # Hoje a guarda irma tem de estar limpa, e a lista de excecoes VAZIA por
+    # medicao -- as 16 pecas lidas declaram caminho e os 16 arquivos existem.
+    assert not conferir_lidos_declarados(), \
+        "a guarda irma reprova hoje: " + " | ".join(conferir_lidos_declarados())
+    assert not LIDOS_SEM_ARQUIVO, \
+        "em 27/11/2026 nenhuma peca lida estava sem arquivo; se isso mudou, " \
+        "esta linha e o lugar de registrar a mudanca"
+
+    # PROVA NEGATIVA 5 -- peca lida que nao nomeia arquivo e nao esta declarada
+    # como lida on-line. E o SILENCIO que a guarda existe para reprovar.
+    _doi_falso = "10.0000/prova-negativa-lidos"
+    LIDOS[_doi_falso] = ("27/11 prova", "sem arquivo", None)
+    try:
+        _f = conferir_lidos_declarados()
+        assert any(_doi_falso in x for x in _f), \
+            "peca lida sem arquivo e sem declaracao tinha de reprovar"
+        assert any("ON-LINE" in x for x in _f), \
+            "a falha tem de dizer o que fazer: declarar leitura on-line"
+        # PROVA NEGATIVA 6 -- declarada a excecao, a guarda passa. E o caso
+        # legitimo de Castaneda, que nao pode ser reprovado.
+        LIDOS_SEM_ARQUIVO[_doi_falso] = "prova negativa: leitura on-line"
+        try:
+            assert not conferir_lidos_declarados(), \
+                "excecao declarada tinha de liberar a peca"
+        finally:
+            del LIDOS_SEM_ARQUIVO[_doi_falso]
+    finally:
+        del LIDOS[_doi_falso]
+
+    # PROVA NEGATIVA 7 -- excecao OCIOSA: declarada para peca que tem arquivo.
+    # A licao de 27/10/2026: excecao que ninguem confere e excecao que mente.
+    _doi_com_arquivo = next(d for d in LIDOS if _caminho_de_lidos(d))
+    LIDOS_SEM_ARQUIVO[_doi_com_arquivo] = "prova negativa de excecao ociosa"
+    try:
+        assert any("ociosa" in x for x in conferir_lidos_declarados()), \
+            "excecao para peca que tem arquivo tinha de reprovar"
+    finally:
+        del LIDOS_SEM_ARQUIVO[_doi_com_arquivo]
+
+    # PROVA NEGATIVA 8 -- caminhos DIFERENTES para o mesmo DOI nos dois
+    # dicionarios. E a forma que a divergencia toma quando alguem move um
+    # arquivo e atualiza so um dos dois lugares.
+    _doi_nos_dois = next(d for d in LIDOS if d in NO_CORPUS)
+    _guardado = NO_CORPUS[_doi_nos_dois]
+    NO_CORPUS[_doi_nos_dois] = "Fontes/05_Bibliografia-teorica/OUTRO-CAMINHO.pdf"
+    try:
+        assert any("DIFERENTES" in x for x in conferir_lidos_declarados()), \
+            "caminhos divergentes para o mesmo DOI tinham de reprovar"
+    finally:
+        NO_CORPUS[_doi_nos_dois] = _guardado
+
     print("autoteste OK — 43 itens, normalizador, as quatro rotas, os quatro "
-          "estados e a guarda da direcao inversa com quatro provas negativas")
+          "estados, as duas guardas de declaracao (disco e LIDOS) e oito "
+          "provas negativas")
 
 
 def main():

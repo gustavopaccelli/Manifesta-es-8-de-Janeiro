@@ -154,6 +154,15 @@ def medir_camada_a():
         "a camada A tem arquivo em Fontes/ que as declaracoes nao conhecem:\n  "
         + "\n  ".join(_falhas_camada_a))
 
+    # A GUARDA IRMA, do lado da declaracao: peca declarada LIDA cujo arquivo
+    # nao esta no corpus. Ela nao decide se a leitura on-line foi legitima --
+    # exige que esteja declarada em `LIDOS_SEM_ARQUIVO`, com a razao. Roda aqui
+    # pela mesma razao da outra: `ciclo.sh` nao executa aquele script.
+    _falhas_lidos = camada_a.conferir_lidos_declarados()
+    assert not _falhas_lidos, (
+        "a camada A declara leitura que o corpus nao sustenta:\n  "
+        + "\n  ".join(_falhas_lidos))
+
     linhas = camada_a.carregar()
     por_estado = {}
     for r in linhas:

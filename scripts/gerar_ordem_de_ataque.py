@@ -141,6 +141,19 @@ def medir_camada_a():
     dois códigos diferentes é como a cifra errada entra."""
     import localizar_camada_a as camada_a
 
+    # A GUARDA DA DIRECAO INVERSA RODA AQUI, e nao no autoteste do outro
+    # script, por uma razao medida em 27/11/2026: `scripts/ciclo.sh` NAO
+    # executa `localizar_camada_a.py`. Guarda que vive num autoteste que o
+    # ciclo nao chama e funcao morta -- e funcao morta e pior que guarda
+    # nenhuma, pela licao de 29/10/2026. Este gerador e o passo 5 do ciclo e
+    # importa aquele modulo, entao e aqui que a conferencia alcanca toda
+    # execucao. O autoteste de la guarda as provas negativas; esta linha e a
+    # que reprova de fato.
+    _falhas_camada_a = camada_a.conferir_corpus_declarado()
+    assert not _falhas_camada_a, (
+        "a camada A tem arquivo em Fontes/ que as declaracoes nao conhecem:\n  "
+        + "\n  ".join(_falhas_camada_a))
+
     linhas = camada_a.carregar()
     por_estado = {}
     for r in linhas:

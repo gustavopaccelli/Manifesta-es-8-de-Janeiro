@@ -531,3 +531,22 @@ Eu nomeei o arquivo obtido como `vanlaer-2020-...`. **A autoria é De Vydt e Ket
 > **E a entrada revelou um defeito do próprio gerador, que fica escrito ao lado do conserto.** `NO_CORPUS` e `LIDOS` são **dicionários escritos à mão dentro de `localizar_camada_a.py`**, com chave de DOI: **o script não varre `Fontes/`**. Por alguns minutos o arquivo estava no corpus, o manifesto o contava, a linha de base havia se movido — **e a camada A seguia dizendo `FECHADO`**. O autoteste confere que todo caminho declarado **existe** e que o DOI **pertence** à camada A; **não confere o inverso** — que arquivo presente em `Fontes/` e pertencente à camada A esteja declarado aqui. **É a forma de sempre: lista à mão dentro de gerador parece gerada.** O conserto da direção que falta é desenho, e não o executei.
 
 **O que resta da tarefa 17, com data de hoje:** **14 dependem de acesso institucional**, **2 são vitrine**, e **uma — Cammaerts — depende de pedir o arquivo**, porque o depósito dela não tem texto.
+
+### 14.8 A guarda da direção inversa, escrita em 27/11/2026
+
+**Ela foi pedida pelo pesquisador no mesmo dia em que a falta apareceu.** Está em `scripts/localizar_camada_a.py`, e o que ela confere é o que faltava: **arquivo presente num diretório da camada A e peça não declarada**.
+
+**O que ela NÃO faz, e a razão está medida.** Não existe derivação sólida de *"este arquivo de `Fontes/` é peça da camada A"*: o nome do arquivo não traz DOI, e **o manifesto não serve** — medido, **1 das 90 linhas** de `MANIFESTO-CORPUS.csv` contém DOI, porque a coluna `procedencia` carrega a **origem** e não a nota com a referência. Uma guarda que afirmasse saber qual arquivo é da camada A estaria **inventando o predicado**.
+
+**Então ela é do tipo que esta casa já usa: linha de base que reprova.** Vigia os diretórios onde a camada A de fato aterra — `Fontes/05_Bibliografia-teorica` e `Fontes/15_Comparado-6-de-janeiro` —, **derivados das próprias declarações e não digitados**, e a mensagem de falha faz a pergunta que passou: *este arquivo é peça da camada A?*
+
+**Duas decisões de desenho, as duas por medição:**
+
+1. **O buraco do diretório novo está fechado.** O autoteste exige que o conjunto de diretórios **derivado** das declarações seja exatamente o conjunto vigiado. Peça declarada num diretório que a base não vigia **derruba o ciclo** até a base incluí-lo — a vigilância não pode ficar atrás das declarações.
+2. **A base carrega identidade, não contagem — e isso veio de um defeito da primeira versão, no mesmo dia.** Com contagem, a mensagem não conseguia **nomear** o arquivo novo: listava os onze arquivos do diretório que as declarações não nomeiam — as oito sínteses `.docx`, os dois livros de método e o injetado — e o novo ficava no meio do ruído. Com a lista, a falha diz o que **apareceu** e o que **saiu**, **a contagem passa a ser derivada** dela, e o limite que eu havia declarado desaparece: **troca de arquivo com a contagem intacta também reprova.**
+
+**Quatro provas negativas**, e a quarta é de desenho: arquivo novo reprova e a falha o nomeia · arquivo a menos reprova · **troca com contagem intacta reprova** · e a base tem de ser o disco de hoje, sem nome repetido.
+
+> **E ela roda no passo 5 do ciclo, não no autoteste do próprio script.** `scripts/ciclo.sh` **não executa `localizar_camada_a.py`** — medido. `gerar_ordem_de_ataque.py` o **importa** para medir a camada A, e é lá que a conferência alcança toda execução. **Guarda que vive num autoteste que o ciclo não chama é função morta, e função morta é pior que guarda nenhuma** — a lição de 29/10/2026, quando `confere_esquema` foi escrita e nunca chamada.
+
+**Provado de fato, e não só no autoteste:** injetei um arquivo em `Fontes/05_Bibliografia-teorica/`, rodei o passo 5 e ele saiu com **código 1**, dizendo `APARECEU: PROVA-NEGATIVA-DA-GUARDA_2099.pdf` e fazendo a pergunta. Removido o arquivo, o passo volta a `autoteste OK`.

@@ -367,6 +367,167 @@ def carregar():
         return [r for r in csv.DictReader(f) if r["camada"] == "A"]
 
 
+# =============================================================================
+# A GUARDA DA DIREÇÃO INVERSA — nasceu em 27/11/2026
+# =============================================================================
+# O QUE ACONTECEU, e é por isso que ela existe. Em 27/11/2026 uma peça da camada
+# A entrou no corpus — DE VYDT e KETELAARS (2020), achada numa remedição de
+# acesso. O arquivo foi para `Fontes/05_Bibliografia-teorica/`, o manifesto o
+# contou, a linha de base do corpus se moveu, o ciclo fechou verde — e este
+# script seguiu classificando a peça como `FECHADO`, porque `NO_CORPUS` é
+# dicionário escrito à mão e o script NÃO VARRE `Fontes/`.
+#
+# As guardas que já existiam vão numa direção só: o `autoteste` confere que todo
+# caminho DECLARADO existe em disco, e que todo DOI declarado PERTENCE à camada
+# A. Nenhuma conferia o inverso — arquivo presente e peça não declarada. Lista à
+# mão dentro de gerador parece gerada, e esta parecia.
+#
+# O QUE ESTA GUARDA NÃO FAZ, e a razão está medida. Não existe derivação sólida
+# de "este arquivo de `Fontes/` é peça da camada A": o nome do arquivo não traz
+# DOI, e o manifesto não serve — medido em 27/11/2026, 1 das 90 linhas de
+# `Fontes/MANIFESTO-CORPUS.csv` contém DOI, porque a coluna `procedencia`
+# carrega a ORIGEM e não a nota com a referência. Uma guarda que afirmasse saber
+# qual arquivo é da camada A estaria inventando o predicado.
+#
+# ENTÃO ELA É DO TIPO QUE ESTA CASA JÁ USA: linha de base medida que REPROVA.
+# Vigia os diretórios onde material da camada A de fato aterra — derivados das
+# próprias declarações, não digitados — e reprova quando a contagem de arquivos
+# de qualquer um deles muda. A mensagem faz a pergunta que passou: este arquivo
+# novo é peça da camada A? Se for, declare-o; se não for, mova a linha com a
+# razão escrita.
+#
+# E ELA FECHA O BURACO DO DIRETÓRIO NOVO: o autoteste exige que o conjunto de
+# diretórios derivado das declarações seja EXATAMENTE o conjunto de chaves da
+# linha de base. Peça declarada num diretório novo derruba o autoteste até que a
+# base o inclua, de modo que a vigilância não pode ficar atrás das declarações.
+# A LINHA DE BASE CARREGA IDENTIDADE, E NAO CONTAGEM, e a razao foi medida na
+# primeira versao desta guarda, no mesmo dia: com contagem, a mensagem de falha
+# nao consegue NOMEAR o arquivo que apareceu. Ela listava os onze arquivos do
+# diretorio que as declaracoes nao nomeiam -- as oito sinteses `.docx`, os dois
+# livros de metodo e o injetado -- e o novo ficava no meio do ruido. Com a lista,
+# a falha diz exatamente o que apareceu e o que saiu, A CONTAGEM PASSA A SER
+# DERIVADA dela (nao ha segundo numero para envelhecer), e o limite que eu havia
+# declarado desaparece: TROCA de arquivo tambem reprova, porque identidade ve o
+# que contagem nao ve.
+#
+# Medida em 27/11/2026, arquivo de verdade e sem os LEIA-ME. Esta lista NAO
+# classifica nada -- nao diz quais sao da camada A --, ela so registra o que
+# havia no disco quando a guarda nasceu. E por isso que mover a linha exige
+# escrever a razao, como a da checagem 6.
+BASE_ARQUIVOS_POR_DIRETORIO = {
+    "Fontes/05_Bibliografia-teorica": (
+        "ALIMI-BOSI-DEMETRIOU_Relational-dynamics-processes-of-radicalization_Mobilization-17-1_2012.pdf",
+        "BEACH-PEDERSEN_Process-Tracing-Methods_Michigan-2013.pdf",
+        "BEISSINGER_Mechanisms-of-Maidan_Mobilization-16-1_2011.pdf",
+        "BROER-DUYVENDAK_Discursive-opportunities-feeling-rules_Mobilization-14-3_2009.pdf",
+        "CASTRO_Deterrence-or-defiance_Mobilization-30-4_2025.pdf",
+        "COLLIER_Understanding-process-tracing_PS-44-4_2011.pdf",
+        "Causal_mechanisms_in_social_science_LeapSpace.docx",
+        "DE-VYDT-KETELAARS_Linking-consensus-to-action_Social-Movement-Studies-20-4_2020_postprint.pdf",
+        "ELLEFSEN_Unintended-consequences-of-escalated-repression_Mobilization-26-1_2021.pdf",
+        "Framing_process_and_alignment_LeapSpace.docx",
+        "GONZALEZ-BAILON-BORGE-HOLTHOEFER-RIVERO-MORENO_Dynamics-of-protest-recruitment-through-an-online-network_Scientific-Reports-1_2011.pdf",
+        "JUNG_Disentangling-protest-cycles_Mobilization-15-1_2010.pdf",
+        "KRIESI-HUTTER-BOJAR_Contentious-episode-analysis_Mobilization-24-3_2019.pdf",
+        "Livro_Process tracing.pdf",
+        "MAYNTZ_Mechanisms-in-the-analysis-of-social-macro-phenomena_PSS-34-2_2004.pdf",
+        "McADAM-TARROW-TILLY_Dynamics-of-Contention_Cambridge-2001.pdf",
+        "Mobilization_structures_LeapSpace.docx",
+        "Political_Process_by_Charles_Tilly_LeapSpace.docx",
+        "Political_and_discursive_opportunities_LeapSpace.docx",
+        "Process_tracing_LeapSpace.docx",
+        "Protest_cycle_LeapSpace.docx",
+        "SNOW-BENFORD-McCAMMON-HEWITT-FITZGERALD_Framing-perspective-25-anos_Mobilization-19-1_2014.pdf",
+        "SNOW-DELLA-PORTA-KLANDERMANS-McADAM_Wiley-Blackwell-Encyclopedia-of-Social-and-Political-Movements_2013.pdf",
+        "SNOW-VLIEGENTHART-KETELAARS_The-framing-perspective-on-social-movements_Wiley-Blackwell-Companion-2ed_2019.pdf",
+        "TARROW_O-poder-em-movimento_Vozes-2009.pdf",
+        "process-tracing-research-designs-a-practical-guide.pdf",
+    ),
+    "Fontes/15_Comparado-6-de-janeiro": (
+        "CASTANEDA-JENKS_January-6th-and-de-democratization_Social-Sciences-12-4_2023.pdf",
+        "CHEN-LUKITO-KOO_Comparing-the-StopTheSteal-movement-across-platforms_Social-Media-and-Society-9-3_2023.pdf",
+    ),
+}
+
+
+def caminhos_declarados():
+    """Todo caminho de `Fontes/` que as declarações da camada A nomeiam.
+
+    `NO_CORPUS` guarda o caminho como texto. `LIDOS` guarda tupla, e o caminho
+    pode ser `None` — peça lida só on-line, que é a distinção que este script
+    existe para fazer. `IMPEDIDOS` e `FICHAS` não nomeiam arquivo."""
+    achados = set()
+    for v in NO_CORPUS.values():
+        if isinstance(v, str) and v.startswith("Fontes/"):
+            achados.add(v)
+    for v in LIDOS.values():
+        partes = v if isinstance(v, (tuple, list)) else (v,)
+        for x in partes:
+            if isinstance(x, str) and x.startswith("Fontes/"):
+                achados.add(x)
+    return achados
+
+
+def diretorios_da_camada_a():
+    """Os diretórios que as declarações ocupam, DERIVADOS delas."""
+    return {c.rsplit("/", 1)[0] for c in caminhos_declarados()}
+
+
+def arquivos_do_diretorio(diretorio):
+    """Os arquivos de verdade de um diretório do corpus, sem os LEIA-ME."""
+    pasta = RAIZ / diretorio
+    if not pasta.is_dir():
+        return []
+    return sorted(p.name for p in pasta.iterdir()
+                  if p.is_file() and not p.name.upper().startswith("LEIA-ME"))
+
+
+def conferir_corpus_declarado(base=None, achados_por_diretorio=None):
+    """A direção inversa: arquivo que apareceu num diretório da camada A.
+
+    Devolve lista de falhas em texto; vazia quer dizer que o CONJUNTO de
+    arquivos de cada diretório vigiado é o mesmo da linha de base — identidade,
+    não contagem, de modo que troca de arquivo também reprova.
+    `achados_por_diretorio` existe para a prova negativa injetar um disco."""
+    base = BASE_ARQUIVOS_POR_DIRETORIO if base is None else base
+    declarados = {c.rsplit("/", 1)[-1] for c in caminhos_declarados()}
+    falhas = []
+    for diretorio, esperados in sorted(base.items()):
+        if achados_por_diretorio is None:
+            achados = arquivos_do_diretorio(diretorio)
+        else:
+            achados = achados_por_diretorio.get(diretorio, [])
+        apareceram = sorted(set(achados) - set(esperados))
+        sairam = sorted(set(esperados) - set(achados))
+        if not apareceram and not sairam:
+            continue
+        partes = ["{} ({} arquivos; a linha de base de 27/11/2026 tem {})".format(
+            diretorio, len(achados), len(esperados))]
+        if apareceram:
+            # So faz a pergunta de pertencimento sobre o que apareceu E nao esta
+            # declarado: arquivo novo ja declarado nao e o caso que mordeu.
+            novos_sem_declaracao = [n for n in apareceram if n not in declarados]
+            partes.append("APARECEU: " + ", ".join(apareceram))
+            if novos_sem_declaracao:
+                partes.append(
+                    "ESTE ARQUIVO E PECA DA CAMADA A? Se for, declare o DOI "
+                    "dele em NO_CORPUS ou LIDOS -- hoje ele nao esta declarado "
+                    "em nenhum dos dois ({}). Se nao for, acrescente-o a linha "
+                    "de base com a razao escrita".format(
+                        ", ".join(novos_sem_declaracao)))
+            else:
+                partes.append(
+                    "ja esta declarado nas listas da camada A, entao basta "
+                    "acrescenta-lo a linha de base com a razao escrita")
+        if sairam:
+            partes.append(
+                "SAIU: " + ", ".join(sairam)
+                + " -- arquivo que deixou o corpus tambem e mudanca, e se ele "
+                  "estiver declarado em NO_CORPUS o autoteste reprova a parte")
+        falhas.append(". ".join(partes))
+    return falhas
+
+
 def autoteste():
     assert normalizar("Opportunity Organizations and Threat‐Induced Contention") == \
         normalizar("Opportunity Organizations and Threat-Induced Contention"), \
@@ -397,7 +558,83 @@ def autoteste():
     assert not (set(LIDOS) & set(IMPEDIDOS)), "item lido nao pode estar impedido"
     assert estado(next(iter(LIDOS))) == "LIDO"
     assert estado("10.1017/CBO9780511813245") == "IMPEDIDO"
-    print("autoteste OK — 43 itens, normalizador, as quatro rotas e os quatro estados")
+
+    # ---------------------------------------------------------------------
+    # A GUARDA DA DIRECAO INVERSA, e as provas negativas dela
+    # ---------------------------------------------------------------------
+    # A vigilancia nao pode ficar atras das declaracoes: se uma peca for
+    # declarada num diretorio que a linha de base nao vigia, isto reprova
+    # aqui, e nao em silencio na proxima execucao.
+    derivados = diretorios_da_camada_a()
+    assert derivados == set(BASE_ARQUIVOS_POR_DIRETORIO), (
+        "os diretorios que as declaracoes ocupam mudaram: derivados {}, "
+        "vigiados {}. Acrescente o diretorio a "
+        "BASE_ARQUIVOS_POR_DIRETORIO com a contagem medida".format(
+            sorted(derivados), sorted(BASE_ARQUIVOS_POR_DIRETORIO)))
+
+    # Todo caminho declarado pertence a um diretorio vigiado -- caso contrario
+    # a contagem compararia universos diferentes.
+    for caminho in caminhos_declarados():
+        assert caminho.rsplit("/", 1)[0] in BASE_ARQUIVOS_POR_DIRETORIO, \
+            "caminho declarado fora de diretorio vigiado: " + caminho
+
+    # Nenhum DOI distinto pode declarar o mesmo arquivo: seria erro de copia.
+    _por_caminho = {}
+    for _doi, _v in NO_CORPUS.items():
+        _por_caminho.setdefault(_v, []).append(_doi)
+    for _c, _dois_do_c in _por_caminho.items():
+        assert len(_dois_do_c) == 1, \
+            "dois DOIs declaram o mesmo arquivo: {} -> {}".format(_c, _dois_do_c)
+
+    # Hoje ela tem de estar limpa.
+    assert not conferir_corpus_declarado(), \
+        "a guarda da direcao inversa reprova hoje: " + \
+        " | ".join(conferir_corpus_declarado())
+
+    # PROVA NEGATIVA 1 -- arquivo novo aparece num diretorio vigiado. E
+    # exatamente o que aconteceu em 27/11/2026 e passou em silencio.
+    _disco = {d: arquivos_do_diretorio(d) for d in BASE_ARQUIVOS_POR_DIRETORIO}
+    _injetado = dict(_disco)
+    _dir = "Fontes/05_Bibliografia-teorica"
+    _injetado[_dir] = _disco[_dir] + ["PECA-NAO-DECLARADA_camada-A_2099.pdf"]
+    _falhas = conferir_corpus_declarado(achados_por_diretorio=_injetado)
+    assert len(_falhas) == 1, "a prova negativa 1 tinha de reprovar uma vez"
+    assert "PECA-NAO-DECLARADA" in _falhas[0], \
+        "a falha tem de NOMEAR o arquivo nao declarado, senao nao diz o que fazer"
+    assert "PECA DA CAMADA A" in _falhas[0], \
+        "a falha tem de fazer a pergunta, que e o que passou em 27/11"
+
+    # PROVA NEGATIVA 2 -- arquivo declarado desaparece do disco. A guarda vigia
+    # a contagem, e contagem muda nos dois sentidos.
+    _injetado2 = dict(_disco)
+    _injetado2[_dir] = _disco[_dir][:-1]
+    assert conferir_corpus_declarado(achados_por_diretorio=_injetado2), \
+        "a prova negativa 2 tinha de reprovar: arquivo a menos tambem e mudanca"
+
+    # PROVA NEGATIVA 3 -- TROCA de arquivo com a contagem intacta. E o caso que
+    # a primeira versao desta guarda, de contagem, NAO via: ela reprova aqui
+    # porque a linha de base carrega identidade.
+    _injetado3 = dict(_disco)
+    _injetado3[_dir] = _disco[_dir][:-1] + ["OUTRO-ARQUIVO-QUALQUER.pdf"]
+    _falhas3 = conferir_corpus_declarado(achados_por_diretorio=_injetado3)
+    assert len(_falhas3) == 1, \
+        "troca de arquivo com contagem intacta tinha de reprovar"
+    assert "APARECEU" in _falhas3[0] and "SAIU" in _falhas3[0], \
+        "a falha de troca tem de dizer o que entrou E o que saiu"
+    assert len(_disco[_dir]) == len(_injetado3[_dir]), \
+        "a prova 3 so vale se a contagem nao mudar"
+
+    # PROVA NEGATIVA 4 -- a contagem derivada da linha de base bate com o disco
+    # hoje. Nao ha segundo numero digitado para envelhecer, e esta linha prova
+    # que a lista nao ficou atras do disco sem que a guarda visse.
+    for _d, _esperados in BASE_ARQUIVOS_POR_DIRETORIO.items():
+        assert len(set(_esperados)) == len(_esperados), \
+            "nome repetido na linha de base de " + _d
+        assert set(_esperados) == set(arquivos_do_diretorio(_d)), \
+            "a linha de base de {} nao e o disco de hoje".format(_d)
+
+    print("autoteste OK — 43 itens, normalizador, as quatro rotas, os quatro "
+          "estados e a guarda da direcao inversa com quatro provas negativas")
 
 
 def main():

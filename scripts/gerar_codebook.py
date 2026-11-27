@@ -275,6 +275,33 @@ PROCEDENCIA = {
     "Fontes/05_Bibliografia-teorica/CASTRO_Deterrence-or-defiance_Mobilization-30-4_2025.pdf":
         ("Arquivo fornecido pelo pesquisador em 28/10/2026, pelo pedido dos oito da Mobilization", "literatura",
          "Severidade e seletividade da repressao no ciclo chileno de 2019, em contexto democratico. E o rival mais duro para PT-62: tatica seletiva de alta severidade produziu mobilizacao, nao dissuasao. Chegou em duas copias e entrou a sem marca de download. Lida integral; offset impressa = PDF + 386."),
+    "Fontes/05_Bibliografia-teorica/DE-VYDT-KETELAARS_Linking-consensus-to-action_Social-Movement-Studies-20-4_2020_postprint.pdf":
+        ("Repositorio institucional IRUA, Universidade de Antuerpia "
+         "(repository.uantwerpen.be/docstore/d:irua:939; handle 10067/1693430151162165141) -- "
+         "POSTPRINT, a versao final do autor revisada por pares, em acesso aberto. "
+         "OBTIDA EM 27/11/2026 PELA REMEDICAO DA CAMADA A: o cache de 13/10/2026 dava esta "
+         "peca como `closed`, e a consulta ao vivo devolveu `green` com deposito em "
+         "repositorio -- e a unica das 24 nao lidas que MELHOROU de acesso.", "literatura",
+         "DE VYDT, Michiel; KETELAARS, Pauline. 'Linking consensus to action: does frame "
+         "alignment amongst sympathizers lead to protest participation?'. Social Movement "
+         "Studies, v. 20, n. 4, p. 439-458, 2020. DOI 10.1080/14742837.2020.1770071. "
+         "SERVE A PT-07, pelo uso declarado na triagem da camada A: alinhamento de quadros "
+         "entre simpatizantes e passagem a acao. E O TESTE EMPIRICO DE UMA PREMISSA QUE A "
+         "LITERATURA DE ENQUADRAMENTO ASSUME: painel de survey sobre uma manifestacao na "
+         "Belgica em 2016, N=2.646, comparando os componentes de quadro difundidos pelos "
+         "organizadores com os de participantes e de NAO participantes simpatizantes. O "
+         "resultado e indireto -- o alinhamento afeta a INTENCAO de participar, e a intencao "
+         "e que afeta a participacao. "
+         "NAO HA OFFSET A DECLARAR, E E A SEXTA VARIANTE DE ARMADILHA DE NUMERACAO DO "
+         "CORPUS -- e de um tipo novo: HA TRES PAGINACOES EM JOGO E A DO PROPRIO DEPOSITO "
+         "ESTA ERRADA. (1) o arquivo tem 29 folhas e NAO imprime numero de pagina no corpo; "
+         "(2) a capa do repositorio declara `2020, p. 1-20`, que e a paginacao da PUBLICACAO "
+         "ANTECIPADA; (3) a paginacao PUBLICADA e 439-458, medida no OpenAlex, que e a "
+         "citavel. Entao nao basta dizer que o arquivo nao reproduz a paginacao publicada: "
+         "ele CARREGA uma paginacao que nao e a publicada nem a dele. NADA PODE SER CITADO "
+         "POR PAGINA a partir deste arquivo. "
+         "COLETADA, LIDA EM PARTE -- o bloco de citacao e o resumo --, e declarada em "
+         "data/estado_de_leitura.json. NAO ANCORA REGISTRO."),
 }
 
 # Arquivamento web: cópias de matérias que ancoram registros só por URL.

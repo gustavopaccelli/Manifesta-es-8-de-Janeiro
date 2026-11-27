@@ -2,20 +2,20 @@
 
 > **Peça gerada por `scripts/gerar_registro_leitura.py`. Não edite à mão.** É a resposta a um defeito com data: em 21/10/2026 eu relatei seis verbetes como *"lidos-a-ler"* e **os seis estavam lidos**, porque copiei uma lista de 30/09 do documento que **pedia** a leitura em vez de abrir o que a **registrava**. O estado de leitura vivia em prosa espalhada por sete documentos, e nada no ciclo conferia.
 
-**89 peças no corpus. 57 com estado MEDIDO, 32 com estado DECLARADO.**
+**90 peças no corpus. 57 com estado MEDIDO, 33 com estado DECLARADO.**
 
 ## 1. Como o estado é estabelecido — e a maior parte não é declarada
 
 | Origem | Quantas | Como |
 |:--|--:|:--|
 | **MEDIDO** | 57 | a peça **ancora registro** com `fonte_pagina`, e o passo 9 do ciclo confere a transcrição contra a folha do PDF. Leitura parcial **demonstrável**, não afirmada |
-| **DECLARADO** | 32 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
+| **DECLARADO** | 33 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
 
 | Estado | Peças |
 |:--|--:|
 | `ILEGIVEL` | 1 |
 | `LIDO_INTEGRAL` | 17 |
-| `LIDO_PARCIAL` | 70 |
+| `LIDO_PARCIAL` | 71 |
 | `NAO_LIDO` | 1 |
 
 **Vocabulário.** `LIDO_INTEGRAL` · `LIDO_PARCIAL`, com o que foi lido · `NAO_LIDO` · `ILEGIVEL`, no corpus e sem camada de texto · `NAO_DECLARADO`, quando **nenhum documento do repositório registra o estado** — é confissão, não suposição.
@@ -60,6 +60,7 @@
 | `BROER-DUYVENDAK_Discursive-opportunities-feeling-rules_Mobilization-14-3_2009.pdf` | 20 | **LIDO_INTEGRAL** | DECLARADO | integral, 20 folhas; offset impressa = PDF + 336 | docs/analise/16_CAMADA-A-MOBILIZATION.md |
 | `CASTRO_Deterrence-or-defiance_Mobilization-30-4_2025.pdf` | 22 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 4 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `COLLIER_Understanding-process-tracing_PS-44-4_2011.pdf` | 8 | **LIDO_INTEGRAL** | DECLARADO | integral, 8 folhas; offset impressa = PDF + 822 | docs/analise/09_CONCEITO-MECANISMO.md |
+| `DE-VYDT-KETELAARS_Linking-consensus-to-action_Social-Movement-Studies-20-4_2020_postprint.pdf` | 29 | **LIDO_PARCIAL** | DECLARADO | COLETADA EM 27/11/2026 e LIDA EM PARTE: o bloco de citacao do deposito (folha 1) e o resumo (folha 1), de 29 folhas. NAO LIDAS as outras 28: teoria do alinhamento de quadros, desenho do painel, operacionalizacao das componentes diagnostica e prognostica, modelos e discussao. O QUE O RESUMO DIZ, e e o uso declarado na triagem da camada A (PT-07): o efeito positivo do alinhamento de quadros sobre a participacao em protesto vinha sendo tratado como PREMISSA e nao como pergunta empirica, e o artigo o testa com painel de survey sobre uma manifestacao na Belgica em 2016, N=2.646, comparando as componentes de quadro difundidas pelos organizadores com as de participantes E de nao participantes simpatizantes. O resultado e INDIRETO: o alinhamento afeta a INTENCAO de participar, e a intencao e que afeta a participacao. NAO HA OFFSET A DECLARAR, e sao TRES paginacoes: 29 folhas sem numero impresso no corpo; `p. 1-20` na capa do repositorio, que e da publicacao antecipada; e 439-458 publicada, medida no OpenAlex. A do proprio deposito esta errada em relacao a publicada. NADA PODE SER CITADO POR PAGINA daqui. NAO ANCORA REGISTRO. E A UNICA DAS 24 PECAS NAO LIDAS DA CAMADA A QUE MELHOROU DE ACESSO entre o cache de 13/10/2026 e a remedicao de 27/11/2026. | docs/analise/16_CAMADA-A-MOBILIZATION.md |
 | `ELLEFSEN_Unintended-consequences-of-escalated-repression_Mobilization-26-1_2021.pdf` | 22 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 11 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `GONZALEZ-BAILON-BORGE-HOLTHOEFER-RIVERO-MORENO_Dynamics-of-protest-recruitment-through-an-online-network_Scientific-Reports-1_2011.pdf` | 7 | **LIDO_PARCIAL** | DECLARADO | achados centrais, na ficha 13: os participantes iniciais não têm posição topológica típica; só os disseminadores de cascata são mais centrais | docs/analise/08_BIBLIOGRAFIA-METODOLOGICA.md |
 | `JUNG_Disentangling-protest-cycles_Mobilization-15-1_2010.pdf` | 20 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 4 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |

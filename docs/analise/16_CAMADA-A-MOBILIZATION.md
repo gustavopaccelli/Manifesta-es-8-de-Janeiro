@@ -462,3 +462,72 @@ A §11 deixou um limite escrito: **o lado do tratamento está ancorado folha por
 **Esta seção não traz dados.** Registrar-se numa base externa e trazer série de terceiro para `Fontes/` é **coleta**, com as mesmas perguntas que os PDFs e as páginas web tiveram: licença, procedência, estado de leitura e lugar no manifesto. **O protocolo está pronto; a decisão de coletar é sua**, e o preço está na tabela acima.
 
 > **E uma consequência que vale antes da decisão:** se a série entrar, **PT-62 pode deixar de ser `Inferência do analista`** — é o único registro do codebook nessa classe, e o que o mantém ali é exatamente a ausência da medição do desfecho.
+
+---
+
+## 14. A remedição do acesso da camada A — 27/11/2026
+
+**O ledger declarava esta partição como não remedida, e ela estava.** A seção *Ordem de ataque* carrega, desde 05/11/2026, a ressalva de que as cifras *"9 têm arquivo em algum servidor e são barradas no cliente automatizado"* e *"16 não têm depósito aberto em lugar nenhum"* têm **base em 13/10/2026** e não foram medidas de novo. Isto é a medição.
+
+### 14.1 Por que ela envelheceu sem que ninguém visse
+
+`localizar_camada_a.py` imprime, em toda execução, **`todos os 43 vieram do cache de data\external\openalex_cache.jsonl`**. O cache é **append-only** — o script abre em modo `a` e só consulta o DOI que não estiver nele — e **nenhuma linha dele carrega data**.
+
+> **A lição é a da casa, aplicada a um cache: número sem idade visível não envelhece à vista.** O cache tem 43 linhas e nenhuma diz quando foi medida; a data de 13/10 vive na prosa do ledger, **fora do arquivo**. É a mesma forma de *"número à mão não tem idade visível — ou se gera, ou carrega a data da medição"*, agora num artefato que parece gerado e se comporta como escrito à mão.
+>
+> **O cache NÃO foi sobrescrito, de propósito:** ele é registro da consulta de 13/10, e substituí-lo apagaria o estado anterior — que é justamente o que permite dizer *o que mudou*. A remedição foi feita ao vivo, em relatório separado.
+
+### 14.2 O cruzamento que ninguém havia feito: estado de leitura × rota de acesso
+
+| | CORPUS | ABERTO | VITRINE | FECHADO |
+|:--|--:|--:|--:|--:|
+| LIDO | 11 | 3 | 2 | — |
+| FICHA | — | **2** | 1 | 4 |
+| **PENDENTE** | — | **1** | 2 | **14** |
+| IMPEDIDO | 1 | — | — | 2 |
+
+**Dos 17 pendentes, exatamente UM estava em rota aberta** — e mais dois dos sete com ficha. **Três peças, de 43, eram alcançáveis sem acesso institucional.** Essa é a medida do que a tarefa 17 ainda permitia executar sem o pesquisador.
+
+### 14.3 O que a consulta ao vivo mudou, e ela muda nos DOIS sentidos
+
+**24 peças não lidas consultadas, zero erros, quatro mudanças.**
+
+| peça | cache 13/10 | ao vivo 27/11 |
+|:--|:--|:--|
+| **De Vydt e Ketelaars (2020)**, *Social Movement Studies* | `closed` | **`green`**, depósito em Antuérpia |
+| **Zald e Ash (1966)**, *Social Forces* | `bronze` | **`closed`**, zero locais |
+| Beach e Pedersen, *Process-Tracing Methods* (2013) | `hybrid` | `closed` |
+| *A Tale of Two Cultures* (2012) | *(vazio no cache)* | `closed` |
+
+**Uma melhorou e três pioraram.** E a que piorou com consequência é Zald e Ash: **ela estava na rota ABERTO e saiu dela.** O `curl` devolveu 403 na Oxford, e eu li isso como muro de robô — **a medição diz outra coisa: a peça deixou de ser livre.** Mesma resposta HTTP, causa diferente, e só o OpenAlex distingue.
+
+> **Beach e Pedersen não muda nada de prático:** a obra está no corpus desde 21/10/2026, fornecida pelo pesquisador. O registro fica porque a peça **saiu do acesso aberto depois de já estar aqui**, e isso é informação sobre a rota, não sobre o corpus.
+
+### 14.4 O depósito que o OpenAlex conta como texto integral e é uma CAPA
+
+**Cammaerts (2012)**, *"Protest logics and the mediation opportunity structure"*, EJC 27(2):117-134 — a peça que serve a **PT-50A** — tem `is_oa: true`, `oa_status: green`, uma localização, e um `pdf_url` que responde **HTTP 200 com um PDF válido de 320 KB**.
+
+**O PDF tem UMA folha, e é a capa do repositório.** Medido: uma folha A4, conteúdo de **imagem JPEG 1240×1754**, metadados do Photoshop com a camada chamada **`Report Cover-2`**, e nenhum corpo de artigo. **O nome do arquivo diz o que ele é** — `Protest logics cover_v1.pdf` — e tanto o OpenAlex quanto o cache o servem como o local de acesso aberto. A página do depósito na LSE **lista esse único arquivo, rotulado "Accepted Version"**, e nenhum outro. Conferido por duas vias.
+
+> **E a lição é sobre o meu método, não sobre o deles.** Eu baixei com `curl` e contei a peça como obtida. **A ferramenta do projeto teria reprovado:** o `fetch.py` tem piso de 3.000 caracteres para PDF e devolveu `FAIL` com **1.288 caracteres** — e ainda tentou OCR, porque não há camada de texto. **Contornar a ferramenta é perder a guarda que ela carrega**, e a guarda existia exatamente para este caso.
+
+**Então Cammaerts (2012) NÃO foi obtida**, e a rota dela muda de classe: não é *aberta e barrada*, é **aberta no registro e vazia no depósito**.
+
+### 14.5 As duas que seguem barradas, e a razão é de servidor
+
+- **Almeida (2003)**, *Opportunity Organizations and Threat-Induced Contention*, AJS — serve a **PT-09 e PT-12**. `bronze`, versão publicada, **403 na Chicago**.
+- As duas da **SAGE** em vitrine — *Subnational State Capacity* (2020), `hybrid` CC BY, e *Anti-refugee Mobilization* (2018), `gold` CC BY-NC — **403 nas duas**. **São licenças que autorizam a cópia e um servidor que não a entrega**: o limite aqui não é de licença nem de assinatura, é de borda.
+
+### 14.6 Um erro meu de atribuição, pego pelo próprio arquivo
+
+Eu nomeei o arquivo obtido como `vanlaer-2020-...`. **A autoria é De Vydt e Ketelaars**, e está declarada na folha 1 do depósito. **O sobrenome que eu usei não vinha de lugar nenhum da minha medição** — nem do CSV da triagem, que traz título e veículo e não traz autor, nem do OpenAlex, que eu não havia consultado por autoria. Corrigido antes de a peça entrar no corpus.
+
+### 14.7 O efeito no banco de dados
+
+**Uma peça entrou:** De Vydt e Ketelaars (2020), no eixo 05, **coletada e lida em parte**, servindo a **PT-07** pelo uso declarado na triagem. **Linha de base movida de (79, 12.735) para (80, 12.764)** — 29 folhas. **A documental segue 25 / 7.092.** **Não ancora registro, e nenhum campo de nenhum registro foi tocado.**
+
+**E aqui a contabilidade me corrigiu, antes de a prosa ir ao commit.** Eu havia escrito que *"os pendentes caem de 17 para 16"*. **Rodei o gerador: os pendentes seguem 17**, e está certo — a peça foi **coletada, não lida**, e `PENDENTE` é estado de leitura. **O que mudou é a ROTA:** `FECHADO` → `CORPUS`, de 20 para 19 fechadas e de 12 para 13 no corpus, e **legíveis hoje de 18 para 19 de 43**. Cifra à mão envelhece e continua gramatical; a do gerador quebra a frase.
+
+> **E a entrada revelou um defeito do próprio gerador, que fica escrito ao lado do conserto.** `NO_CORPUS` e `LIDOS` são **dicionários escritos à mão dentro de `localizar_camada_a.py`**, com chave de DOI: **o script não varre `Fontes/`**. Por alguns minutos o arquivo estava no corpus, o manifesto o contava, a linha de base havia se movido — **e a camada A seguia dizendo `FECHADO`**. O autoteste confere que todo caminho declarado **existe** e que o DOI **pertence** à camada A; **não confere o inverso** — que arquivo presente em `Fontes/` e pertencente à camada A esteja declarado aqui. **É a forma de sempre: lista à mão dentro de gerador parece gerada.** O conserto da direção que falta é desenho, e não o executei.
+
+**O que resta da tarefa 17, com data de hoje:** **14 dependem de acesso institucional**, **2 são vitrine**, e **uma — Cammaerts — depende de pedir o arquivo**, porque o depósito dela não tem texto.

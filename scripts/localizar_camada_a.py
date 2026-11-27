@@ -117,6 +117,21 @@ NO_CORPUS = {
     "10.17813/1086-671x-30-4-387":
         "Fontes/05_Bibliografia-teorica/"
         "CASTRO_Deterrence-or-defiance_Mobilization-30-4_2025.pdf",
+    # ACRESCENTADA EM 27/11/2026, pela remedicao de acesso da camada A (secao 14
+    # do documento 16). O cache de 13/10 dava esta peca como `closed`; a consulta
+    # ao vivo devolveu `green`, com postprint no repositorio IRUA da Universidade
+    # de Antuerpia. E a UNICA das 24 nao lidas que melhorou de acesso -- tres
+    # pioraram. Serve a PT-07 pelo uso declarado na triagem.
+    #
+    # E ESTE DICIONARIO E A LICAO DA ENTRADA: ele e escrito a mao e o script NAO
+    # varre Fontes/, de modo que por uns minutos o arquivo esteve no corpus e a
+    # camada A seguia contando a peca como PENDENTE e FECHADO. O autoteste
+    # confere que o caminho existe e que o DOI pertence a camada A, mas nao
+    # confere o inverso -- que arquivo presente em Fontes/ esteja declarado aqui.
+    "10.1080/14742837.2020.1770071":
+        "Fontes/05_Bibliografia-teorica/"
+        "DE-VYDT-KETELAARS_Linking-consensus-to-action_"
+        "Social-Movement-Studies-20-4_2020_postprint.pdf",
 }
 
 # =============================================================================

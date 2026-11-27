@@ -398,6 +398,17 @@
         "Snow et al. (2014)",
         "Snow et al. 2014"
       ]
+    },
+    "Fontes/05_Bibliografia-teorica/DE-VYDT-KETELAARS_Linking-consensus-to-action_Social-Movement-Studies-20-4_2020_postprint.pdf": {
+      "estado": "LIDO_PARCIAL",
+      "o_que": "COLETADA EM 27/11/2026 e LIDA EM PARTE: o bloco de citacao do deposito (folha 1) e o resumo (folha 1), de 29 folhas. NAO LIDAS as outras 28: teoria do alinhamento de quadros, desenho do painel, operacionalizacao das componentes diagnostica e prognostica, modelos e discussao. O QUE O RESUMO DIZ, e e o uso declarado na triagem da camada A (PT-07): o efeito positivo do alinhamento de quadros sobre a participacao em protesto vinha sendo tratado como PREMISSA e nao como pergunta empirica, e o artigo o testa com painel de survey sobre uma manifestacao na Belgica em 2016, N=2.646, comparando as componentes de quadro difundidas pelos organizadores com as de participantes E de nao participantes simpatizantes. O resultado e INDIRETO: o alinhamento afeta a INTENCAO de participar, e a intencao e que afeta a participacao. NAO HA OFFSET A DECLARAR, e sao TRES paginacoes: 29 folhas sem numero impresso no corpo; `p. 1-20` na capa do repositorio, que e da publicacao antecipada; e 439-458 publicada, medida no OpenAlex. A do proprio deposito esta errada em relacao a publicada. NADA PODE SER CITADO POR PAGINA daqui. NAO ANCORA REGISTRO. E A UNICA DAS 24 PECAS NAO LIDAS DA CAMADA A QUE MELHOROU DE ACESSO entre o cache de 13/10/2026 e a remedicao de 27/11/2026.",
+      "registrado_em": "docs/analise/16_CAMADA-A-MOBILIZATION.md",
+      "termos": [
+        "De Vydt e Ketelaars (2020)",
+        "De Vydt e Ketelaars 2020",
+        "Linking consensus to action",
+        "alinhamento de quadros entre simpatizantes"
+      ]
     }
   },
   "fora_do_corpus": {

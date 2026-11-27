@@ -188,6 +188,20 @@ Também no eixo: `Livro_Process tracing.pdf` (104 p.) — **CUNHA, Eleonora Sche
 
 Ficha completa da verificação em `../docs/analise/08_BIBLIOGRAFIA-METODOLOGICA.md`. **A regra do projeto permanece: nenhum item destas sínteses entra em texto sem conferência item a item na fonte.**
 
+#### A décima terceira peça da camada A no corpus — 27/11/2026, pela remedição de acesso
+
+| Arquivo | Impressa | Offset | Serve a |
+|:--|:--|--:|:--|
+| `DE-VYDT-KETELAARS_Linking-consensus-to-action_Social-Movement-Studies-20-4_2020_postprint.pdf` (29 f.) | **439–458** | **não há** | **PT-07** |
+
+**DE VYDT, Michiel; KETELAARS, Pauline.** "Linking consensus to action: does frame alignment amongst sympathizers lead to protest participation?". *Social Movement Studies*, 20(4):439-458, 2020. DOI 10.1080/14742837.2020.1770071. **Postprint** do repositório IRUA da Universidade de Antuérpia.
+
+**Ela não foi pedida nem buscada: apareceu numa remedição.** O cache de 13/10/2026 a dava como `closed`, e a consulta ao vivo de 27/11 devolveu **`green`** com depósito em repositório. **É a única das 24 peças não lidas da camada A que melhorou de acesso** — e três outras pioraram.
+
+> **SEXTA VARIANTE DE ARMADILHA DE NUMERAÇÃO DO CORPUS, e de um tipo novo: são TRÊS paginações, e a do próprio depósito está errada.** (1) o arquivo tem **29 folhas** e **não imprime número de página no corpo**; (2) a capa do repositório declara **`2020, p. 1-20`**, que é a paginação da **publicação antecipada**; (3) a paginação **publicada é 439-458**, medida no OpenAlex, e é a citável. **Não basta dizer que o arquivo não reproduz a publicada: ele carrega uma que não é a publicada nem a dele.** Nada pode ser citado por página a partir dele.
+
+**Coletada, lida em parte** — o bloco de citação e o resumo —, declarada em `../data/estado_de_leitura.json`, e **não ancora registro**. O que o resumo entrega é o uso declarado na triagem: o efeito do alinhamento de quadros sobre a participação **vinha sendo tratado como premissa e não como pergunta empírica**, e o artigo o testa com painel de survey (Bélgica, 2016, N=2.646) comparando as componentes de quadro dos organizadores com as de participantes **e de não participantes simpatizantes**. O resultado é **indireto**: o alinhamento afeta a **intenção**, e a intenção afeta a participação.
+
 ### 11 — Tese de doutorado do pesquisador
 
 *Eixo aberto em 19/08/2026.*

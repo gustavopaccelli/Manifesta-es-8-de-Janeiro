@@ -442,7 +442,16 @@ def main():
         # em todas as 20 folhas, de 1 a 20, e nenhum deles e a paginacao
         # publicada (89-114, que tem 26 paginas). O deslocamento nao e
         # derivavel, e isso esta MEDIDO: as diagramacoes diferem em 6 paginas.
-        BASE = (79, 12735, 25, 7092)
+        # MOVIDA EM 27/11/2026, e a razao esta em
+        # docs/analise/16_CAMADA-A-MOBILIZATION.md, secao 14: entrou DE VYDT e
+        # KETELAARS (2020), Social Movement Studies 20(4):439-458, no eixo 05,
+        # pela REMEDICAO DA CAMADA A. 79 -> 80 PDFs, 12.735 -> 12.764 paginas
+        # (29 folhas, postprint). A DOCUMENTAL SEGUE 25 / 7.092: entrou
+        # literatura teorica, nao documento oficial. NAO ANCORA REGISTRO, e
+        # serve a PT-07 pelo uso declarado na triagem. E a UNICA das 24 pecas
+        # nao lidas da camada A que MELHOROU de acesso entre o cache de
+        # 13/10/2026 e a consulta ao vivo de hoje: era `closed` e e `green`.
+        BASE = (80, 12764, 25, 7092)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "

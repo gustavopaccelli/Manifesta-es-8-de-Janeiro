@@ -269,6 +269,19 @@ LIDOS = {
         "integral, 22 p. — impressa = PDF + 386; chegou em DUAS copias e entrou a sem marca de download",
         "Fontes/05_Bibliografia-teorica/"
         "CASTRO_Deterrence-or-defiance_Mobilization-30-4_2025.pdf"),
+    # A DÉCIMA SÉTIMA, e a única das 24 não lidas que MELHOROU de acesso entre
+    # o cache de 13/10/2026 e a remedição de 27/11. **NÃO HÁ OFFSET A
+    # DECLARAR**, e é a sexta variante da armadilha de numeração: são TRÊS
+    # paginações e a do próprio depósito está errada — 29 folhas sem número
+    # impresso no corpo, `p. 1-20` na capa do IRUA (da publicação antecipada) e
+    # 439-458 na publicada. **Nada daqui pode ser citado por página**, e por
+    # isso o segundo campo cita FOLHA do PDF.
+    "10.1080/14742837.2020.1770071": (
+        "27/11 parcial; 02/12 integral",
+        "integral, 29 folhas — SEM PAGINA IMPRESSA, cite por folha; tres paginacoes e a do deposito esta errada",
+        "Fontes/05_Bibliografia-teorica/"
+        "DE-VYDT-KETELAARS_Linking-consensus-to-action_"
+        "Social-Movement-Studies-20-4_2020_postprint.pdf"),
 }
 
 # Impedimento declarado, para a conta não sugerir que só falta querer.

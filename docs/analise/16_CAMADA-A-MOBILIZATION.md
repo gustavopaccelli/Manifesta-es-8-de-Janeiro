@@ -658,3 +658,116 @@ Quatro células saíram erradas, e a causa é a mesma de sempre nesta sequência
 > **Três correções da mesma linhagem em dois dias, e vale nomear a linhagem:** uma cópia à mão (`NO_CORPUS` duplicando o caminho de `LIDOS`), um artefato que ninguém regerava (a planilha da camada A) e um cache sem data que ninguém reconciliava. **Nos três casos a cifra estava gramatical e errada**, e nos três o conserto foi tirar a segunda fonte de verdade, não corrigir o número.
 
 > **Um erro meu de ferramenta, pego pela regra da casa.** O escritor que atualizou a mensagem do autoteste usou `pathlib.write_text`, que **no Windows grava CRLF** — e o arquivo é LF. O diff foi a **989 inserções / 945 remoções para uma mudança de três linhas**, matando a legibilidade. **Pego pelo `git diff --numstat` contra o tamanho da mudança**, que é exatamente a conferência que a lição de 27/10/2026 manda fazer, e convertido de volta. **Segunda vez em dois dias** — a primeira foi em `data/estado_de_leitura.json`, e lá o conserto ficou escrito dentro do próprio script.
+
+---
+
+## 15. De Vydt e Ketelaars (2020) — o alinhamento de quadros, medido: o efeito existe, é mediado e é pequeno — 02/12/2026
+
+**Pedido pelo pesquisador: *"Leia o De Vydt e Ketelaars"*.** Era a décima sétima pendente da camada A e a única que tinha arquivo no corpus sem leitura — coletada em 27/11/2026, com a folha 1 lida. **A leitura integral saiu hoje: 29 folhas.**
+
+### 15.1 Como esta peça pode ser citada, e como não pode
+
+**Nada daqui pode ser citado por página.** São **três paginações incompatíveis** e a do próprio depósito está errada:
+
+| paginação | o que é | serve para citar? |
+|:--|:--|:--|
+| 29 folhas sem número impresso no corpo | o PDF do IRUA | **só por folha** |
+| `p. 1-20` na capa do repositório | a publicação **antecipada** | não |
+| 439-458 | a publicada, medida no OpenAlex | não, porque o arquivo não a traz |
+
+**É a sexta variante da armadilha de numeração catalogada neste projeto, e a única em que o próprio depósito erra.**
+
+**E a numeração de folha foi PROVADA, não assumida.** Partir a camada de texto pelo form feed devolve 30 partes para 29 folhas, e qual parte é qual folha não se resolve por raciocínio: o controle é externo — `pdftotext -layout -f n -l n` extraindo a folha sozinha e casando com a parte *n*, conferido em cinco folhas (2, 16, 17, 18 e 19). A última parte é sobra do form feed final, com zero caracteres úteis.
+
+### 15.2 O desenho, e os dois defeitos de literatura que ele resolve
+
+Painel de **duas ondas** em torno de **uma** manifestação: The Grand Parade, da organização belga Hart boven Hard, em Bruxelas, **20/03/2016**, com 14.000 presentes — coalizão de mais de 1.500 grupos, fundada depois de um governo de direita assumir na Bélgica em **2014**. Acesso a **20.502 endereços** de quem havia assinado a Declaração de Setembro; onda 1 com **5.496** respostas (27%), onda 2 com **3.921** das 5.496 (71%), análise em **N=2.646**. Tudo na **folha 9**.
+
+**Os dois defeitos que o desenho resolve estão nomeados na folha 4:** não seleciona pela variável dependente, porque mede participantes **e** não participantes, e não usa dado retrospectivo, porque pergunta o quadro **antes** do evento.
+
+> **E eles escolhem o caso para que seja DIFÍCIL achar efeito** (folha 10): todos os respondentes já pertencem ao potencial de mobilização, e a plataforma da coalizão é ampla — o que eleva o alinhamento de todos. **É desenho conservador, e isso muda como se lê o tamanho do efeito.**
+
+### 15.3 Como o alinhamento foi medido
+
+O texto-plataforma virou **76 componentes de quadro**, em 5 temas e 25 subtemas (folha 11). Quatro perguntas abertas de diagnóstico e prognóstico; respostas partidas em quase-sentenças; cada uma julgada congruente ou não. **Krippendorff: .75** para o número de quase-sentenças, **.72** para as congruentes, **.64** para as incongruentes (folha 12).
+
+Duas independentes: **`number aligned`**, o número **absoluto** de congruentes, com teto em 5 porque só 8% escreveram mais (folha 12), e **`share aligned`**, o **relativo** (folha 13). Duas dependentes na folha 13: intenção (45% sim, 31% talvez, 24% não) e participação (36%); a tabulação cruzada é a Tabela 1, na folha 24.
+
+### 15.4 O resultado
+
+| o que | medida | folha |
+|:--|:--|:--|
+| alinhamento → **intenção** | B=.141, p<.001 (sim × talvez); B=.126, p=.002 (sim × não); **Wald 16,64, p<.001** | 15 |
+| probabilidades previstas | **34%** de `sim` com alinhamento 0 · **50%** com alinhamento 5 | 15 |
+| `share aligned` → intenção | **Wald 5,21, p=.074** — apenas marginal | 15 |
+| alinhamento → **participação**, sem a intenção | B=.076, p=.021 | 16 |
+| alinhamento → participação, **com** a intenção | **o efeito desaparece** — mediação integral | 16 |
+| contribuição ao ajuste | **.006** de Pseudo R² — contra **.072** de **ser convidado** | 17 |
+
+**Duas coisas, e as duas importam.** O efeito **existe e é mediado**: *"the effect of frame alignment on participation is fully mediated by the intention to participate"* (folha 16). E o efeito **é pequeno**, dito por eles: *"Arguably, this effect size on intention is rather small, perhaps even surprisingly small, given the theoretical importance granted to frame alignment in micromobilization theories"* (folha 17).
+
+> **A premissa que a peça ataca está no resumo, folha 2:** *"the positive effect of frame alignment on protest participation has mostly been approached as an assumption rather than as an empirical question"*. **É o mesmo tipo de defeito que este projeto persegue** — afirmação tratada como dada porque é central, e não porque foi medida.
+
+### 15.5 A tese que interessa ao desenho — muito em comum, não tudo em comum
+
+O número **absoluto** prediz melhor que o **relativo**, e a leitura que eles fazem disso está na folha 18: *"it is more important to have a lot in common with the protest organizers than to have everything in common"*, e *"This means that people who disagree with an SMO on some issues are not less willing to protest if they still share many other beliefs with the organizers"*.
+
+**E a condição de contorno está na folha 19:** o alinhamento pesaria **mais** *"when, for instance, the cost of participation increases, or when the frames of the SMO become more narrow"*.
+
+**Por que esta é a peça certa para PT-07, que é o uso declarado na triagem.** PT-07 codifica articulação e elaboração de quadro pelo núcleo político, não alinhamento a um público — a distinção está escrita no registro desde 18/10/2026. Esta peça não mede a articulação: mede o que o alinhamento **entrega** quando o público já é simpatizante, e entrega pouco e por mediação. **O que ela autoriza dizer é negativo e é útil:** congruência ideacional, isoladamente, não é o que move simpatizante a ato — e a variável que move é relacional, **ser convidado**, com contribuição ao ajuste uma ordem de magnitude maior (.072 contra .006).
+
+### 15.6 O limite que os autores declaram — e é exatamente onde mora a nossa pergunta
+
+Na folha 18: *"we cannot draw conclusions about the very first stage of the micromobilization process"*, porque todos os respondentes já a haviam passado, e *"we still know rather little about the early phases of mobilization"*.
+
+> **A primeira fase é a formação do potencial de mobilização — e é precisamente a fase da pergunta sobre 2013.** A questão aberta na frente bibliográfica é se a **zona de indefinição** sobre quem promovia os protestos, produzida pela massificação da segunda metade de junho, é lida pelos contramovimentos conservadores como oportunidade de intervenção. **Isso é formação de potencial, não ativação de simpatizante.** Esta peça, portanto, **não sustenta a cadeia do projeto** — e sustenta a afirmação de que a literatura do alinhamento não mediu essa fase. **É uma negativa ancorada, e vale como tal.**
+
+### 15.7 Duas cifras da própria peça que não fecham entre si
+
+**A prosa da folha 13 diz média de 3,17 componentes alinhados. O Apêndice, folha 27, dá 3,03** para `Number aligned` — que ali está codificada com **teto em 5**.
+
+As duas definições diferem, e **a peça não diz qual cifra é de qual**. Então **nenhuma das duas pode ser citada como "a média"** sem a ressalva. **Fica declarado, não resolvido** — e não é errata da peça, porque ela não afirma que as duas sejam a mesma coisa.
+
+### 15.8 Três das 43 da camada A estão nas referências dela
+
+Medido por casamento de título inteiro normalizado, com controle positivo (Snow *et al.*, 1986, está na lista) e negativo:
+
+| peça | estado na camada A | rota |
+|:--|:--|:--|
+| Snow, Vliegenthart e Ketelaars, *The Framing Perspective on Social Movements* | **LIDO** | CORPUS |
+| McCarthy e Zald (1977), *Resource Mobilization and Social Movements* | **IMPEDIDO** | — |
+| Benford e Snow (2000), *Framing Processes and Social Movements* | **PENDENTE** | **FECHADO**, `closed` |
+
+**A terceira é a que o codebook citava em `marco_teorico` até 21/10/2026**, quando Snow e Benford (2000) saiu do campo. Ela segue **fechada** e segue **não lida** — e o limite declarado em PT-07 continua valendo: ter lido quem a cita não autoriza citá-la.
+
+### 15.9 A peça cita a NOSSA âncora com ano e página inicial diferentes
+
+O codebook ancora PT-07 em Snow, Vliegenthart e Ketelaars e cita **2019, pp. 392-410** — que é o que a **capa do próprio depósito declara em APA**, na folha 1 daquela peça. **De Vydt e Ketelaars citam a mesma obra como 2018, pp. 393-410** (folha 20), e o OpenAlex registra o ano como **2018**.
+
+> **Não é defeito nosso: a nossa versão vem da declaração da própria peça.** Mas é uma demonstração ao vivo da lição que este repositório persegue — *cifra conferida apenas na citação de terceiro é cifra sem lastro* —, e desta vez **o terceiro é um artigo revisado por pares**, com **página inicial** divergindo em uma unidade e **ano** em um ano. **Quem copiasse a referência deles citaria a nossa âncora errada por duas vias.**
+
+### 15.10 O que a leitura moveu, e a frase que ela falsificou
+
+| cifra | antes | depois |
+|:--|--:|--:|
+| `camada_a_lidos` | 16 | **17** |
+| `camada_a_pendentes` | 17 | **16** |
+| rotas (CORPUS 18 · ABERTO 2 · VITRINE 2 · FECHADO 21) | — | **inalteradas** |
+
+A soma fecha: **16 + 17 + 7 + 3 = 43**.
+
+> **E a oração que eu consertei em 27/11 ficou falsa em dois pontos no mesmo movimento.** Ela dizia *"a que falta para somar 17 **já tem arquivo no corpus**, De Vydt e Ketelaars (2020), coletada em 27/11/2026 e **ainda por ler**"*. Depois da leitura, **não falta mais nenhuma** e **ela não está mais por ler**. Reescrita para dizer que as duas fatias cobrem as pendentes por inteiro desde 02/12, e que a base caiu de 17 para 16 **sem que nenhuma das duas cifras fosse remedida**.
+
+**E a base declarada das duas cifras à mão mudou de 17 para 16** — em `o_que` e em `fonte`, com a razão escrita: o denominador caiu porque uma peça saiu das pendentes, **não porque houve nova tentativa de rede**. Os valores seguem medidos em 27/11/2026. **A nota de 27/11 que explicava por que `2 + 14 = 16` numa base de 17 ficou obsoleta no mesmo ato, e saiu.**
+
+### 15.11 ERRATA do mesmo dia, e é minha
+
+**A primeira versão do registro de leitura trouxe folhas ESTIMADAS, não medidas.** Eu as inferi da ordem de leitura no texto achatado, e **quase todas saíram deslocadas de uma a duas** — a capa do IRUA e a folha de título deslocam a contagem, e o texto achatado não revela isso. O que eu havia escrito e o que foi medido: o caso e a amostra, folha 7 → **9**; os 76 componentes, folha 9 → **11**; Krippendorff, folha 10 → **12**; a média da prosa, folha 11 → **13**; as probabilidades previstas, folha 14 → **15**; a contribuição ao ajuste, folha 16 → **17**; *"more important to have a lot in common"*, folha 17 → **18**; a condição de contorno, folha 18 → **19**.
+
+**Todas foram remedidas por âncora de texto antes de o campo ser regravado**, e a numeração foi provada por controle externo antes disso. **A lição é a de sempre, numa forma nova: localizador derivado da ordem de leitura é localizador inferido** — e aqui o deslocamento era pequeno, constante e completamente invisível na prosa.
+
+### 15.12 O que NÃO foi feito, e por quê
+
+- **A peça não ancora registro.** Promovê-la a âncora de PT-07 é decisão do pesquisador.
+- **Não escrevi a guarda da aritmética das duas cifras à mão** — um `assert` de que `barradas_no_cliente + sem_deposito == camada_a_pendentes`, que teria pegado sozinho o defeito desta vez e o de 27/11. É guarda nova sobre cifra medida à mão, e fica **proposta**.
+- **A oração do periódico único lê mal com o valor zero:** a linha gerada diz *"**0 das 16** estão num só periódico, a *Mobilization*"*. Não é falsa, e o zero é anterior a hoje — a leva da *Mobilization* o zerou. Mas é a forma que a lição *"releia a frase com o valor novo, e com zero"* prevê, e **consertá-la muda texto gerado que não nasceu deste pedido**.

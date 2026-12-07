@@ -34,9 +34,9 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "scripts"))
+import corpus  # noqa: E402
 
 AGENDA = RAIZ / "docs/PENDENCIAS-ANALITICAS.md"
-LEDGER = RAIZ / "data/ordem_de_ataque.json"
 MANIFESTO = RAIZ / "Fontes/MANIFESTO-CORPUS.csv"
 
 ABRE = ("<!-- ORDEM-DE-ATAQUE: gerado por scripts/gerar_ordem_de_ataque.py a partir "
@@ -56,7 +56,7 @@ def mil(n):
 
 
 def ledger():
-    return json.loads(io.open(LEDGER, encoding="utf-8").read())
+    return corpus.ledger()
 
 
 def registro_leitura():
@@ -118,8 +118,7 @@ def guarda_g4(d):
     # e justamente onde afirmacao de leitura mora -- ele fala das pecas
     # NAO_LIDO, dos capitulos nao lidos de Beach e Pedersen e das seis
     # pecas nao abertas da coletanea.
-    dec = json.loads(io.open(str(RAIZ / "data/decisoes_abertas.json"),
-                             encoding="utf-8").read())
+    dec = corpus.decisoes()
     for i, par in enumerate(dec.get("antes", []), 1):
         unidades.append(("decisoes/antes[%d]" % i, par))
     for x in dec["decisoes"]:
@@ -187,8 +186,7 @@ def medir_codebook():
     não entra nessa conta."""
     import conferir_paginas  # a linha de base dos parciais vive lá, e o passo 7 a vigia
 
-    dados = json.loads(io.open(RAIZ / "process_tracing_8jan_eventos.json",
-                               encoding="utf-8").read())
+    dados = corpus.codebook()
     eventos = dados["eventos"]
     sem_pagina = [e for e in eventos if not (e.get("fonte_pagina") or "").strip()]
     com_pdf = []
@@ -232,8 +230,7 @@ def medir_corpus(censo_linhas):
     foram LIDAS". São referentes diferentes — no eixo 13, seis ancoram e
     dezoito estão lidas — e `faltam` subtraía ancoragem do total para
     chamar o resto de não lido. **A cifra correta no referente errado.**"""
-    with io.open(MANIFESTO, encoding="utf-8-sig") as f:
-        linhas = list(csv.DictReader(f))
+    linhas = corpus.manifesto()
     assert linhas, "manifesto vazio: rode gerar_manifesto_corpus.py"
 
     def paginas(itens):

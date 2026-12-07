@@ -53,10 +53,10 @@ from collections import defaultdict
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 os.chdir(RAIZ)
+sys.path.insert(0, os.path.join(RAIZ, "scripts"))
+import corpus  # noqa: E402
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-MANIFESTO = "Fontes/MANIFESTO-CORPUS.csv"
-CODEBOOK = "process_tracing_8jan_eventos.json"
 DECLARACAO = "data/estado_de_leitura.json"
 SAIDA = "docs/referencial/05_REGISTRO-DE-LEITURA.md"
 
@@ -318,11 +318,9 @@ def censo(raiz="."):
 
     Devolve (linhas, falhas, decl, por_caminho).
     """
-    man = list(csv.DictReader(io.open(os.path.join(raiz, MANIFESTO),
-                                      encoding="utf-8-sig")))
+    man = corpus.manifesto(raiz)
     por_caminho = {x["caminho"]: x for x in man}
-    dados = json.loads(io.open(os.path.join(raiz, CODEBOOK),
-                               encoding="utf-8").read())
+    dados = corpus.codebook(raiz)
     decl = json.loads(io.open(os.path.join(raiz, DECLARACAO),
                               encoding="utf-8").read())
     pecas = decl["pecas"]

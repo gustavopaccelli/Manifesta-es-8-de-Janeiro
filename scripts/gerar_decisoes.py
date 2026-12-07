@@ -40,9 +40,11 @@ import re
 import sys
 from pathlib import Path
 
+import sys as _sys
 RAIZ = Path(__file__).resolve().parent.parent
+_sys.path.insert(0, str(RAIZ / "scripts"))
+import corpus  # noqa: E402
 AGENDA = RAIZ / "docs/PENDENCIAS-ANALITICAS.md"
-LEDGER = RAIZ / "data/decisoes_abertas.json"
 
 ABRE = ("<!-- DECISOES-PENDENTES: gerado por scripts/gerar_decisoes.py a partir "
         "de data/decisoes_abertas.json. Não editar à mão: o ciclo sobrescreve. -->")
@@ -54,7 +56,7 @@ PALAVRA = {0: "nenhuma", 1: "uma", 2: "duas", 3: "três", 4: "quatro",
 
 
 def ledger():
-    return json.loads(io.open(str(LEDGER), encoding="utf-8").read())
+    return corpus.decisoes()
 
 
 def secoes_da_agenda():

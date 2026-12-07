@@ -27,6 +27,8 @@ from datetime import date
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ / "scripts"))
+import corpus  # noqa: E402
 AGENDA = RAIZ / "docs/PENDENCIAS-ANALITICAS.md"
 
 ABRE = ("<!-- PAINEL: gerado por scripts/gerar_painel.py. Não editar à mão: "
@@ -77,18 +79,12 @@ def passos_do_ciclo(ciclo):
 
 
 def medir():
-    cb = json.loads((RAIZ / "process_tracing_8jan_eventos.json")
-                    .read_text(encoding="utf-8"))
-    ev = cb["eventos"]
-    with io.open(str(RAIZ / "Fontes/MANIFESTO-CORPUS.csv"),
-                 encoding="utf-8-sig") as fh:
-        man = list(csv.DictReader(fh))
+    ev = corpus.codebook()["eventos"]
+    man = corpus.manifesto()
     ciclo = (RAIZ / "scripts/ciclo.sh").read_text(encoding="utf-8")
     vi = (RAIZ / "scripts/verificar_integridade.py").read_text(encoding="utf-8")
-    led = json.loads((RAIZ / "data/ordem_de_ataque.json")
-                     .read_text(encoding="utf-8"))
-    dec = json.loads((RAIZ / "data/decisoes_abertas.json")
-                     .read_text(encoding="utf-8"))
+    led = corpus.ledger()
+    dec = corpus.decisoes()
 
     classes = Counter(e["status_classe"] for e in ev)
     pdfs = [r for r in man if r["caminho"].lower().endswith(".pdf")]

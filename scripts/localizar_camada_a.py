@@ -286,6 +286,22 @@ LIDOS = {
         "Fontes/05_Bibliografia-teorica/"
         "DE-VYDT-KETELAARS_Linking-consensus-to-action_"
         "Social-Movement-Studies-20-4_2020_postprint.pdf"),
+    # ACRESCENTADAS EM 07/12/2026, a pedido do pesquisador, que baixou as duas
+    # abertas e as enviou. Lidas integralmente, com paginação impressa
+    # conferida na primeira página. NENHUM registro do codebook as cita hoje:
+    # a leitura fecha o estado da camada A, não ancora afirmação.
+    "10.1177/1065912920919494": (
+        "07/12",
+        "integral, 12 p. — impressa = PDF + 0; artigo de Sullivan sobre repressão "
+        "de protesto e capacidade estatal subnacional, com dados do México em 2005",
+        "Fontes/05_Bibliografia-teorica/"
+        "SULLIVAN_Subnational-state-capacity-repression-protest.pdf"),
+    "10.1177/2056305118764431": (
+        "07/12",
+        "integral, 11 p. — impressa = PDF + 0; artigo de Ekman sobre a mobilização "
+        "antirrefugiados do Soldiers of Odin nas redes sociais e na imprensa",
+        "Fontes/05_Bibliografia-teorica/"
+        "EKMAN_Anti-refugee-mobilization-social-media.pdf"),
 }
 
 # Impedimento declarado, para a conta não sugerir que só falta querer.
@@ -493,6 +509,9 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
         "COLLIER_Understanding-process-tracing_PS-44-4_2011.pdf",
         "Causal_mechanisms_in_social_science_LeapSpace.docx",
         "DE-VYDT-KETELAARS_Linking-consensus-to-action_Social-Movement-Studies-20-4_2020_postprint.pdf",
+        # ACRESCENTADO EM 07/12/2026: arquivos enviados pelo pesquisador, lidos e
+        # declarados em LIDOS na mesma data (camada A, sem registro ancorado).
+        "EKMAN_Anti-refugee-mobilization-social-media.pdf",
         "ELLEFSEN_Unintended-consequences-of-escalated-repression_Mobilization-26-1_2021.pdf",
         "Framing_process_and_alignment_LeapSpace.docx",
         "GONZALEZ-BAILON-BORGE-HOLTHOEFER-RIVERO-MORENO_Dynamics-of-protest-recruitment-through-an-online-network_Scientific-Reports-1_2011.pdf",
@@ -509,6 +528,7 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
         "SNOW-BENFORD-McCAMMON-HEWITT-FITZGERALD_Framing-perspective-25-anos_Mobilization-19-1_2014.pdf",
         "SNOW-DELLA-PORTA-KLANDERMANS-McADAM_Wiley-Blackwell-Encyclopedia-of-Social-and-Political-Movements_2013.pdf",
         "SNOW-VLIEGENTHART-KETELAARS_The-framing-perspective-on-social-movements_Wiley-Blackwell-Companion-2ed_2019.pdf",
+        "SULLIVAN_Subnational-state-capacity-repression-protest.pdf",
         "TARROW_O-poder-em-movimento_Vozes-2009.pdf",
         "process-tracing-research-designs-a-practical-guide.pdf",
     ),

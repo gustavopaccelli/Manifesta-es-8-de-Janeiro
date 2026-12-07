@@ -23,6 +23,16 @@
     "guarda confere que o arquivo existe e traz a seção."
   ],
   "pecas": {
+    "Fontes/05_Bibliografia-teorica/SULLIVAN_Subnational-state-capacity-repression-protest.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 12 p.; paginação impressa = PDF; artigo sobre repressão de protesto e capacidade estatal subnacional no México (2005). Nenhum registro do codebook a cita",
+      "registrado_em": "docs/analise/16_CAMADA-A-MOBILIZATION.md"
+    },
+    "Fontes/05_Bibliografia-teorica/EKMAN_Anti-refugee-mobilization-social-media.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 11 p.; paginação impressa = PDF; estudo do Soldiers of Odin nas redes sociais, na mídia alternativa e na imprensa sueca (2016). Nenhum registro do codebook o cita",
+      "registrado_em": "docs/analise/16_CAMADA-A-MOBILIZATION.md"
+    },
     "Fontes/05_Bibliografia-teorica/BEACH-PEDERSEN_Process-Tracing-Methods_Michigan-2013.pdf": {
       "estado": "LIDO_PARCIAL",
       "o_que": "capítulos 1 a 3 (p. 1-44 impressas) e Apêndice A (p. 163-170); offset impressa = PDF − 8",

@@ -69,6 +69,23 @@ DICIONARIO = [
 # identificação oficial mas não foi localizado em domínio oficial — distinção que
 # precisa ficar declarada em pesquisa científica.
 PROCEDENCIA = {
+    # SULLIVAN e EKMAN, ACRESCENTADOS EM 07/12/2026: o pesquisador baixou os dois
+    # PDFs da SAGE e os enviou. A rota fica aqui para o manifesto não ficar
+    # com "NAO DECLARADA".
+    "Fontes/05_Bibliografia-teorica/SULLIVAN_Subnational-state-capacity-repression-protest.pdf":
+        ("SAGE (journals.sagepub.com), arquivo enviado pelo pesquisador em 07/12/2026; "
+         "OpenAlex registra publishedVersion, cc-by", "literatura",
+         "SULLIVAN, Heather. 'Subnational State Capacity and the Repression of Protest: "
+         "Evidence from Mexico'. Political Research Quarterly, 2020. DOI 10.1177/1065912920919494. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: nenhum registro do codebook a cita. "
+         "Entrou na camada A pela triagem das sinteses."),
+    "Fontes/05_Bibliografia-teorica/EKMAN_Anti-refugee-mobilization-social-media.pdf":
+        ("SAGE (journals.sagepub.com), arquivo enviado pelo pesquisador em 07/12/2026; "
+         "licença CC BY-NC 4.0 impressa na primeira página", "literatura",
+         "EKMAN, Mattias. 'Anti-refugee Mobilization in Social Media: The Case of Soldiers of Odin'. "
+         "Social Media + Society, jan.-mar. 2018. DOI 10.1177/2056305118764431. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: nenhum registro do codebook a cita. "
+         "Entrou na camada A pela triagem das sinteses."),
     # OS DOIS DO IPHAN, ACRESCENTADOS EM 05/11/2026. Eles entraram no
     # manifesto em 28/10 (8b16372) SEM entrar aqui, de modo que a linha
     # do manifesto carregava uma rota que este gerador nao reproduz --

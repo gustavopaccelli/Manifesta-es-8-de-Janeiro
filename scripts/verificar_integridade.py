@@ -455,7 +455,12 @@ def main():
         # serve a PT-07 pelo uso declarado na triagem. E a UNICA das 24 pecas
         # nao lidas da camada A que MELHOROU de acesso entre o cache de
         # 13/10/2026 e a consulta ao vivo de hoje: era `closed` e e `green`.
-        BASE = (80, 12764, 25, 7092)
+        # MOVIDA EM 07/12/2026: entraram SULLIVAN (2020, PRQ 12 p.) e EKMAN
+        # (2018, Social Media + Society 11 p.), enviadas pelo pesquisador, lidas
+        # integralmente e declaradas em LIDOS e data/estado_de_leitura.json.
+        # 80 -> 82 PDFs, 12.764 -> 12.787 paginas. A DOCUMENTAL SEGUE 25 / 7.092:
+        # ambas sao literatura teorica, nao documento oficial.
+        BASE = (82, 12787, 25, 7092)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "

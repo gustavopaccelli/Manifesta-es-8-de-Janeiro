@@ -100,6 +100,10 @@ if hasattr(sys.stdout, "reconfigure"):          # cp1252 já abortou script dest
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")   # projeto no meio
 
 RAIZ = Path(__file__).resolve().parent.parent
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 SINTESES = RAIZ / "Fontes/05_Bibliografia-teorica"
 CACHE = RAIZ / "data/external/crossref_cache.jsonl"
 CSV_OUT = RAIZ / "data/processed/dois_sinteses_leapspace.csv"
@@ -272,10 +276,7 @@ def sem_doi():
 
 
 def cache_lido():
-    if not CACHE.exists():
-        return {}
-    with CACHE.open(encoding="utf-8", newline="") as fh:
-        return {r["doi"]: r for r in (json.loads(l) for l in fh if l.strip())}
+    return corpus.cache_crossref()
 
 
 def pegar(url):

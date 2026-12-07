@@ -20,6 +20,10 @@ _LEDGER = "data/ordem_de_ataque.json"
 _DECISOES = "data/decisoes_abertas.json"
 _CODEBOOK = "process_tracing_8jan_eventos.json"
 _MANIFESTO = "Fontes/MANIFESTO-CORPUS.csv"
+_TRIAGEM = "data/processed/triagem_dois.csv"
+_CAMADA_A = "data/processed/camada_a_acesso.csv"
+_CACHE_CROSSREF = "data/external/crossref_cache.jsonl"
+_CACHE_OPENALEX = "data/external/openalex_cache.jsonl"
 
 # Campos obrigatórios de cada fonte. Lista manual: quando o JSON ou o CSV
 # muda de versão, esta constante precisa acompanhar.
@@ -27,6 +31,8 @@ CAMPOS_LEDGER = ("tarefas", "antes", "depois")
 CAMPOS_DECISOES = ("decisoes", "antes", "depois")
 CAMPOS_CODEBOOK = ("metadados", "eventos")
 COLUNAS_MANIFESTO = ("caminho", "sha256", "documental", "procedencia")
+COLUNAS_TRIAGEM = ("camada", "doi")
+COLUNAS_CAMADA_A = ("estado", "doi")
 
 
 class CorpusDivergente(Exception):
@@ -76,3 +82,50 @@ def manifesto(raiz=None):
         raise CorpusDivergente(
             "%s sem as colunas %s" % (caminho.name, ", ".join(ausentes)))
     return linhas
+
+
+def _linhas_csv(caminho, colunas):
+    """Lê um CSV (com BOM, se houver) e confere as colunas declaradas."""
+    with io.open(str(caminho), encoding="utf-8-sig", newline="") as fh:
+        linhas = list(csv.DictReader(fh))
+    if linhas:
+        ausentes = [c for c in colunas if c not in linhas[0]]
+        if ausentes:
+            raise CorpusDivergente(
+                "%s sem as colunas %s" % (caminho.name, ", ".join(ausentes)))
+    return linhas
+
+
+def _cache_jsonl(caminho, chave):
+    """Um cache JSONL indexado pela chave. Ausência do arquivo é cache vazio,
+    não erro: é a situação da primeira execução."""
+    if not caminho.exists():
+        return {}
+    with io.open(str(caminho), encoding="utf-8") as fh:
+        registros = [json.loads(l) for l in fh if l.strip()]
+    for reg in registros:
+        if chave not in reg:
+            raise CorpusDivergente(
+                "%s: registro sem o campo %s" % (caminho.name, chave))
+    return {reg[chave]: reg for reg in registros}
+
+
+def triagem(raiz=None):
+    """A triagem dos DOIs das sínteses. Uma linha por DOI, com a camada."""
+    return _linhas_csv(_caminho(raiz, _TRIAGEM), COLUNAS_TRIAGEM)
+
+
+def camada_a_acesso(raiz=None):
+    """O arquivo de acesso da camada A. Uma linha por rota."""
+    return _linhas_csv(_caminho(raiz, _CAMADA_A), COLUNAS_CAMADA_A)
+
+
+def cache_crossref(raiz=None):
+    """Cache do CrossRef/DataCite, indexado por DOI."""
+    return _cache_jsonl(_caminho(raiz, _CACHE_CROSSREF), "doi")
+
+
+def cache_openalex(raiz=None):
+    """Cache do OpenAlex, indexado por DOI consultado. Ver `cache_lido`
+    em localizar_camada_a.py, que ainda lê o arquivo para a prova negativa."""
+    return _cache_jsonl(_caminho(raiz, _CACHE_OPENALEX), "doi_consultado")

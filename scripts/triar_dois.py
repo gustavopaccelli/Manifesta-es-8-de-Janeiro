@@ -71,6 +71,10 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 RAIZ = Path(__file__).resolve().parent.parent
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 CSV_IN = RAIZ / "data/processed/dois_sinteses_leapspace.csv"
 CSV_OUT = RAIZ / "data/processed/triagem_dois.csv"
 CACHE = RAIZ / "data/external/crossref_cache.jsonl"
@@ -348,8 +352,7 @@ def main():
             camada, uso = "—", "DOI inexistente; ver NAO_EXISTEM em verificar_dois_sinteses.py"
         saida.append(dict(r, camada=camada, uso=uso, origem="DOI impresso na síntese"))
 
-    cache = {reg["doi"]: reg for reg in (json.loads(l) for l in
-             CACHE.read_text(encoding="utf-8").splitlines() if l.strip())}
+    cache = corpus.cache_crossref()
     for doi, (camada, uso) in RECUPERADOS.items():
         reg = cache.get(doi)
         assert reg and reg["situacao"].startswith("CONFIRMADO"), (

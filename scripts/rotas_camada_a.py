@@ -22,6 +22,10 @@ import urllib.request
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 RAIZ = r"D:/Projetos/Manifestações 8 de Janeiro"
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 ENTRADA = os.path.join(RAIZ, "data/processed/camada_a_acesso.csv")
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SAIDA = os.path.join(AQUI, "locais.jsonl")
@@ -31,8 +35,7 @@ API = "https://api.openalex.org/works/doi:"
 
 
 def pendentes():
-    with io.open(ENTRADA, encoding="utf-8-sig", newline="") as fh:
-        return [r for r in csv.DictReader(fh) if r["estado"] == "PENDENTE"]
+    return [r for r in corpus.camada_a_acesso(RAIZ) if r["estado"] == "PENDENTE"]
 
 
 def consultar(doi):

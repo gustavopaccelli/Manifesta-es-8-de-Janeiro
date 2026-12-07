@@ -63,6 +63,10 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 RAIZ = Path(__file__).resolve().parent.parent
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 TRIAGEM = RAIZ / "data/processed/triagem_dois.csv"
 CACHE = RAIZ / "data/external/openalex_cache.jsonl"
 SAIDA = RAIZ / "data/processed/camada_a_acesso.csv"
@@ -429,8 +433,7 @@ def rota(linha, reg):
 
 
 def carregar():
-    with io.open(TRIAGEM, encoding="utf-8-sig") as f:
-        return [r for r in csv.DictReader(f) if r["camada"] == "A"]
+    return [r for r in corpus.triagem() if r["camada"] == "A"]
 
 
 # =============================================================================

@@ -33,6 +33,10 @@ import json
 import os
 import sys
 from collections import Counter
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -152,8 +156,7 @@ G = {
     "PT-62":  ("campo derrotado", "DP", "'perseguição política' diagnostica; 'anistia' é o prognóstico"),
 }
 
-dados = json.loads(io.open("process_tracing_8jan_eventos.json",
-                           encoding="utf-8").read())
+dados = corpus.codebook()
 ids = [e["id"] for e in dados["eventos"]]
 J = {e["id"]: e for e in dados["eventos"]}
 

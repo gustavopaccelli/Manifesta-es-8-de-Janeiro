@@ -97,6 +97,10 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 RAIZ = Path(__file__).resolve().parent.parent
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 JSON_IN = RAIZ / "process_tracing_8jan_eventos.json"
 SAIDA = RAIZ / "data/processed/campo_multiorganizacional.csv"
 
@@ -309,8 +313,7 @@ HTML_OUT = RAIZ / "reports/figures/campo_multiorganizacional.html"
 
 
 def carregar():
-    with io.open(JSON_IN, encoding="utf-8") as f:
-        regs = json.load(f)["eventos"]
+    regs = corpus.codebook()["eventos"]
     return {r["id"]: r for r in regs}, regs
 
 

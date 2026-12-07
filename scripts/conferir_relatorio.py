@@ -32,6 +32,11 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 JSON_P = RAIZ / "process_tracing_8jan_eventos.json"
 MD_P = RAIZ / "reports/process_tracing_8jan_relatorio.md"
 
@@ -122,7 +127,7 @@ def rotulo_da_citacao(celula, fim, ancoras):
 
 
 def main():
-    dados = json.loads(JSON_P.read_text(encoding="utf-8"))
+    dados = corpus.codebook()
     J = {e["id"]: e for e in dados["eventos"]}
     n_json = int(dados["metadados"]["n_subeventos"])
     bruto = MD_P.read_text(encoding="utf-8")

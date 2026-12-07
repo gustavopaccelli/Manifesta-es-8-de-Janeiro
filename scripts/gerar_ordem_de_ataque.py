@@ -37,7 +37,6 @@ sys.path.insert(0, str(RAIZ / "scripts"))
 import corpus  # noqa: E402
 
 AGENDA = RAIZ / "docs/PENDENCIAS-ANALITICAS.md"
-MANIFESTO = RAIZ / "Fontes/MANIFESTO-CORPUS.csv"
 
 ABRE = ("<!-- ORDEM-DE-ATAQUE: gerado por scripts/gerar_ordem_de_ataque.py a partir "
         "de data/ordem_de_ataque.json. Não editar à mão: o ciclo sobrescreve. -->")

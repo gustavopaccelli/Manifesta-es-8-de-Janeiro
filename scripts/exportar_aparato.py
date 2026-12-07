@@ -32,6 +32,10 @@ import subprocess
 import sys
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 os.chdir(RAIZ)
 
 MANIFESTO = "Fontes/MANIFESTO-CORPUS.csv"
@@ -52,8 +56,7 @@ def main():
         print("X manifesto ausente — rode primeiro "
               "python scripts/gerar_manifesto_corpus.py")
         return 1
-    with io.open(MANIFESTO, encoding="utf-8-sig", newline="") as fh:
-        man = {r["caminho"]: r for r in csv.DictReader(fh)}
+    man = {r["caminho"]: r for r in corpus.manifesto()}
 
     todos = versionados()
     # INCLUSAO POR AUTORIZACAO, nao exclusao por caminho. A primeira versao deste

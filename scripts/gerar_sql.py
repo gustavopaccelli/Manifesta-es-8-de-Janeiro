@@ -22,6 +22,10 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 FONTE = RAIZ / "process_tracing_8jan_eventos.json"
 TAREFAS = RAIZ / "data" / "ordem_de_ataque.json"
 DECISOES = RAIZ / "data" / "decisoes_abertas.json"
@@ -89,9 +93,9 @@ def tabela(nome, linhas, pk=None):
 
 
 def montar():
-    ev = ler(FONTE)
-    tarefas = ler(TAREFAS)["tarefas"]
-    decisoes = ler(DECISOES)["decisoes"]
+    ev = corpus.codebook()
+    tarefas = corpus.ledger()["tarefas"]
+    decisoes = corpus.decisoes()["decisoes"]
     pecas = linhas_de(ler(LEITURA)["pecas"])
 
     meta = ev["metadados"]
@@ -174,7 +178,7 @@ def main():
     blocos, dados = montar()
     escrever_sql(blocos)
     construir_db()
-    n_sub = ler(FONTE)["metadados"]["n_subeventos"]
+    n_sub = corpus.codebook()["metadados"]["n_subeventos"]
     falhas = conferir(dados, n_sub)
     if falhas:
         print("X gerar_sql: o banco diverge do JSON")

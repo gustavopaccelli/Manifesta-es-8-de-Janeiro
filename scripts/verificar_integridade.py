@@ -25,6 +25,10 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 sys.path.insert(0, str(RAIZ / "scripts"))
 
 from gerar_codebook import CABECALHOS, PROCEDENCIA  # noqa: E402
@@ -68,7 +72,7 @@ def cabecalho(n, titulo):
 
 
 def main():
-    dados = json.loads(JSON_P.read_text(encoding="utf-8"))
+    dados = corpus.codebook()
     eventos = dados["eventos"]
     campos = list(CABECALHOS.keys())
 
@@ -755,8 +759,7 @@ def main():
         print("  X manifesto ausente — regere com "
               "python scripts/gerar_manifesto_corpus.py")
     else:
-        with _io.open(str(MAN), encoding="utf-8-sig", newline="") as _fh:
-            man = {r["caminho"]: r for r in _csv.DictReader(_fh)}
+        man = {r["caminho"]: r for r in corpus.manifesto()}
         em_disco = {p.relative_to(RAIZ).as_posix()
                     for p in (RAIZ / "Fontes").rglob("*.pdf")}
         # OS ANEXOS NAO-PDF QUE ANCORAM REGISTRO, desde 16/10/2026 (item 62). A
@@ -900,9 +903,7 @@ def main():
     _rd = (RAIZ / "README.md").read_text(encoding="utf-8")
     _ci = (RAIZ / "scripts/ciclo.sh").read_text(encoding="utf-8")
     _vi = (RAIZ / "scripts/verificar_integridade.py").read_text(encoding="utf-8")
-    with _io10.open(str(RAIZ / "Fontes/MANIFESTO-CORPUS.csv"),
-                    encoding="utf-8-sig") as _fh10:
-        _man = list(_csv10.DictReader(_fh10))
+    _man = corpus.manifesto()
     _pdf = [r for r in _man if r["caminho"].lower().endswith(".pdf")]
     _docpdf = [r for r in _pdf
                if r.get("documental", "").strip().lower() == "sim"]

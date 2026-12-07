@@ -47,6 +47,11 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 JSON_P = RAIZ / "process_tracing_8jan_eventos.json"
 sys.path.insert(0, str(RAIZ / "scripts"))
 from conferir_paginas import CAMPO_BASE, CAMPOS_DE_PROSA  # noqa: E402
@@ -210,7 +215,7 @@ def montar(dados, pares):
 
 
 def autoteste():
-    dados = json.load(io.open(str(JSON_P), encoding="utf-8"))
+    dados = corpus.codebook()
     pares, falhas = guarda(dados, falar=False)
     assert not falhas, falhas
     assert pares, "nenhuma díade declarada — a tabela não tem o que dizer"
@@ -252,7 +257,7 @@ def main():
     if "--autoteste" in sys.argv:
         autoteste()
         return 0
-    dados = json.load(io.open(str(JSON_P), encoding="utf-8"))
+    dados = corpus.codebook()
     print("DÍADES DO PROCESSO")
     pares, falhas = guarda(dados)
     if falhas:

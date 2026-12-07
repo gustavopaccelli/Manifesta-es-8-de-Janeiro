@@ -17,6 +17,11 @@ from datetime import date
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 JSON_P = RAIZ / "process_tracing_8jan_eventos.json"
 SAIDA = RAIZ / "reports/AUDITORIA-FONTES.md"
 
@@ -39,7 +44,7 @@ def linhas_caderno():
 
 
 def main():
-    dados = json.loads(JSON_P.read_text(encoding="utf-8"))
+    dados = corpus.codebook()
     eventos = dados["eventos"]
     reg_docs = dados["metadados"]["registro_documentos"]
     cod = {v: k for k, v in reg_docs.items()}

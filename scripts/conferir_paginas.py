@@ -74,6 +74,10 @@ import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 JSON_P = RAIZ / "process_tracing_8jan_eventos.json"
 
 try:
@@ -1157,7 +1161,7 @@ def main():
     todos = "--todos" in sys.argv
     verboso = "-v" in sys.argv or "--verboso" in sys.argv
 
-    dados = json.loads(JSON_P.read_text(encoding="utf-8"))
+    dados = corpus.codebook()
     docs = dados["metadados"]["registro_documentos"]
     eventos = {e["id"]: e for e in dados["eventos"]}
 

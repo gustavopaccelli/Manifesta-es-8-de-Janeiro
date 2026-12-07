@@ -41,6 +41,10 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 RAIZ = Path(__file__).resolve().parent.parent
+import sys as _s_corpus, os as _o_corpus
+_s_corpus.path.insert(0, _o_corpus.path.dirname(_o_corpus.path.abspath(__file__)))
+import corpus  # noqa: E402
+
 JSON_IN = RAIZ / "process_tracing_8jan_eventos.json"
 
 # Um documento por peça escrita à mão que cita registro e página em tabela. O 12
@@ -81,8 +85,7 @@ def paginas_do_registro(fonte_pagina):
 
 
 def main():
-    with io.open(JSON_IN, encoding="utf-8") as f:
-        por_id = {r["id"]: r for r in json.load(f)["eventos"]}
+    por_id = {r["id"]: r for r in corpus.codebook()["eventos"]}
 
     falhas, conferidas = [], 0
     for doc in DOCS:

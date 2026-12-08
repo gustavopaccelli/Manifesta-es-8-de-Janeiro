@@ -302,6 +302,50 @@ LIDOS = {
         "antirrefugiados do Soldiers of Odin nas redes sociais e na imprensa",
         "Fontes/05_Bibliografia-teorica/"
         "EKMAN_Anti-refugee-mobilization-social-media.pdf"),
+    "10.1111/socf.12442": (
+        "07/12",
+        "integral, 26 p. (PDF); paginação impressa NÃO conferida, cite por folha. Alimi e Maney (2018), Sociological Forum; eventos-foco na cobertura de imprensa do conflito israelo-palestino",
+        "Fontes/Artigos/12 alimi2018.pdf"),
+    "10.1177/0049124112437709": (
+        "07/12",
+        "integral, 29 p. (PDF); paginação impressa NÃO conferida, cite por folha. Mahoney (2012), Sociological Methods & Research; lógica dos testes de process tracing",
+        "Fontes/Artigos/12 mahoney2012.pdf"),
+    "10.1177/0010414009331724": (
+        "07/12",
+        "integral, 24 p. (PDF); paginação impressa NÃO conferida, cite por folha. Falleti e Lynch (2009), Comparative Political Studies; contexto e mecanismos causais",
+        "Fontes/Artigos/5 falleti2009.pdf"),
+    "10.1017/s0020818309090146": (
+        "07/12",
+        "integral, 34 p. (PDF); paginação impressa NÃO conferida, cite por folha. Weyland (2009), International Organization; difusão da revolução de 1848",
+        "Fontes/Artigos/7 weyland2009.pdf"),
+    "10.1108/s0163-786x(2010)0000030006": (
+        "07/12",
+        "integral, 42 p. (PDF); paginação impressa NÃO conferida, cite por folha. Earl e Soule (2010), Research in Social Movements, Conflicts and Change; efeito da presença e da ação policial",
+        "Fontes/Artigos/8 earl2010.pdf"),
+    "10.1093/sf/44.3.327": (
+        "07/12",
+        "integral, 15 p. (PDF); paginação impressa NÃO conferida, cite por folha. Zald e Ash (1966), Social Forces; crescimento, decadência e mudança de organizações de movimento",
+        "Fontes/Artigos/9 zald1966.pdf"),
+    "10.1111/1467-9558.00161": (
+        "07/12",
+        "integral, 8 p. (PDF); paginação impressa NÃO conferida, cite por folha. Tilly (2002), Sociological Theory; catálogos de eventos como teorias",
+        "Fontes/Artigos/tilly2002.pdf"),
+    "10.1017/cbo9780511803123": (
+        "07/12",
+        "integral, 279 p. (PDF); paginação impressa NÃO conferida, cite por folha. Gerring (2007), Case Study Research, livro inteiro (279 p.)",
+        "Fontes/Artigos/3 Case-Study-Research.pdf"),
+    "10.2307/2096308": (
+        "07/12",
+        "integral, 18 p. (PDF); paginação impressa NÃO conferida, cite por folha. Diani (1996), American Sociological Review; enquadramento de mobilização e oportunidades políticas no populismo regional italiano",
+        "Fontes/Artigos/1 Linking Mobilization Frames and Political Opportunities Insights from Regional Populism in Italy.pdf"),
+    "10.1146/annurev.soc.26.1.611": (
+        "07/12",
+        "integral, 31 p. (PDF); paginação impressa NÃO conferida, cite por folha. Benford e Snow (2000), Annual Review of Sociology; balanço do enquadramento em movimentos sociais",
+        "Fontes/Artigos/2 Framing Processes and Social Movements An Overview and Assessment.pdf"),
+    "10.1177/14614448221098360": (
+        "07/12",
+        "integral, 17 p. (PDF); paginação impressa NÃO conferida, cite por folha. Zhang e Davis (2022), New Media & Society; quadro conceitual de e-extremismo na extrema direita online",
+        "Fontes/Artigos/E-extremism-A-conceptual-framework-for-studying-the-online-far-right.pdf"),
 }
 
 # Impedimento declarado, para a conta não sugerir que só falta querer.
@@ -535,6 +579,20 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
     "Fontes/15_Comparado-6-de-janeiro": (
         "CASTANEDA-JENKS_January-6th-and-de-democratization_Social-Sciences-12-4_2023.pdf",
         "CHEN-LUKITO-KOO_Comparing-the-StopTheSteal-movement-across-platforms_Social-Media-and-Society-9-3_2023.pdf",
+    ),
+    # ACRESCENTADO EM 07/12/2026: a pasta Artigos, de onde saem os onze lidos integralmente.
+    "Fontes/Artigos": (
+        "12 alimi2018.pdf",
+        "12 mahoney2012.pdf",
+        "5 falleti2009.pdf",
+        "7 weyland2009.pdf",
+        "8 earl2010.pdf",
+        "9 zald1966.pdf",
+        "tilly2002.pdf",
+        "3 Case-Study-Research.pdf",
+        "1 Linking Mobilization Frames and Political Opportunities Insights from Regional Populism in Italy.pdf",
+        "2 Framing Processes and Social Movements An Overview and Assessment.pdf",
+        "E-extremism-A-conceptual-framework-for-studying-the-online-far-right.pdf",
     ),
 }
 

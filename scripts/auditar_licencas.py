@@ -105,7 +105,7 @@ def classifica(cam):
 
 
 # Mesma linha de corte de verificar_integridade.py: nao se inventa taxonomia nova.
-FORA_DA_DOCUMENTAL = {"05_Bibliografia-teorica", "12_Camada-T-1_Literatura",
+FORA_DA_DOCUMENTAL = {"05_Bibliografia-teorica", "Artigos", "12_Camada-T-1_Literatura",
                       "13_Bolsonarismo-mobilizacao", "14_Livros-brasileiros",
                       "15_Comparado-6-de-janeiro"}
 

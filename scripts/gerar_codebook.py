@@ -86,6 +86,52 @@ PROCEDENCIA = {
          "Social Media + Society, jan.-mar. 2018. DOI 10.1177/2056305118764431. "
          "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: nenhum registro do codebook a cita. "
          "Entrou na camada A pela triagem das sinteses."),
+    # ONZE DA PASTA Fontes/Artigos, DECLARADOS EM 07/12/2026: enviados pelo pesquisador, lidos
+    # integralmente e declarados em LIDOS (camada A). NENHUM registro do codebook os cita nesta data.
+    "Fontes/Artigos/12 alimi2018.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "ALIMI, Eitan Y. e MANEY, Gregory M. 'Focusing on Focusing Events'. Sociological Forum, 2018. DOI 10.1111/socf.12442. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/12 mahoney2012.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "MAHONEY, James. 'The Logic of Process Tracing Tests in the Social Sciences'. Sociological Methods & Research, 2012. DOI 10.1177/0049124112437709. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/5 falleti2009.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "FALLETI, Tulia G. e LYNCH, Julia F. 'Context and Causal Mechanisms in Political Analysis'. Comparative Political Studies, 2009. DOI 10.1177/0010414009331724. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/7 weyland2009.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "WEYLAND, Kurt. 'The Diffusion of Revolution: 1848 in Europe and Latin America'. International Organization, 2009. DOI 10.1017/S0020818309090146. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/8 earl2010.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "EARL, Jennifer e SOULE, Sarah A. 'The Impacts of Repression: The Effect of Police Presence and Action on Protest'. Research in Social Movements, Conflicts and Change, 2010. DOI 10.1108/S0163-786X(2010)0000030006. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/9 zald1966.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "ZALD, Mayer N. e ASH, Roberta. 'Social Movement Organizations: Growth, Decay and Change'. Social Forces, 1966. DOI 10.1093/sf/44.3.327. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/tilly2002.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "TILLY, Charles. 'Event Catalogs as Theories'. Sociological Theory, 2002. DOI 10.1111/1467-9558.00161. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/3 Case-Study-Research.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "GERRING, John. 'Case Study Research: Principles and Practices'. Cambridge University Press. DOI 10.1017/CBO9780511803123 (a síntese registra 2006; o arquivo é a edição de 2007). "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/1 Linking Mobilization Frames and Political Opportunities Insights from Regional Populism in Italy.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "DIANI, Mario. 'Linking Mobilization Frames and Political Opportunities: Insights from Regional Populism in Italy'. American Sociological Review, 1996. DOI 10.2307/2096308. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/2 Framing Processes and Social Movements An Overview and Assessment.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "BENFORD, Robert D. e SNOW, David A. 'Framing Processes and Social Movements: An Overview and Assessment'. Annual Review of Sociology, 2000. DOI 10.1146/annurev.soc.26.1.611. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/E-extremism-A-conceptual-framework-for-studying-the-online-far-right.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "ZHANG, Xinyi e DAVIS, Mark. 'E-extremism: A conceptual framework for studying the online far right'. New Media & Society, 2022. DOI 10.1177/14614448221098360. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
     # OS DOIS DO IPHAN, ACRESCENTADOS EM 05/11/2026. Eles entraram no
     # manifesto em 28/10 (8b16372) SEM entrar aqui, de modo que a linha
     # do manifesto carregava uma rota que este gerador nao reproduz --

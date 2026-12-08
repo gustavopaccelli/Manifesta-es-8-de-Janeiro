@@ -2,19 +2,19 @@
 
 > **Peça gerada por `scripts/gerar_registro_leitura.py`. Não edite à mão.** É a resposta a um defeito com data: em 21/10/2026 eu relatei seis verbetes como *"lidos-a-ler"* e **os seis estavam lidos**, porque copiei uma lista de 30/09 do documento que **pedia** a leitura em vez de abrir o que a **registrava**. O estado de leitura vivia em prosa espalhada por sete documentos, e nada no ciclo conferia.
 
-**92 peças no corpus. 57 com estado MEDIDO, 35 com estado DECLARADO.**
+**103 peças no corpus. 57 com estado MEDIDO, 46 com estado DECLARADO.**
 
 ## 1. Como o estado é estabelecido — e a maior parte não é declarada
 
 | Origem | Quantas | Como |
 |:--|--:|:--|
 | **MEDIDO** | 57 | a peça **ancora registro** com `fonte_pagina`, e o passo 9 do ciclo confere a transcrição contra a folha do PDF. Leitura parcial **demonstrável**, não afirmada |
-| **DECLARADO** | 35 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
+| **DECLARADO** | 46 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
 
 | Estado | Peças |
 |:--|--:|
 | `ILEGIVEL` | 1 |
-| `LIDO_INTEGRAL` | 20 |
+| `LIDO_INTEGRAL` | 31 |
 | `LIDO_PARCIAL` | 70 |
 | `NAO_LIDO` | 1 |
 
@@ -126,6 +126,17 @@
 | `PMDB-FUG_Uma-Ponte-para-o-Futuro_2015-10-29.pdf` | 19 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 5 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `TSE-noticias_2014-11-04_Auditoria-PSDB-Eleicoes-2014.md` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 2 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `TSE-noticias_2015-11-05_PSDB-nao-encontra-fraude.md` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 2 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `1 Linking Mobilization Frames and Political Opportunities Insights from Regional Populism in Italy.pdf` | 18 | **LIDO_INTEGRAL** | DECLARADO | integral, 18 p. (PDF); paginação impressa não conferida, cite por folha. Diani (1996), American Sociological Review; enquadramento de mobilização e oportunidades políticas no populismo regional italiano | scripts/localizar_camada_a.py |
+| `12 alimi2018.pdf` | 26 | **LIDO_INTEGRAL** | DECLARADO | integral, 26 p. (PDF); paginação impressa não conferida, cite por folha. Alimi e Maney (2018), Sociological Forum; eventos-foco na cobertura de imprensa do conflito israelo-palestino | scripts/localizar_camada_a.py |
+| `12 mahoney2012.pdf` | 29 | **LIDO_INTEGRAL** | DECLARADO | integral, 29 p. (PDF); paginação impressa não conferida, cite por folha. Mahoney (2012), Sociological Methods & Research; lógica dos testes de process tracing | scripts/localizar_camada_a.py |
+| `2 Framing Processes and Social Movements An Overview and Assessment.pdf` | 31 | **LIDO_INTEGRAL** | DECLARADO | integral, 31 p. (PDF); paginação impressa não conferida, cite por folha. Benford e Snow (2000), Annual Review of Sociology; balanço do enquadramento em movimentos sociais | scripts/localizar_camada_a.py |
+| `3 Case-Study-Research.pdf` | 279 | **LIDO_INTEGRAL** | DECLARADO | integral, 279 p. (PDF); paginação impressa não conferida, cite por folha. Gerring (2007), Case Study Research, livro inteiro (279 p.) | scripts/localizar_camada_a.py |
+| `5 falleti2009.pdf` | 24 | **LIDO_INTEGRAL** | DECLARADO | integral, 24 p. (PDF); paginação impressa não conferida, cite por folha. Falleti e Lynch (2009), Comparative Political Studies; contexto e mecanismos causais | scripts/localizar_camada_a.py |
+| `7 weyland2009.pdf` | 34 | **LIDO_INTEGRAL** | DECLARADO | integral, 34 p. (PDF); paginação impressa não conferida, cite por folha. Weyland (2009), International Organization; difusão da revolução de 1848 | scripts/localizar_camada_a.py |
+| `8 earl2010.pdf` | 42 | **LIDO_INTEGRAL** | DECLARADO | integral, 42 p. (PDF); paginação impressa não conferida, cite por folha. Earl e Soule (2010), Research in Social Movements, Conflicts and Change; efeito da presença e da ação policial | scripts/localizar_camada_a.py |
+| `9 zald1966.pdf` | 15 | **LIDO_INTEGRAL** | DECLARADO | integral, 15 p. (PDF); paginação impressa não conferida, cite por folha. Zald e Ash (1966), Social Forces; crescimento, decadência e mudança de organizações de movimento | scripts/localizar_camada_a.py |
+| `E-extremism-A-conceptual-framework-for-studying-the-online-far-right.pdf` | 17 | **LIDO_INTEGRAL** | DECLARADO | integral, 17 p. (PDF); paginação impressa não conferida, cite por folha. Zhang e Davis (2022), New Media & Society; quadro conceitual de e-extremismo na extrema direita online | scripts/localizar_camada_a.py |
+| `tilly2002.pdf` | 8 | **LIDO_INTEGRAL** | DECLARADO | integral, 8 p. (PDF); paginação impressa não conferida, cite por folha. Tilly (2002), Sociological Theory; catálogos de eventos como teorias | scripts/localizar_camada_a.py |
 
 ## 4. Peças que os documentos discutem e que NÃO estão no corpus
 

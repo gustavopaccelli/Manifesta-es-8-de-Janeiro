@@ -419,6 +419,61 @@
         "Linking consensus to action",
         "alinhamento de quadros entre simpatizantes"
       ]
+    },
+    "Fontes/Artigos/12 alimi2018.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 26 p. (PDF); paginação impressa não conferida, cite por folha. Alimi e Maney (2018), Sociological Forum; eventos-foco na cobertura de imprensa do conflito israelo-palestino",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/12 mahoney2012.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 29 p. (PDF); paginação impressa não conferida, cite por folha. Mahoney (2012), Sociological Methods & Research; lógica dos testes de process tracing",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/5 falleti2009.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 24 p. (PDF); paginação impressa não conferida, cite por folha. Falleti e Lynch (2009), Comparative Political Studies; contexto e mecanismos causais",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/7 weyland2009.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 34 p. (PDF); paginação impressa não conferida, cite por folha. Weyland (2009), International Organization; difusão da revolução de 1848",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/8 earl2010.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 42 p. (PDF); paginação impressa não conferida, cite por folha. Earl e Soule (2010), Research in Social Movements, Conflicts and Change; efeito da presença e da ação policial",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/9 zald1966.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 15 p. (PDF); paginação impressa não conferida, cite por folha. Zald e Ash (1966), Social Forces; crescimento, decadência e mudança de organizações de movimento",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/tilly2002.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 8 p. (PDF); paginação impressa não conferida, cite por folha. Tilly (2002), Sociological Theory; catálogos de eventos como teorias",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/3 Case-Study-Research.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 279 p. (PDF); paginação impressa não conferida, cite por folha. Gerring (2007), Case Study Research, livro inteiro (279 p.)",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/1 Linking Mobilization Frames and Political Opportunities Insights from Regional Populism in Italy.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 18 p. (PDF); paginação impressa não conferida, cite por folha. Diani (1996), American Sociological Review; enquadramento de mobilização e oportunidades políticas no populismo regional italiano",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/2 Framing Processes and Social Movements An Overview and Assessment.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 31 p. (PDF); paginação impressa não conferida, cite por folha. Benford e Snow (2000), Annual Review of Sociology; balanço do enquadramento em movimentos sociais",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/E-extremism-A-conceptual-framework-for-studying-the-online-far-right.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 17 p. (PDF); paginação impressa não conferida, cite por folha. Zhang e Davis (2022), New Media & Society; quadro conceitual de e-extremismo na extrema direita online",
+      "registrado_em": "scripts/localizar_camada_a.py"
     }
   },
   "fora_do_corpus": {

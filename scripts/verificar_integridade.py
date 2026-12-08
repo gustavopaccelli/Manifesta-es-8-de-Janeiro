@@ -57,7 +57,7 @@ AUTONOMIA = {"Autonomia relativa", "Autonomia com encorajamento de cima",
 # registro**, coisa que a teoria do eixo 05 nunca fez. A regra que a separação
 # protege continua a mesma: a contagem documental mede documento oficial, e não
 # pode crescer porque entrou artigo de revista.
-FORA_DA_DOCUMENTAL = {"05_Bibliografia-teorica", "12_Camada-T-1_Literatura",
+FORA_DA_DOCUMENTAL = {"05_Bibliografia-teorica", "Artigos", "12_Camada-T-1_Literatura",
                       "13_Bolsonarismo-mobilizacao", "14_Livros-brasileiros",
                       "15_Comparado-6-de-janeiro"}
 
@@ -460,12 +460,15 @@ def main():
         # integralmente e declaradas em LIDOS e data/estado_de_leitura.json.
         # 80 -> 82 PDFs, 12.764 -> 12.787 paginas. A DOCUMENTAL SEGUE 25 / 7.092:
         # ambas sao literatura teorica, nao documento oficial.
-        BASE = (82, 12787, 25, 7092)
+        # 82 -> 93 PDFs, 12.787 -> 13.310 paginas: entram os ONZE de Fontes/Artigos,
+        # lidos integralmente em 07/12/2026 e declarados em LIDOS. A pasta Artigos e
+        # bibliografia teorica, fora da documental (FORA_DA_DOCUMENTAL). Documental segue 25 / 7.092.
+        BASE = (93, 13310, 25, 7092)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "
                           "razão escrita".format(n, total, doc_n, doc_total, *BASE))
-            print("  ~ corpus difere da linha de base de 05/11/2026 ({} PDFs / {} p., "
+            print("  ~ corpus difere da linha de base de 07/12/2026 ({} PDFs / {} p., "
                   "{} documentais / {} p.)".format(*BASE))
         else:
             print("  OK — bate com o inventário")

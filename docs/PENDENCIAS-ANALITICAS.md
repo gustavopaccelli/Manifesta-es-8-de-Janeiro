@@ -22,7 +22,7 @@ Está fora do codebook de propósito. Codebook guarda dados; isto guarda pergunt
 | Corpus | **106 peças / 14.174 p.** no manifesto, em 15 eixos — 96 PDFs e 10 âncoras não-PDF, estas conferidas por arquivo inteiro desde 25/10/2026. Da documental: **35 peças / 7.092 p.**; de literatura: 71 peças |
 | Figuras | SVG da cadeia causal e cronologia navegável. **São a única parte do aparato escrita à mão**, e duas guardas as cobrem: o passo 13 confere que todo registro do codebook aparece na figura, e a tabela-espelho do passo 8 confere o **nome do mecanismo** de cada ponto contra o campo — com linha de base em zero divergências |
 | Verificação | `bash scripts/ciclo.sh` — **18 passos**: 11 geradores e 7 conferidores, entre eles as **10 checagens estruturais**. Toda linha de base reprova com código de saída ≠ 0; nenhuma apenas avisa |
-| Controle de versão | git desde **20/09/2026**, 151 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 08/12/2026 |
+| Controle de versão | git desde **20/09/2026**, 152 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 08/12/2026 |
 | Tarefas abertas | **3** — 10, 17, 16. A lista vive na seção *Ordem de ataque*, gerada pelo passo 5, e 34 tarefas estão fechadas |
 | Decisões pendentes | **7**, em 4 naturezas. A lista vive na seção *Decisões pendentes*, no fim deste arquivo, gerada pelo passo 6 |
 | **Redação do artigo** | **não iniciada — por decisão, é o último item da fila.** Desde 25/10/2026 ela não tem mais pré-requisito de dado: a tarefa 26 fechou e não há decisão de campo aberta no codebook. **Começá-la é decisão do pesquisador** |
@@ -5587,13 +5587,13 @@ Das 26 aspas de `mecanismo_causal` que conferem numa folha ancorada, **onze já 
 
 | registro | peça · folha |
 |:--|:--|
-| PT-06A | PGR f. 8 |
-| PT-07 | Snow, Vliegenthart e Ketelaars f. 7, 8, 10 — quatro |
-| PT-08 | CPMI f. 614 |
-| PT-12 | CPMI f. 577 |
-| PT-18A | CPMI f. 831 · Cappelli f. 58 |
-| PT-28 | Cappelli f. 57 · AP 2668 f. 495, 497 — cinco |
-| PT-50A | Manchetômetro f. 15 |
+| PT-06A | PGR, PDF f. 8 |
+| PT-07 | Snow, Vliegenthart e Ketelaars, PDF f. 7, 8, 10 — quatro |
+| PT-08 | CPMI, PDF f. 614 |
+| PT-12 | CPMI, PDF f. 577 |
+| PT-18A | CPMI, PDF f. 831 · Cappelli, PDF f. 58 |
+| PT-28 | Cappelli, PDF f. 57 · AP 2668, PDF f. 495, 497 — cinco |
+| PT-50A | Manchetômetro, PDF f. 15 |
 
 ### 100.2 O achado: PT-28 citava a AP 2668 fora da letra
 
@@ -5664,7 +5664,7 @@ O que separa é **o instrumento e o estrato**: no Chile, força física visível
 |:--|:--|:--|
 | núcleo crucial | 8 réus, 16 a 27 anos, regime fechado (PT-56) | **altíssima** |
 | núcleos principais | 29 réus (PT-61) | alta |
-| base | **552 ANPPs com confissão, 39,37% do total de réus** (Balanço f. 9) | **baixa**, sem privação de liberdade |
+| base | **552 ANPPs com confissão, 39,37% do total de réus** (Balanço, PDF f. 9) | **baixa**, sem privação de liberdade |
 
 > **O caso ocupa duas células ao mesmo tempo, divididas por posição no campo** — e **nunca passou pela célula da reação adversa**, que é a de alta severidade *indiscriminada*, onde o caso chileno operou. **A grade trata o movimento como alvo único e não tem onde escrever isso.** A contribuição é a **repressão estratificada**: o topo removido *enquanto* a base era absorvida por acordo.
 
@@ -5721,7 +5721,7 @@ Ao reunir as cifras do estrato, a medição achou que **o balanço do Gabinete d
 |:--|:--|:--|
 | data | **10/07/2021** | 2022, meses anteriores ao pleito — **a folha não data** |
 | ator | oito partidos, não nomeados na folha | Fiesp e Febraban |
-| âncora | CPMI f. 421 | CPMI f. 64 |
+| âncora | CPMI, PDF f. 421 | CPMI, PDF f. 64 |
 
 **O plano desta frente dizia 10/07/2022. A folha diz 2021.** O ano está conferido por dois sinais independentes: o cabeçalho de ano da folha 416 é `2021`, e as três notas de rodapé da folha 421 trazem URL de 2021.
 
@@ -5969,7 +5969,7 @@ Varri o repositório procurando guarda que enumera campo à mão, e o censo obri
 
 ### 106.4 As cinco aspas, promovidas antes de ligar a guarda
 
-**PT-10A, PT-12A, PT-23 (duas) e PT-53**, todas em `framing_narrativa`, com os **seis fragmentos conferindo integral** em CPMI f. 884, 578 e 376 e Balanço f. 6. **Nenhuma âncora nova:** a folha já estava em `fonte_pagina`. A de PT-12A rende dois fragmentos porque tem elisão entre parênteses, que é a forma que `fragmentos()` parte — a lição do item 100 aplicada antes de doer.
+**PT-10A, PT-12A, PT-23 (duas) e PT-53**, todas em `framing_narrativa`, com os **seis fragmentos conferindo integral** em CPMI, PDF f. 884, 578 e 376 e Balanço, PDF f. 6. **Nenhuma âncora nova:** a folha já estava em `fonte_pagina`. A de PT-12A rende dois fragmentos porque tem elisão entre parênteses, que é a forma que `fragmentos()` parte — a lição do item 100 aplicada antes de doer.
 
 > **O `framing_narrativa` continua com a aspa, e é de propósito:** aquele campo é o do quadro, e o quadro **é** uma frase citada em boa parte dos registros. **Cinco outras aspas dele já estavam em `fonte_trecho`** — PT-01B, PT-19B, PT-20B (duas) e PT-50A —, de modo que **promover já era a prática da casa**; o que faltava era a guarda que a cobra. O que a promoção acrescenta não é o texto: é **a conferência da literalidade dele**.
 
@@ -6127,10 +6127,10 @@ Quatro decisões dele, perguntadas de uma vez com o preço medido. **As quatro s
 
 | folha | o que há |
 |:--|:--|
-| f.1 | capa, `#democraciainabalada` |
-| **f.2** | **citação da Ministra Rosa Weber, presidente do STF** — o Plenário reunido *"três semanas após os ataques criminosos contra a democracia constitucional"*, e o tribunal declarado inabalável |
-| f.3 · f.4 · f.5 | o mesmo Plenário em **dezembro de 2022**, destruído em **janeiro de 2023** (em preto e branco, com dois detalhes dos destroços) e **restaurado em fevereiro de 2023** |
-| f.6 | contracapa |
+| PDF f.1 | capa, `#democraciainabalada` |
+| **PDF f.2** | **citação da Ministra Rosa Weber, presidente do STF** — o Plenário reunido *"três semanas após os ataques criminosos contra a democracia constitucional"*, e o tribunal declarado inabalável |
+| PDF f.3 · PDF f.4 · PDF f.5 | o mesmo Plenário em **dezembro de 2022**, destruído em **janeiro de 2023** (em preto e branco, com dois detalhes dos destroços) e **restaurado em fevereiro de 2023** |
+| PDF f.6 | contracapa |
 
 **A decisão das peças `NAO_LIDO` passou de duas para uma:** resta o preprint de Drummond e Manginelli, e lê-lo ou mantê-lo declarado segue sendo decisão dele.
 
@@ -6362,7 +6362,7 @@ A aspa do `mecanismo_causal` trazia `(...)` no meio e **não conferia na peça q
 | aspa | onde | o que a leitura mostrou |
 |:--|:--|:--|
 | *"desde o começo, foi sim uma luta por 0,20 centavos"* | **Tatagiba (2014), f. 6 = p. 40 impressa** | a folha **abre** com ela: *"Portanto, desde o começo, foi sim uma luta por 0,20 centavos."* |
-| *"o maior dos lados de 2013, tão grande quanto ignorado em junho"* | **Alonso (2023), f. 223-224** | **atravessa a quebra**: a 223 fecha em *"tão grande"* e a 224 abre em *"quanto ignorado em junho."* |
+| *"o maior dos lados de 2013, tão grande quanto ignorado em junho"* | **Alonso (2023), PDF f. 223-224** | **atravessa a quebra**: a 223 fecha em *"tão grande"* e a 224 abre em *"quanto ignorado em junho."* |
 
 **As duas foram promovidas para `fonte_trecho`**, e `fonte_pagina` passou a declarar `ALONSO 2023: 220, 223, 224` — **a folha da citação não estava lá**, só a 220.
 
@@ -6418,7 +6418,7 @@ A aspa do `mecanismo_causal` trazia `(...)` no meio e **não conferia na peça q
 | Decisão | Nasceu | Onde |
 |:--|:--|:--|
 | **A grade funcional do enquadramento como 18º campo.** Hoje a classificação vive só em `docs/referencial/02_GRADE-FUNCIONAL-ENQUADRAMENTO.md`, gerada, e **declarada como inferência minha**. Criar campo é sua decisão, e você disse que classifica na escrita. | 21/10/2026 | §73 |
-| **As duas aspas de PT-38 que não estão em peça do corpus** — a sinopse do documentário (ago/2023) e o levantamento divulgado pela imprensa (jan/2025). **A premissa encolheu duas vezes em dois dias.** Em 27/10 o registro ganhou oito transcrições da CPMI; em 28/10 ganhou sete do Iphan e **foi promovido a `Confirmado em fonte primária`**. A cifra de ago/2023 tem lastro primário na CPMI f. 676; **só a de jan/2025 segue sem**, por ser posterior ao relatório. **Coletar as duas fontes continua sendo sua decisão**, e hoje o que está em jogo é apenas a revisão de 2025 — a alternativa é retirar as duas aspas, e o registro fica com quinze transcrições conferidas. | 25/10/2026 | §97.5 |
+| **As duas aspas de PT-38 que não estão em peça do corpus** — a sinopse do documentário (ago/2023) e o levantamento divulgado pela imprensa (jan/2025). **A premissa encolheu duas vezes em dois dias.** Em 27/10 o registro ganhou oito transcrições da CPMI; em 28/10 ganhou sete do Iphan e **foi promovido a `Confirmado em fonte primária`**. A cifra de ago/2023 tem lastro primário na CPMI, PDF f. 676; **só a de jan/2025 segue sem**, por ser posterior ao relatório. **Coletar as duas fontes continua sendo sua decisão**, e hoje o que está em jogo é apenas a revisão de 2025 — a alternativa é retirar as duas aspas, e o registro fica com quinze transcrições conferidas. | 25/10/2026 | §97.5 |
 
 ### Leitura
 

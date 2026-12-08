@@ -283,9 +283,9 @@ As cifras são ancoradas em fonte primária, registro por registro:
 | estrato | o que a repressão fez | severidade | fonte |
 |:--|:--|:--|:--|
 | **núcleo crucial** | 8 réus, penas de 16 a 27 anos, regime inicial fechado | **altíssima** | PT-56, AP 2668 |
-| **núcleos principais** | 29 réus | alta | PT-61, Balanço f. 6 |
-| **crimes graves / menos graves** | 402 e 419 réus | média | PT-61, Balanço f. 6 |
-| **base** | **552 ANPPs com confissão — 39,37% do total de réus** | **baixa**, sem privação de liberdade | PT-61, Balanço f. 9 |
+| **núcleos principais** | 29 réus | alta | PT-61, Balanço, PDF f. 6 |
+| **crimes graves / menos graves** | 402 e 419 réus | média | PT-61, Balanço, PDF f. 6 |
+| **base** | **552 ANPPs com confissão — 39,37% do total de réus** | **baixa**, sem privação de liberdade | PT-61, Balanço, PDF f. 9 |
 
 > **O caso ocupa DUAS células ao mesmo tempo, e a divisão é por posição no campo.** Alta severidade e alta seletividade no topo — a célula de dissuasão dela, pelo instrumento que ela não mediu. Baixa severidade e alta seletividade na base — a outra célula de dissuasão, a gradual. **Em nenhum momento o caso brasileiro passou pela célula da reação adversa**, que é a de alta severidade *indiscriminada*, e é onde o caso chileno operou.
 >
@@ -352,7 +352,7 @@ Ao reunir as cifras do estrato, a medição achou que **o balanço do STF chama 
 
 > *"They include direct, face-to-face encounters, attempts to gain support from the same third party, and efforts to undo the impacts of the other"*
 
-E o verbete fecha com a formulação de Mottl (1980) que o projeto pode usar: a dinâmica movimento/contramovimento é uma dialética contínua, em que **"The SM and CM shape and are shaped by their interaction"** (f. 393).
+E o verbete fecha com a formulação de Mottl (1980) que o projeto pode usar: a dinâmica movimento/contramovimento é uma dialética contínua, em que **"The SM and CM shape and are shaped by their interaction"** (PDF f. 393).
 
 ### 12.2 A direção da díade já estava decidida pelo codebook
 
@@ -367,7 +367,7 @@ E o verbete fecha com a formulação de Mottl (1980) que o projeto pode usar: a 
 | **data** | **10/07/2021** | 2022, meses anteriores ao pleito — **a folha não data** |
 | **ator** | oito partidos, não nomeados na folha | Fiesp e Febraban |
 | **repertório** | nota pública conjunta | Manifesto Pró-Democracia |
-| **âncora** | CPMI f. 421 | CPMI f. 64 |
+| **âncora** | CPMI, PDF f. 421 | CPMI, PDF f. 64 |
 
 **O elemento de causalidade mais forte está na folha 421**, e é a reação datada a uma ameaça nomeada:
 

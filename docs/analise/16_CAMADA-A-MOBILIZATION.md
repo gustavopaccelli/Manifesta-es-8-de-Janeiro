@@ -197,7 +197,7 @@ e os mecanismos correspondentes:
 
 | | o que a leitura cobrava | o que foi feito |
 |:--|:--|:--|
-| 1 | a extensão da grade a atos de Estado era **analogia minha** | ✅ **passa a citar Kriesi, Hutter e Bojár (2019)**, f. 4. E o ponto frágil **encolheu em vez de sair**: CEA autoriza analisar o ato estatal, e aplicar-lhe a grade de **tarefas** de Snow é um passo que ela não dá e eu dou — é só esse que continua sendo meu |
+| 1 | a extensão da grade a atos de Estado era **analogia minha** | ✅ **passa a citar Kriesi, Hutter e Bojár (2019)**, PDF f. 4. E o ponto frágil **encolheu em vez de sair**: CEA autoriza analisar o ato estatal, e aplicar-lhe a grade de **tarefas** de Snow é um passo que ela não dá e eu dou — é só esse que continua sendo meu |
 | 2 | CEA como âncora metodológica irmã | ✅ **entrou em `marco_teorico`**, com as duas transcrições em que a própria peça declara complementar e não substituir o *process tracing*. **E a frase do campo que dizia restar ler Beach e Pedersen saiu**: estava uma semana desatualizada |
 | 3 | a autocrítica dos autores de DoC | ✅ **entrou na âncora `Mechanisms`**, com a folha. Ela não invalida a âncora: muda o que se pode fazer com ela — citar mecanismo de DoC exige folha, e não vale invocar o vocabulário por familiaridade |
 | 4 | a seleção pela variável dependente | ✅ **§3.5 nova no doc 03**, com o que o projeto pode e **não** pode concluir, e com o desenho que responderia à cobrança no termo dela |

@@ -22,7 +22,7 @@ Está fora do codebook de propósito. Codebook guarda dados; isto guarda pergunt
 | Corpus | **106 peças / 14.174 p.** no manifesto, em 15 eixos — 96 PDFs e 10 âncoras não-PDF, estas conferidas por arquivo inteiro desde 25/10/2026. Da documental: **35 peças / 7.092 p.**; de literatura: 71 peças |
 | Figuras | SVG da cadeia causal e cronologia navegável. **São a única parte do aparato escrita à mão**, e duas guardas as cobrem: o passo 13 confere que todo registro do codebook aparece na figura, e a tabela-espelho do passo 8 confere o **nome do mecanismo** de cada ponto contra o campo — com linha de base em zero divergências |
 | Verificação | `bash scripts/ciclo.sh` — **18 passos**: 11 geradores e 7 conferidores, entre eles as **10 checagens estruturais**. Toda linha de base reprova com código de saída ≠ 0; nenhuma apenas avisa |
-| Controle de versão | git desde **20/09/2026**, 152 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 08/12/2026 |
+| Controle de versão | git desde **20/09/2026**, 153 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 08/12/2026 |
 | Tarefas abertas | **3** — 10, 17, 16. A lista vive na seção *Ordem de ataque*, gerada pelo passo 5, e 34 tarefas estão fechadas |
 | Decisões pendentes | **7**, em 4 naturezas. A lista vive na seção *Decisões pendentes*, no fim deste arquivo, gerada pelo passo 6 |
 | **Redação do artigo** | **não iniciada — por decisão, é o último item da fila.** Desde 25/10/2026 ela não tem mais pré-requisito de dado: a tarefa 26 fechou e não há decisão de campo aberta no codebook. **Começá-la é decisão do pesquisador** |
@@ -5311,7 +5311,7 @@ A segunda: uma linha residual num script de busca meu criou um **arquivo vazio `
 
 ### 95.7 O que isto deixa
 
-**Duas decisões suas, e as duas ficaram mais baratas:** a promoção de classe de PT-38, que as três condições agora admitem, e o `autonomia_movimento` dele, hoje `Lido, não documentado` — a f. 672 traz o depoimento do general Gonçalves Dias sobre os invasores agirem **como se tivessem coordenação**, mas isso é do cerco ao Planalto, não da destruição do acervo, e importar valor de folha vizinha é o que o próprio registro proibiu em 16/10.
+**Duas decisões suas, e as duas ficaram mais baratas:** a promoção de classe de PT-38, que as três condições agora admitem, e o `autonomia_movimento` dele, hoje `Lido, não documentado` — a PDF f. 672 traz o depoimento do general Gonçalves Dias sobre os invasores agirem **como se tivessem coordenação**, mas isso é do cerco ao Planalto, não da destruição do acervo, e importar valor de folha vizinha é o que o próprio registro proibiu em 16/10.
 
 **E uma proposta minha, não executada:** o laudo do Instituto de Criminalística/PF continua não obtido, mas **o DOC 366 do Iphan é um documento nomeado e numerado** — vistoria dos bens culturais, Inquérito 4922. Coletá-lo daria o detalhamento por peça que o registro diz depender do laudo. **O levantamento de eventos está fechado; coleta de documento para registro existente não é levantamento novo** — mas a distinção é sua, não minha.
 
@@ -5358,7 +5358,7 @@ Ao abrir o HTML para o nome de PT-62, o `src` de **PT-38** ainda afirmava que a 
 
 ### 96.4 O que isto NÃO mudou, e vale escrever
 
-Nem fato, nem campo, nem classe. PT-62 continua **um** registro com dois componentes; o componente (1) continua **remissão** a PT-49, PT-52, PT-53 e PT-61 em vez de afirmação própria; a classe continua `Inferência do analista`; e a âncora de Carvalho e Tatagiba (2025, f. 35) continua cobrindo **2023 e não a janela até 2026**, que é o limite declarado desde 09/10.
+Nem fato, nem campo, nem classe. PT-62 continua **um** registro com dois componentes; o componente (1) continua **remissão** a PT-49, PT-52, PT-53 e PT-61 em vez de afirmação própria; a classe continua `Inferência do analista`; e a âncora de Carvalho e Tatagiba (2025, PDF f. 35) continua cobrindo **2023 e não a janela até 2026**, que é o limite declarado desde 09/10.
 
 ### 96.5 O que isto deixa
 
@@ -5432,7 +5432,7 @@ A primeira gravação do manifesto saiu com **fim de linha LF** onde o arquivo t
 
 ### 97.7 O que isto deixa
 
-**A decisão `pt38-sem-transcricao` segue sua, e encolheu outra vez:** o que está em jogo é só a **revisão de jan/2025**, porque a cifra de ago/2023 tem lastro primário na CPMI f. 676. Retirar as duas aspas deixa o registro com **quinze transcrições conferidas**.
+**A decisão `pt38-sem-transcricao` segue sua, e encolheu outra vez:** o que está em jogo é só a **revisão de jan/2025**, porque a cifra de ago/2023 tem lastro primário na CPMI, PDF f. 676. Retirar as duas aspas deixa o registro com **quinze transcrições conferidas**.
 
 **E uma proposta minha, não executada:** o laudo pericial do Instituto de Criminalística da PF segue não obtido, e **agora sabe-se o que ele acrescentaria** — atribuição forense de autoria, que nenhum registro deste codebook afirma. **Ele deixou de ser pendência de PT-38 e passou a ser peça de um registro que não existe.** Abrir esse registro é levantamento novo, e o levantamento está fechado desde 21/10.
 

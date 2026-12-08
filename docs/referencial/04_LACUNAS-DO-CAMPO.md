@@ -101,7 +101,7 @@ A proposta era que o nome de PT-62 passasse a dizer a rota, e o pesquisador **a 
 
 **O que mudou junto, e por quê.** O nome retirado — *desmobilização por repressão seletiva, seguida de migração de arena* — entrou no registro de nomes retirados da checagem 7, e **a entrada que havia sido criada em 10/10 foi atualizada no mesmo movimento**, porque o nome que ela apontava como vigente era justamente o que saiu. Os dois rótulos internos do campo também mudaram: eles eram as duas metades do nome retirado, e deixá-los repetiria a lição do item 66 — **nome retirado de um registro não retira o conceito** se ele segue vivo como rótulo dentro do próprio registro.
 
-**O que NÃO mudou:** o campo continua nomeando dois componentes, a classe continua `Inferência do analista`, e a âncora de Carvalho e Tatagiba (2025, f. 35) continua cobrindo 2023 e não a janela inteira. **Nenhum fato foi tocado.**
+**O que NÃO mudou:** o campo continua nomeando dois componentes, a classe continua `Inferência do analista`, e a âncora de Carvalho e Tatagiba (2025, PDF f. 35) continua cobrindo 2023 e não a janela inteira. **Nenhum fato foi tocado.**
 
 ---
 

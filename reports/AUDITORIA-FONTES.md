@@ -215,10 +215,10 @@ Cada um aponta arquivo e página. A numeração impressa do relatório da CPMI c
 
 | Registro | Documento(s) | Página | Classe |
 |:--|:--|:--|:--|
-| PT-01 | TATAGIBA 2014 + PINTO 2017 + TATAGIBA E GALVAO 2019 + KUNRATH SILVA 2018 + KUNRATH SILVA 2023 + ALONSO 2023 + TILLY 2008 | TATAGIBA 2014: 2, 4, 6, 13 \| PINTO 2017: 10, 11, 12, 13 \| TATAGIBA E GALVAO 2019: 8, 10, 12 \| KUNRATH SILVA 2018: 6, 11, 13 \| KUNRATH SILVA 2023: 21, 23 \| ALONSO 2023: 220, 223, 224 \| TILLY 2008: 108 | Confirmado |
+| PT-01 | TATAGIBA 2014 + PINTO 2017 + TATAGIBA E GALVAO 2019 + KUNRATH SILVA 2018 + KUNRATH SILVA 2023 + ALONSO 2023 + TILLY 2008 | TATAGIBA 2014: 2, 4, 6, 13 \| PINTO 2017: 10, 11, 12, 13 \| TATAGIBA E GALVAO 2019: 8, 10, 12 \| KUNRATH SILVA 2018: 6, 11, 13 \| KUNRATH SILVA 2023: 21, 23 \| ALONSO 2023: 220, 223, 224 \| TILLY 2008: f. 108 | Confirmado |
 | PT-01A | TSE 2014 + TSE 2015 | TSE 2014: §Decisão \| TSE 2014: §O pedido não era inovação \| TSE 2014: §Os boatos nomeados pela Corte \| TSE 2015: §Achado principal \| TSE 2015: §Prazo e atraso | Confirmado |
 | PT-01B | Ponte 2015 | Ponte 2015: 1, 2, 3, 5 | Confirmado |
-| PT-02 | PINTO 2017 + TATAGIBA E GALVAO 2019 + ALONSO 2012 + KUNRATH SILVA 2018 + KUNRATH SILVA 2023 + ALONSO 2023 + ARAUJO E SALES 2022 + FERNANDES E SILVA 2021 + SINGER ARAUJO E RUGITSKY 2022 + TILLY 2008 | PINTO 2017: 25, 26, 31, 32, 34 \| TATAGIBA E GALVAO 2019: 9, 19, 20 \| ALONSO 2012: 4, 10 \| KUNRATH SILVA 2018: 6, 14, 15 \| KUNRATH SILVA 2023: 21, 23, 30 \| ALONSO 2023: 219, 223, 224 \| ARAUJO E SALES 2022: 4 \| FERNANDES E SILVA 2021: 2, 8, 10, 14 \| SINGER ARAUJO E RUGITSKY 2022: 316 \| TILLY 2008: 97, 108, 124, 132, 141 | Confirmado |
+| PT-02 | PINTO 2017 + TATAGIBA E GALVAO 2019 + ALONSO 2012 + KUNRATH SILVA 2018 + KUNRATH SILVA 2023 + ALONSO 2023 + ARAUJO E SALES 2022 + FERNANDES E SILVA 2021 + SINGER ARAUJO E RUGITSKY 2022 + TILLY 2008 | PINTO 2017: 25, 26, 31, 32, 34 \| TATAGIBA E GALVAO 2019: 9, 19, 20 \| ALONSO 2012: 4, 10 \| KUNRATH SILVA 2018: 6, 14, 15 \| KUNRATH SILVA 2023: 21, 23, 30 \| ALONSO 2023: 219, 223, 224 \| ARAUJO E SALES 2022: 4 \| FERNANDES E SILVA 2021: 2, 8, 10, 14 \| SINGER ARAUJO E RUGITSKY 2022: 316 \| TILLY 2008: f. 97, 108, 124, 132, 141 | Confirmado |
 | PT-02A | ADC 43/44/54 + ADC 43-MC | ADC 43/44/54: 6, 9 | Confirmado |
 | PT-03 | TATAGIBA E GALVAO 2019 + KUNRATH SILVA 2023 + ALONSO 2023 | TATAGIBA E GALVAO 2019: 3, 7, 29 \| KUNRATH SILVA 2023: 29 \| ALONSO 2023: 225, 226 | Confirmado |
 | PT-03A | TRF-4 | TRF-4: 348, 395 | Confirmado em fonte primária |
@@ -244,7 +244,7 @@ Cada um aponta arquivo e página. A numeração impressa do relatório da CPMI c
 | PT-10 | CPMI | CPMI: 999, 1021, 1023 | Confirmado em fonte primária |
 | PT-10A | CPMI | CPMI: 884-887, 887-890 | Confirmado em fonte primária |
 | PT-11 | CPMI | CPMI: 515 | Confirmado em fonte primária |
-| PT-12 | CPMI + ARAUJO E SALES 2022 + TILLY 2008 | CPMI: 524, 529, 531, 532, 510, 577 \| ARAUJO E SALES 2022: 4, 8 \| TILLY 2008: 14 | Confirmado em fonte primária |
+| PT-12 | CPMI + ARAUJO E SALES 2022 + TILLY 2008 | CPMI: 524, 529, 531, 532, 510, 577 \| ARAUJO E SALES 2022: 4, 8 \| TILLY 2008: f. 14 | Confirmado em fonte primária |
 | PT-12A | CPMI + NUNES 2024 | CPMI: 577-578, 880-884 \| NUNES 2024: 11, 13 | Confirmado em fonte primária |
 | PT-13 | PGR + CPMI | PGR: peça integral \| CPMI: 230, 566 | Confirmado em fonte primária |
 | PT-14 | CPMI | CPMI: 481, 16 | Confirmado em fonte primária |
@@ -271,7 +271,7 @@ Cada um aponta arquivo e página. A numeração impressa do relatório da CPMI c
 | PT-30 | CPMI | CPMI: 670 | Confirmado em fonte primária |
 | PT-31 | CPMI | CPMI: 667 | Confirmado em fonte primária |
 | PT-32 | CPMI | CPMI: 674, 658 | Confirmado em fonte primária |
-| PT-33 | CPMI + TILLY 2008 | CPMI: 670-671 \| TILLY 2008: 38, 61 | Confirmado em fonte primária |
+| PT-33 | CPMI + TILLY 2008 | CPMI: 670-671 \| TILLY 2008: f. 38, 61 | Confirmado em fonte primária |
 | PT-34 | CPMI | CPMI: 674, 695, 643, 637, 374, 576, 688 | Confirmado em fonte primária |
 | PT-35 | CPMI | CPMI: 673 | Confirmado em fonte primária |
 | PT-36 | CPMI | CPMI: 671 | Confirmado em fonte primária |

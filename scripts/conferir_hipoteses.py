@@ -57,7 +57,9 @@ DOCS = [
 
 # | PT-xx | ... | Rotulo: 123, 456 |  — a última célula é a das páginas
 LINHA = re.compile(r"^\|\s*(PT-[0-9]+[A-Z]?)\s*\|.*\|\s*([^|]*?)\s*\|\s*$")
-CITACAO = re.compile(r"([A-Za-zÀ-ÿ' 0-9.]+?):\s*([0-9,\s-]+)")
+# 'f.' antes dos números marca a folha do PDF (TILLY 2008: f. 14). Sem aceitá-lo,
+# o segmento seria descartado em silêncio e a checagem passaria sem ler a página.
+CITACAO = re.compile(r"([A-Za-zÀ-ÿ' 0-9.]+?):\s*(?:f\.\s*)?([0-9,\s-]+)")
 
 
 def paginas_do_registro(fonte_pagina):

@@ -198,7 +198,7 @@ Da obra do marco, lidos e citados por folha impressa:
 
 **Referência.** DELLA PORTA, Donatella. "Repertoires of contention". In: *Wiley-Blackwell Encyclopedia*, 2013, p. 547-549. DOI `…wbespm178`. **Lido na fonte, integral** (3 p.).
 
-**A definição.** Repertório é *"the **whole set of means** [a group] has for making claims of different types on different individuals"* (Tilly 1986, p. 2); em formulação posterior, *"claims making routines that apply to the same **claimant-object pairs**"* (Tilly e Tarrow 2006, p. 16). E Tilly (2008) passou a falar de ***contentious performances***, *"stressing the constant innovation"*.
+**A definição.** Repertório é *"the **whole set of means** [a group] has for making claims of different types on different individuals"* (Tilly 1986, p. 2); em formulação posterior, *"claims making routines that apply to the same **claimant-object pairs**"* (Tilly e Tarrow 2006, p. 16). E Tilly (2008) passou a falar de ***contentious performances***; Della Porta (2013, p. 547) descreve a fala dele como *"stressing the constant innovation"*. No texto de Tilly, essa ênfase se desdobra em dois níveis. Na pequena escala das performances, a inovação é incessante, mas as reivindicações eficazes dependem de relação reconhecível com o cenário, com as partes e com usos anteriores da forma (Tilly 2008, p. 14). No nível dos repertórios, a história é de inovação e modulação contínuas, sem quebra abrupta, mas com surtos de mudança (Tilly 2008, p. 45); modelos antigos em geral mantêm prestígio e previsibilidade, mas ao menos às vezes a mudança ocorre por campanhas inovadoras (Tilly 2008, p. 89).
 
 **O achado, e responde a uma pergunta que o artigo terá de responder.** Ao descrever o repertório **moderno**, o verbete lista suas formas:
 

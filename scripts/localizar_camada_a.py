@@ -967,6 +967,63 @@ def autoteste():
           "cache e dez provas negativas")
 
 
+def sem_cache(linhas, guardado):
+    """Os DOIs da camada A sem registro no cache, sem repetição, na ordem da triagem.
+
+    É o critério que `main()` usa para consultar a rede. A guarda `conferir_planilha_camada_a.py`
+    usa o mesmo para reprovar sem consultar: um só lugar. Compara sem caixa, como `main()`
+    sempre comparou."""
+    conhecidos = {k.lower() for k in guardado}
+    return list(dict.fromkeys(r["doi"] for r in linhas if r["doi"].lower() not in conhecidos))
+
+
+def montar_planilha(linhas, guardado):
+    """A planilha em memória, já ordenada, e os títulos que divergem do OpenAlex.
+
+    É o cálculo que `main()` grava e que a guarda refaz. Não consulta a rede e não escreve
+    nada: lê o ledger, o cache e o disco, e só isso."""
+    saida, divergencias = [], []
+    for r in linhas:
+        reg = guardado.get(r["doi"], {"achado": False})
+        if reg.get("achado") and normalizar(reg["titulo"]) != normalizar(r["titulo"]):
+            divergencias.append((r["doi"], r["titulo"], reg["titulo"]))
+        # ONDE de um item com arquivo no corpus e o caminho declarado em LIDOS. Sem isto a
+        # coluna saia vazia para todo CORPUS que nao estava em NO_CORPUS (achado em 07/12/2026).
+        declarado = LIDOS.get(r["doi"], ())
+        caminho_lido = declarado[2] if len(declarado) > 2 else None
+        saida.append({
+            "rota": rota(r, reg),
+            "estado": estado(r["doi"]),
+            "nota": LIDOS.get(r["doi"], ("", ""))[1] or FICHAS.get(r["doi"], "")
+                    or IMPEDIDOS.get(r["doi"], ""),
+            "doi": r["doi"],
+            "ano": r["ano"],
+            "titulo": r["titulo"],
+            "veiculo": r["veiculo"],
+            "uso": r["uso"],
+            "onde": NO_CORPUS.get(r["doi"]) or caminho_lido or reg.get("pdf_url") or reg.get("landing") or "",
+            "licenca": reg.get("licenca", ""),
+            "versao": reg.get("versao", ""),
+            "oa_status": reg.get("oa_status", ""),
+            "tipo_openalex": reg.get("tipo", ""),
+        })
+    saida.sort(key=lambda d: (["CORPUS", "ABERTO", "VITRINE", "FECHADO"].index(d["rota"]),
+                              d["veiculo"], d["ano"]))
+    return saida, divergencias
+
+
+def serializar(saida):
+    """Os bytes da planilha: UTF-8 com BOM e fim de linha CRLF, como o `csv` os escreve.
+
+    `main()` grava estes bytes, e a guarda os compara com o arquivo. Um só formato, para que
+    a comparação não possa divergir da escrita."""
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=list(saida[0].keys()))
+    w.writeheader()
+    w.writerows(saida)
+    return buf.getvalue().encode("utf-8-sig")
+
+
 def main():
     if "--autoteste" in sys.argv:
         autoteste()
@@ -979,12 +1036,7 @@ def main():
 
     guardado = cache_lido()
     novos = []
-    for r in linhas:
-        doi = r["doi"]
-        if doi.lower() in {k.lower() for k in guardado}:
-            continue
-        if doi in guardado:
-            continue
+    for doi in sem_cache(linhas, guardado):
         reg = consultar(doi)
         guardado[doi] = reg
         novos.append(reg)
@@ -999,45 +1051,13 @@ def main():
     else:
         print("todos os 43 vieram do cache de {}".format(CACHE.relative_to(RAIZ)))
 
+    saida, divergencias = montar_planilha(linhas, guardado)
     contagem = {"CORPUS": 0, "ABERTO": 0, "VITRINE": 0, "FECHADO": 0}
     leitura = {"LIDO": 0, "FICHA": 0, "IMPEDIDO": 0, "PENDENTE": 0}
-    divergencias = []
-    saida = []
-    for r in linhas:
-        reg = guardado.get(r["doi"], {"achado": False})
-        rt = rota(r, reg)
-        contagem[rt] += 1
-        est = estado(r["doi"])
-        leitura[est] += 1
-        if reg.get("achado") and normalizar(reg["titulo"]) != normalizar(r["titulo"]):
-            divergencias.append((r["doi"], r["titulo"], reg["titulo"]))
-        # ONDE de um item com arquivo no corpus e o caminho declarado em LIDOS. Sem isto a
-        # coluna saia vazia para todo CORPUS que nao estava em NO_CORPUS (achado em 07/12/2026).
-        declarado = LIDOS.get(r["doi"], ())
-        caminho_lido = declarado[2] if len(declarado) > 2 else None
-        saida.append({
-            "rota": rt,
-            "estado": est,
-            "nota": LIDOS.get(r["doi"], ("", ""))[1] or FICHAS.get(r["doi"], "")
-                    or IMPEDIDOS.get(r["doi"], ""),
-            "doi": r["doi"],
-            "ano": r["ano"],
-            "titulo": r["titulo"],
-            "veiculo": r["veiculo"],
-            "uso": r["uso"],
-            "onde": NO_CORPUS.get(r["doi"]) or caminho_lido or reg.get("pdf_url") or reg.get("landing") or "",
-            "licenca": reg.get("licenca", ""),
-            "versao": reg.get("versao", ""),
-            "oa_status": reg.get("oa_status", ""),
-            "tipo_openalex": reg.get("tipo", ""),
-        })
-
-    saida.sort(key=lambda d: (["CORPUS", "ABERTO", "VITRINE", "FECHADO"].index(d["rota"]),
-                              d["veiculo"], d["ano"]))
-    with io.open(SAIDA, "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(saida[0].keys()))
-        w.writeheader()
-        w.writerows(saida)
+    for d in saida:
+        contagem[d["rota"]] += 1
+        leitura[d["estado"]] += 1
+    SAIDA.write_bytes(serializar(saida))
 
     print()
     print("| Estado da leitura | Itens | O que significa |")

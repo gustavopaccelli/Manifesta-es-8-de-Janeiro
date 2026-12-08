@@ -463,7 +463,9 @@ def main():
         # 82 -> 93 PDFs, 12.787 -> 13.310 paginas: entram os ONZE de Fontes/Artigos,
         # lidos integralmente em 07/12/2026 e declarados em LIDOS. A pasta Artigos e
         # bibliografia teorica, fora da documental (FORA_DA_DOCUMENTAL). Documental segue 25 / 7.092.
-        BASE = (93, 13310, 25, 7092)
+        # 93 -> 96 PDFs, 13.310 -> 14.174 paginas: entram os TRES da Tarefa 17 (tilly2008 254 p.,
+        # goertz2012 241 p., diani2003 369 p.), declarados em LIDOS em 07/12/2026. Documental segue 25 / 7.092.
+        BASE = (96, 14174, 25, 7092)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "

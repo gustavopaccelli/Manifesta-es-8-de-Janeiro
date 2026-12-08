@@ -346,6 +346,20 @@ LIDOS = {
         "07/12",
         "integral, 17 p. (PDF); paginação impressa NÃO conferida, cite por folha. Zhang e Davis (2022), New Media & Society; quadro conceitual de e-extremismo na extrema direita online",
         "Fontes/Artigos/E-extremism-A-conceptual-framework-for-studying-the-online-far-right.pdf"),
+    # TRES DA TAREFA 17, DECLARADOS EM 07/12/2026. Dois integrais; do volume de Diani
+    # so o capitulo 8 foi lido, e a declaracao diz isso (LIDO_PARCIAL em estado_de_leitura.json).
+    "10.1017/cbo9780511804366": (
+        "07/12",
+        "integral, 254 p. (PDF); paginação impressa NÃO conferida, cite por folha. Tilly (2008), Contentious Performances, livro inteiro (254 p.)",
+        "Fontes/Artigos/tilly2008.pdf"),
+    "10.23943/princeton/9780691149707.001.0001": (
+        "07/12",
+        "integral, 241 p. (PDF); paginação impressa NÃO conferida, cite por folha. Goertz e Mahoney (2012), A Tale of Two Cultures, livro inteiro (241 p.). É o LIVRO de 2012, não o artigo homônimo de 2006 (10.1093/pan/mpj017)",
+        "Fontes/Artigos/goertz2012.pdf"),
+    "10.1093/0199251789.003.0008": (
+        "07/12",
+        "capítulo 8 integral, folhas 194-224 de 369 (PDF), impressa = PDF - 21 (pp. 173-203; offset medido em 15 folhas), paginação impressa NÃO conferida, cite por folha. Oliver e Myers (2003), 'Networks, Diffusion, and Cycles of Collective Action', em Diani e McAdam (eds.), Social Movements and Networks. NÃO LIDAS as demais partes do volume (369 p.)",
+        "Fontes/Artigos/diani2003.pdf"),
 }
 
 # Impedimento declarado, para a conta não sugerir que só falta querer.
@@ -580,7 +594,7 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
         "CASTANEDA-JENKS_January-6th-and-de-democratization_Social-Sciences-12-4_2023.pdf",
         "CHEN-LUKITO-KOO_Comparing-the-StopTheSteal-movement-across-platforms_Social-Media-and-Society-9-3_2023.pdf",
     ),
-    # ACRESCENTADO EM 07/12/2026: a pasta Artigos, de onde saem os onze lidos integralmente.
+    # ACRESCENTADO EM 07/12/2026: a pasta Artigos. Onze lidos integralmente; e tres da Tarefa 17, dois integrais e o volume de Diani, do qual so o capitulo 8 foi lido.
     "Fontes/Artigos": (
         "12 alimi2018.pdf",
         "12 mahoney2012.pdf",
@@ -593,6 +607,9 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
         "1 Linking Mobilization Frames and Political Opportunities Insights from Regional Populism in Italy.pdf",
         "2 Framing Processes and Social Movements An Overview and Assessment.pdf",
         "E-extremism-A-conceptual-framework-for-studying-the-online-far-right.pdf",
+        "tilly2008.pdf",
+        "goertz2012.pdf",
+        "diani2003.pdf",
     ),
 }
 
@@ -994,6 +1011,10 @@ def main():
         leitura[est] += 1
         if reg.get("achado") and normalizar(reg["titulo"]) != normalizar(r["titulo"]):
             divergencias.append((r["doi"], r["titulo"], reg["titulo"]))
+        # ONDE de um item com arquivo no corpus e o caminho declarado em LIDOS. Sem isto a
+        # coluna saia vazia para todo CORPUS que nao estava em NO_CORPUS (achado em 07/12/2026).
+        declarado = LIDOS.get(r["doi"], ())
+        caminho_lido = declarado[2] if len(declarado) > 2 else None
         saida.append({
             "rota": rt,
             "estado": est,
@@ -1004,7 +1025,7 @@ def main():
             "titulo": r["titulo"],
             "veiculo": r["veiculo"],
             "uso": r["uso"],
-            "onde": NO_CORPUS.get(r["doi"], reg.get("pdf_url") or reg.get("landing") or ""),
+            "onde": NO_CORPUS.get(r["doi"]) or caminho_lido or reg.get("pdf_url") or reg.get("landing") or "",
             "licenca": reg.get("licenca", ""),
             "versao": reg.get("versao", ""),
             "oa_status": reg.get("oa_status", ""),
@@ -1056,7 +1077,10 @@ def main():
     print("| **Total** | **{}** | |".format(sum(contagem.values())))
 
     print()
-    print("Legíveis hoje: **{}** dos 43.".format(contagem["CORPUS"] + contagem["ABERTO"]))
+    # Legivel e o que tem camada de texto: CORPUS e ABERTO menos o IMPEDIDO, que e arquivo
+    # sem texto (o Tarrow de 2009). Somar a rota contava esse arquivo como legivel.
+    legiveis = sum(1 for d in saida if d["rota"] in ("CORPUS", "ABERTO") and d["estado"] != "IMPEDIDO")
+    print("Legíveis hoje: **{}** dos 43.".format(legiveis))
     print("Planilha: {}".format(SAIDA.relative_to(RAIZ)))
 
     if divergencias:

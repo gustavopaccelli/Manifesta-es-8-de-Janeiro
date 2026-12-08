@@ -474,6 +474,21 @@
       "estado": "LIDO_INTEGRAL",
       "o_que": "integral, 17 p. (PDF); paginação impressa não conferida, cite por folha. Zhang e Davis (2022), New Media & Society; quadro conceitual de e-extremismo na extrema direita online",
       "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/tilly2008.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 254 p. (PDF); paginação impressa não conferida, cite por folha. Tilly (2008), Contentious Performances, livro inteiro (254 p.)",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/goertz2012.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 241 p. (PDF); paginação impressa não conferida, cite por folha. Goertz e Mahoney (2012), A Tale of Two Cultures, livro inteiro (241 p.). É o LIVRO de 2012, não o artigo homônimo de 2006 (10.1093/pan/mpj017)",
+      "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/Artigos/diani2003.pdf": {
+      "estado": "LIDO_PARCIAL",
+      "o_que": "capítulo 8 integral, Oliver e Myers (2003), 'Networks, Diffusion, and Cycles of Collective Action', folhas 194-224 de 369 do PDF (impressa = PDF - 21; pp. 173-203, offset medido em 15 folhas); paginação impressa não conferida, cite por folha. NÃO LIDAS as demais partes do volume (369 p.)",
+      "registrado_em": "scripts/localizar_camada_a.py"
     }
   },
   "fora_do_corpus": {

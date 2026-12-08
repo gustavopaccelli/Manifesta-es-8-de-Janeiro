@@ -2,20 +2,20 @@
 
 > **Peça gerada por `scripts/gerar_registro_leitura.py`. Não edite à mão.** É a resposta a um defeito com data: em 21/10/2026 eu relatei seis verbetes como *"lidos-a-ler"* e **os seis estavam lidos**, porque copiei uma lista de 30/09 do documento que **pedia** a leitura em vez de abrir o que a **registrava**. O estado de leitura vivia em prosa espalhada por sete documentos, e nada no ciclo conferia.
 
-**103 peças no corpus. 57 com estado MEDIDO, 46 com estado DECLARADO.**
+**106 peças no corpus. 57 com estado MEDIDO, 49 com estado DECLARADO.**
 
 ## 1. Como o estado é estabelecido — e a maior parte não é declarada
 
 | Origem | Quantas | Como |
 |:--|--:|:--|
 | **MEDIDO** | 57 | a peça **ancora registro** com `fonte_pagina`, e o passo 9 do ciclo confere a transcrição contra a folha do PDF. Leitura parcial **demonstrável**, não afirmada |
-| **DECLARADO** | 46 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
+| **DECLARADO** | 49 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
 
 | Estado | Peças |
 |:--|--:|
 | `ILEGIVEL` | 1 |
-| `LIDO_INTEGRAL` | 31 |
-| `LIDO_PARCIAL` | 70 |
+| `LIDO_INTEGRAL` | 33 |
+| `LIDO_PARCIAL` | 71 |
 | `NAO_LIDO` | 1 |
 
 **Vocabulário.** `LIDO_INTEGRAL` · `LIDO_PARCIAL`, com o que foi lido · `NAO_LIDO` · `ILEGIVEL`, no corpus e sem camada de texto · `NAO_DECLARADO`, quando **nenhum documento do repositório registra o estado** — é confissão, não suposição.
@@ -136,7 +136,10 @@
 | `8 earl2010.pdf` | 42 | **LIDO_INTEGRAL** | DECLARADO | integral, 42 p. (PDF); paginação impressa não conferida, cite por folha. Earl e Soule (2010), Research in Social Movements, Conflicts and Change; efeito da presença e da ação policial | scripts/localizar_camada_a.py |
 | `9 zald1966.pdf` | 15 | **LIDO_INTEGRAL** | DECLARADO | integral, 15 p. (PDF); paginação impressa não conferida, cite por folha. Zald e Ash (1966), Social Forces; crescimento, decadência e mudança de organizações de movimento | scripts/localizar_camada_a.py |
 | `E-extremism-A-conceptual-framework-for-studying-the-online-far-right.pdf` | 17 | **LIDO_INTEGRAL** | DECLARADO | integral, 17 p. (PDF); paginação impressa não conferida, cite por folha. Zhang e Davis (2022), New Media & Society; quadro conceitual de e-extremismo na extrema direita online | scripts/localizar_camada_a.py |
+| `diani2003.pdf` | 369 | **LIDO_PARCIAL** | DECLARADO | capítulo 8 integral, Oliver e Myers (2003), 'Networks, Diffusion, and Cycles of Collective Action', folhas 194-224 de 369 do PDF (impressa = PDF - 21; pp. 173-203, offset medido em 15 folhas); paginação impressa não conferida, cite por folha. NÃO LIDAS as demais partes do volume (369 p.) | scripts/localizar_camada_a.py |
+| `goertz2012.pdf` | 241 | **LIDO_INTEGRAL** | DECLARADO | integral, 241 p. (PDF); paginação impressa não conferida, cite por folha. Goertz e Mahoney (2012), A Tale of Two Cultures, livro inteiro (241 p.). É o LIVRO de 2012, não o artigo homônimo de 2006 (10.1093/pan/mpj017) | scripts/localizar_camada_a.py |
 | `tilly2002.pdf` | 8 | **LIDO_INTEGRAL** | DECLARADO | integral, 8 p. (PDF); paginação impressa não conferida, cite por folha. Tilly (2002), Sociological Theory; catálogos de eventos como teorias | scripts/localizar_camada_a.py |
+| `tilly2008.pdf` | 254 | **LIDO_INTEGRAL** | DECLARADO | integral, 254 p. (PDF); paginação impressa não conferida, cite por folha. Tilly (2008), Contentious Performances, livro inteiro (254 p.) | scripts/localizar_camada_a.py |
 
 ## 4. Peças que os documentos discutem e que NÃO estão no corpus
 

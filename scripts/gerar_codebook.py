@@ -132,6 +132,19 @@ PROCEDENCIA = {
         ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
          "ZHANG, Xinyi e DAVIS, Mark. 'E-extremism: A conceptual framework for studying the online far right'. New Media & Society, 2022. DOI 10.1177/14614448221098360. "
          "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    # TRES DA TAREFA 17, DECLARADOS EM 07/12/2026 (estado em data/estado_de_leitura.json).
+    "Fontes/Artigos/tilly2008.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "TILLY, Charles. 'Contentious Performances'. Cambridge University Press, 2008. DOI 10.1017/CBO9780511804366. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
+    "Fontes/Artigos/goertz2012.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "GOERTZ, Gary e MAHONEY, James. 'A Tale of Two Cultures: Qualitative and Quantitative Research in the Social Sciences'. Princeton University Press, 2012. DOI 10.23943/princeton/9780691149707.001.0001. "
+         "LIDA INTEGRALMENTE EM 07/12/2026. NAO ANCORA REGISTRO: leitura declarada em LIDOS. E o LIVRO de 2012, nao o artigo homonimo de 2006 (DOI 10.1093/pan/mpj017), que NAO foi lido."),
+    "Fontes/Artigos/diani2003.pdf":
+        ("Arquivo enviado pelo pesquisador (pasta Artigos), declarado em 07/12/2026", "literatura",
+         "OLIVER, Pamela E. e MYERS, Daniel J. 'Networks, Diffusion, and Cycles of Collective Action'. In: DIANI, Mario e McADAM, Doug (eds.). Social Movements and Networks. Oxford University Press, 2003. DOI 10.1093/0199251789.003.0008. "
+         "Lida em PARTE: so o capitulo 8 (folhas 194-224 do PDF) foi lido integralmente em 07/12/2026; o volume (369 p.) nao foi lido. NAO ANCORA REGISTRO: leitura declarada em LIDOS."),
     # OS DOIS DO IPHAN, ACRESCENTADOS EM 05/11/2026. Eles entraram no
     # manifesto em 28/10 (8b16372) SEM entrar aqui, de modo que a linha
     # do manifesto carregava uma rota que este gerador nao reproduz --

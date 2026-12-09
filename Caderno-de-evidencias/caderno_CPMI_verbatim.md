@@ -926,7 +926,7 @@ Abertura de arena institucional de atribuição de responsabilidade política, d
 
 > Relatório Final da CPMI, capítulo 6.3 ('Dos indiciamentos', p. ~808-895), que individualiza cada indiciado — entre eles Anderson Gustavo Torres (6.3.12, p. 831): 'Anderson Torres ocupou posição privilegiada em duas esferas federativas, em momentos cruciais para o desenrolar das ações e omissões que culminaram no 8 de janeiro de 2023'; Marília Ferreira de Alencar (6.3.13, p. 835): 'Inegavelmente, possuía informações sigilosas e antecipadas a respeito do risco de ocorrência de atos antidemocráticos do dia 8 de janeiro'; e Silvinei Vasques (6.3.14, p. 836): 'foi diretamente responsável pelo planejamento, operacionalização e execução das blitze realizadas na região Nordeste'.
 
-**Status:** Confirmado em fonte primária quanto ao conteúdo dos indiciamentos — CPMI, cap. 6.3. O total de 61 e o placar de 20x11 referem-se à votação do relatório e devem ser conferidos no registro da sessão (Senado Notícias, 17-18/10/2023).
+**Status:** Confirmado em fonte primária quanto ao conteúdo dos indiciamentos — CPMI, cap. 6.3. Placar conferido na transcrição oficial da 23ª reunião da CPMI (notas taquigráficas, sessão de 18/10/2023): 20 votos sim, 11 não e uma abstenção, como consta do repertório deste registro. O total de 61 pedidos não aparece como contagem no texto do PDF do relatório (1.333 páginas, extração de texto); consta da Agência Câmara e do Senado Notícias (18/10/2023). O Senado Notícias registra nenhuma abstenção, o que a transcrição contradiz.
 
 <details><summary>Mecanismo causal atribuído (leitura do analista)</summary>
 

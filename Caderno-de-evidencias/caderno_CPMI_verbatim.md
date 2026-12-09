@@ -918,13 +918,13 @@ Abertura de arena institucional de atribuição de responsabilidade política, d
 
 ### PT-55 — 17–18/10/2023
 
-**Página:** 800-980  
+**Página:** 808-895  
 **Ator/Grupo:** CPMI do 8 de Janeiro; relatora sen. Eliziane Gama  
 **Repertório:** Aprovação do relatório final com 61 pedidos de indiciamento (20 votos a 11, 1 abstenção)
 
 **Transcrição e referência:**
 
-> Relatório Final da CPMI, capítulo 6.3 ('Dos indiciamentos', p. ~800-980), que individualiza cada indiciado — entre eles Anderson Gustavo Torres (6.3.12, p. 831), Marília Ferreira de Alencar (6.3.13, p. 835) e Silvinei Vasques (6.3.14, p. 836).
+> Relatório Final da CPMI, capítulo 6.3 ('Dos indiciamentos', p. ~808-895), que individualiza cada indiciado — entre eles Anderson Gustavo Torres (6.3.12, p. 831), Marília Ferreira de Alencar (6.3.13, p. 835) e Silvinei Vasques (6.3.14, p. 836).
 
 **Status:** Confirmado em fonte primária quanto ao conteúdo dos indiciamentos — CPMI, cap. 6.3. O total de 61 e o placar de 20x11 referem-se à votação do relatório e devem ser conferidos no registro da sessão (Senado Notícias, 17-18/10/2023).
 

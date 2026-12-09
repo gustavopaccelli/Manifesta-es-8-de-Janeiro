@@ -144,7 +144,7 @@ Conversão de repertório: do bloqueio móvel para a ocupação territorial perm
 
 **Transcrição e referência:**
 
-> Relatório Final da CPMI, p. 230: 'A leniência de alguns dos principais generais dentro do Exército com a permanência dos acampamentos em área militar foi essencial para a tentativa de golpe de Estado perpetrada no dia 8 de janeiro, pois interpretada pelos vândalos golpistas como incentivo ao ato — aos olhos do manifestante comum, já imerso em sua bolha com intrínseca assimetria informacional, tratava-se de uma percepção de que o Exército estaria com eles no golpe.' Ver também p. 566: 'até o início de dezembro, não houve nenhuma prisão ou tentativa de retirada dos manifestantes reunidos em Brasília'.
+> Relatório Final da CPMI, p. 230: 'A leniência de alguns dos principais generais dentro do Exército com a permanência dos acampamentos em área militar foi essencial para a tentativa de golpe de Estado perpetrada no dia 8 de janeiro, pois interpretada pelos vândalos golpistas como incentivo ao ato ― aos olhos do manifestante comum, já imerso em sua bolha com intrínseca assimetria informacional, tratava-se de uma percepção de que o Exército estaria com eles no golpe.' Ver também p. 566: 'até o início de dezembro, não houve nenhuma prisão ou tentativa de retirada dos manifestantes reunidos em Brasília'.
 
 **Status:** Confirmado em fonte primária — CPMI, p. 230 e 566. Nota: a própria CPMI formula a atribuição causal (a leniência foi 'essencial'), o que aqui converge com o mecanismo atribuído pelo analista, mas não o substitui — a CPMI é peça de investigação parlamentar, não achado científico.
 
@@ -924,7 +924,7 @@ Abertura de arena institucional de atribuição de responsabilidade política, d
 
 **Transcrição e referência:**
 
-> Relatório Final da CPMI, capítulo 6.3 ('Dos indiciamentos', p. ~808-895), que individualiza cada indiciado — entre eles Anderson Gustavo Torres (6.3.12, p. 831), Marília Ferreira de Alencar (6.3.13, p. 835) e Silvinei Vasques (6.3.14, p. 836).
+> Relatório Final da CPMI, capítulo 6.3 ('Dos indiciamentos', p. ~808-895), que individualiza cada indiciado — entre eles Anderson Gustavo Torres (6.3.12, p. 831): 'Anderson Torres ocupou posição privilegiada em duas esferas federativas, em momentos cruciais para o desenrolar das ações e omissões que culminaram no 8 de janeiro de 2023'; Marília Ferreira de Alencar (6.3.13, p. 835): 'Inegavelmente, possuía informações sigilosas e antecipadas a respeito do risco de ocorrência de atos antidemocráticos do dia 8 de janeiro'; e Silvinei Vasques (6.3.14, p. 836): 'foi diretamente responsável pelo planejamento, operacionalização e execução das blitze realizadas na região Nordeste'.
 
 **Status:** Confirmado em fonte primária quanto ao conteúdo dos indiciamentos — CPMI, cap. 6.3. O total de 61 e o placar de 20x11 referem-se à votação do relatório e devem ser conferidos no registro da sessão (Senado Notícias, 17-18/10/2023).
 

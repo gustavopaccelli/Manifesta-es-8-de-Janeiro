@@ -182,11 +182,18 @@ def main():
       "`conferir_paginas.py --todos`, que o mede a cada execução, e uma segunda "
       "cópia da cifra é uma cópia para envelhecer.".format(len(cands)))
     w("")
-    w("**{} deles trazem referência de página sem citação entre aspas** — {} —, então "
-      "não há o que casar contra o PDF, e aparecem como indeterminados naquele passo. "
-      "Não são falhas: são candidatos naturais a ganhar transcrição literal na próxima "
-      "passagem pelo `Caderno-de-evidencias/`.".format(
-          len(sem_transcricao), ", ".join(sem_transcricao)))
+    if sem_transcricao:
+        w("**{} deles trazem referência de página sem citação entre aspas** — {} —, então "
+          "não há o que casar contra o PDF, e aparecem como indeterminados naquele passo. "
+          "Não são falhas: são candidatos naturais a ganhar transcrição literal na próxima "
+          "passagem pelo `Caderno-de-evidencias/`.".format(
+              len(sem_transcricao), ", ".join(sem_transcricao)))
+    else:
+        # Com zero, a frase acima ficava "0 deles ... — —" e afirmava indeterminados
+        # que não existem. Lida com o valor novo, e com zero, como manda a lição.
+        w("**Nenhum registro** traz referência de página sem citação entre aspas: todos "
+          "os que apontam para PDF têm ao menos uma transcrição entre aspas para casar "
+          "contra a folha.")
     w("")
     w("**E {} registros citam a fonte por localizador estrutural**, ficando fora do "
       "alcance daquele conferidor: {}. Dizem *inteiro teor*, *peça integral* ou seção — "

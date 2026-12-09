@@ -134,7 +134,7 @@ Nenhum dado analítico foi tocado — nenhum fato, mecanismo causal ou enquadram
 
 São **81** os registros com página estruturada apontando para documento PDF: os que o passo 7 do ciclo abre, folha por folha, procurando a transcrição literal. **O resultado da conferência não é transcrito para cá** — ele sai de `conferir_paginas.py --todos`, que o mede a cada execução, e uma segunda cópia da cifra é uma cópia para envelhecer.
 
-**2 deles trazem referência de página sem citação entre aspas** — PT-13, PT-55 —, então não há o que casar contra o PDF, e aparecem como indeterminados naquele passo. Não são falhas: são candidatos naturais a ganhar transcrição literal na próxima passagem pelo `Caderno-de-evidencias/`.
+**Nenhum registro** traz referência de página sem citação entre aspas: todos os que apontam para PDF têm ao menos uma transcrição entre aspas para casar contra a folha.
 
 **E 6 registros citam a fonte por localizador estrutural**, ficando fora do alcance daquele conferidor: PT-01A, PT-03D, PT-03E, PT-06B, PT-19A, PT-56. Dizem *inteiro teor*, *peça integral* ou seção — a folha deles não existe, e por isso não há o que abrir. Não é lacuna: é outra forma de âncora, e quem a resolve é a **checagem 5** da integridade, que confere cada `§seção` citada contra os cabeçalhos do arquivo vinculado.
 

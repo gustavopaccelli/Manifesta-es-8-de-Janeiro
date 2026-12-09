@@ -21,23 +21,23 @@ E duas categorias que a própria peça obriga a acrescentar, porque o campo do c
 | **C** | contraquadro / disputa de quadro | o capítulo lista **contramobilização** entre as três funções de mobilização (p. 395) e **disputas de quadro** entre os quatro riscos de enquadramento (p. 403-404) |
 | **N** | não é quadro de ação coletiva | o capítulo define as três tarefas para **quadros de movimento**; avaliação interna de órgão e contrição reputacional não são nenhuma das três |
 
-> **A extensão, e ela DEIXOU DE SER ANALOGIA MINHA EM 28/10/2026:** as três tarefas foram formuladas para quadros **de movimento**, e dos 64 registros com quadro **38 são de desafiante ou do campo, 25 são de ator estatal** — tribunal, Judiciário, Legislativo, Executivo — e 1 é díade entre campos opostos. Até 28/10 eu declarava isto como **extensão por analogia**, mantida porque a simetria é analiticamente útil — um tipo penal *é* atribuição de responsabilidade, que é a definição de diagnóstico. **A leitura de Kriesi, Hutter e Bojár (2019) deu a ela autorização por citação:** a `Contentious Episode Analysis` existe, entre outras razões, para ir além do foco estreito nas ações de protesto dos desafiantes, e define o episódio pela **interação diádica** entre governo e desafiantes mais terceiros (f. 4, impressa 254). Incorporar o ator estatal à análise de um episódio contencioso é o que aquela peça foi escrita para fazer. **O que continua sendo meu é o recorte mais estreito**: CEA autoriza analisar o ato estatal; aplicar-lhe a grade de TAREFAS DE ENQUADRAMENTO de Snow é um passo a mais, que a peça não dá e eu dou. **O ponto frágil mudou de lugar, e encolheu.**
+> **A extensão, e ela DEIXOU DE SER ANALOGIA MINHA EM 28/10/2026:** as três tarefas foram formuladas para quadros **de movimento**, e dos 71 registros com quadro **38 são de desafiante ou do campo, 32 são de ator estatal** — tribunal, Judiciário, Legislativo, Executivo — e 1 é díade entre campos opostos. Até 28/10 eu declarava isto como **extensão por analogia**, mantida porque a simetria é analiticamente útil — um tipo penal *é* atribuição de responsabilidade, que é a definição de diagnóstico. **A leitura de Kriesi, Hutter e Bojár (2019) deu a ela autorização por citação:** a `Contentious Episode Analysis` existe, entre outras razões, para ir além do foco estreito nas ações de protesto dos desafiantes, e define o episódio pela **interação diádica** entre governo e desafiantes mais terceiros (f. 4, impressa 254). Incorporar o ator estatal à análise de um episódio contencioso é o que aquela peça foi escrita para fazer. **O que continua sendo meu é o recorte mais estreito**: CEA autoriza analisar o ato estatal; aplicar-lhe a grade de TAREFAS DE ENQUADRAMENTO de Snow é um passo a mais, que a peça não dá e eu dou. **O ponto frágil mudou de lugar, e encolheu.**
 
 ## 2. O que a grade mostra, e as cifras são geradas deste documento
 
 | | |
 |:--|--:|
-| registros classificados | **87** |
-| com quadro de ação coletiva | **64** |
-| dos quais **acumulam mais de uma função** | **15** |
-| campo vazio no codebook (`—`) | **18** |
-| não é quadro de ação coletiva | **4** |
+| registros classificados | **105** |
+| com quadro de ação coletiva | **71** |
+| dos quais **acumulam mais de uma função** | **16** |
+| campo vazio no codebook (`—`) | **27** |
+| não é quadro de ação coletiva | **6** |
 | **ausência MEDIDA**, distinta de vazio | **1** — PT-01 |
 
 | Função | Registros |
 |:--|--:|
-| **D** diagnóstico | **24** |
-| **P** prognóstico | **23** |
+| **D** diagnóstico | **31** |
+| **P** prognóstico | **24** |
 | **M** motivacional | **22** |
 | **C** contraquadro / disputa | **13** |
 
@@ -138,12 +138,30 @@ E duas categorias que a própria peça obriga a acrescentar, porque o campo do c
 | `PT-60` | Judiciário | **P** | 'prisão domiciliar humanitária' é a medida, com fundamento clínico |
 | `PT-61` | Estado | **M** | 'Democracia Inabalada' é motivacional INVERTIDO: dissuasão dirigida a ciclos futuros |
 | `PT-62` | campo derrotado | **D** + **P** | 'perseguição política' diagnostica; 'anistia' é o prognóstico |
+| `PT-63` | — | — *campo vazio* | — |
+| `PT-64` | — | — *campo vazio* | — |
+| `PT-65` | órgão estatal | **D** + **P** | 'informações incorretas' diagnostica; 'combater' é o prognóstico |
+| `PT-66` | Judiciário/MPF | **D** | 'organização criminosa' nomeia o problema e atribui a culpa |
+| `PT-67` | — | — *campo vazio* | — |
+| `PT-68` | tribunal | **D** | 'impedir o regular funcionamento dos Poderes' nomeia o problema e o culpado |
+| `PT-69` | — | — *campo vazio* | — |
+| `PT-70` | — | — *campo vazio* | — |
+| `PT-71` | tribunal | **D** | 'espalhar notícias falsas' e 'atacar instituições' atribuem a culpa ao núcleo |
+| `PT-72` | tribunal | **D** | 'ações mais severas e violentas' atribui a culpa pelo planejamento do núcleo |
+| `PT-73` | tribunal | **D** | 'minuta do golpe' e 'plano de assassinato' atribuem a culpa ao núcleo |
+| `PT-74` | — | — *campo vazio* | — |
+| `PT-75` | Judiciário | **N** *(não é quadro)* | jurisprudência invocada para fundamentar a prisão: não é quadro de ação coletiva |
+| `PT-76` | — | — *campo vazio* | — |
+| `PT-77` | Judiciário/MPF | **N** *(não é quadro)* | confissão em acordo penal é ato processual, como a contrição de PT-47 |
+| `PT-78` | Judiciário/MPF | **D** | 'provocar terror' nomeia a finalidade do atentado e atribui culpa aos acusados |
+| `PT-79` | — | — *campo vazio* | — |
+| `PT-80` | — | — *campo vazio* | — |
 
 ## 4. O que isto deixa para você
 
 | | |
 |:--|:--|
 | **a grade entra no esquema?** | criar um 18º campo é **decisão sua**. Hoje a classificação vive **só aqui**, e é inferência declarada |
-| **a extensão a ator estatal** | **25 dos 64** quadros são de ator estatal — contra 38 de desafiante e 1 de díade entre campos. **Desde 28/10/2026 a extensão cita Kriesi, Hutter e Bojár (2019)**, que incorporam o ator estatal à análise do episódio por construção. O que resta de escolha minha é aplicar a eles a grade de TAREFAS, que aquela peça não aplica |
-| **os 4 registros `N`** | PT-20A, PT-20B, PT-25 e PT-47 têm texto no campo que **não é quadro de ação coletiva**. Se a grade entrar, eles precisam de valor próprio, ou o campo precisa de outro nome |
-| **os 18 vazios** | são vazio de **ato sem enquadramento declarado** — retirada de barreira, chegada de tropa, decisão administrativa. Distintos de PT-01, que é **ausência medida na literatura** |
+| **a extensão a ator estatal** | **32 dos 71** quadros são de ator estatal — contra 38 de desafiante e 1 de díade entre campos. **Desde 28/10/2026 a extensão cita Kriesi, Hutter e Bojár (2019)**, que incorporam o ator estatal à análise do episódio por construção. O que resta de escolha minha é aplicar a eles a grade de TAREFAS, que aquela peça não aplica |
+| **os 6 registros `N`** | PT-20A, PT-20B, PT-25 e PT-47 têm texto no campo que **não é quadro de ação coletiva**. Se a grade entrar, eles precisam de valor próprio, ou o campo precisa de outro nome |
+| **os 27 vazios** | são vazio de **ato sem enquadramento declarado** — retirada de barreira, chegada de tropa, decisão administrativa. Distintos de PT-01, que é **ausência medida na literatura** |

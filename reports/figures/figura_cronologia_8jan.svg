@@ -155,26 +155,26 @@
 
 <!-- ================= FAIXA 5 — T+1 ================= -->
 <text class="rt" x="90" y="852" fill="#3a3a3a">T+1 · Resposta institucional</text>
-<text class="rs" x="325" y="852">09/01/2023 – 29/04/2026 · judicialização (≈3,3 anos)</text>
+<text class="rs" x="325" y="852">09/01/2023 – 21/08/2026 · judicialização (≈3,6 anos)</text>
 <text class="mech" x="1050" y="852" text-anchor="end">mecanismo: destruição da infraestrutura + repressão escalonada</text>
 
 <rect x="109" y="912" width="941" height="16" fill="#4a4a4a" opacity="0.07"/>
 <line class="ax" x1="90" y1="920" x2="1050" y2="920" stroke="#4a4a4a"/>
 <line class="tick" x1="90"   y1="920" x2="90"   y2="926"/><text class="tk" x="90"   y="938" text-anchor="middle">2023</text>
-<line class="tick" x1="378"  y1="920" x2="378"  y2="926"/><text class="tk" x="378"  y="938" text-anchor="middle">2024</text>
-<line class="tick" x1="666"  y1="920" x2="666"  y2="926"/><text class="tk" x="666"  y="938" text-anchor="middle">2025</text>
-<line class="tick" x1="1050" y1="920" x2="1050" y2="926"/><text class="tk" x="1050" y="938" text-anchor="end">abr/2026</text>
+<line class="tick" x1="350"  y1="920" x2="350"  y2="926"/><text class="tk" x="350"  y="938" text-anchor="middle">2024</text>
+<line class="tick" x1="616"  y1="920" x2="616"  y2="926"/><text class="tk" x="616"  y="938" text-anchor="middle">2025</text>
+<line class="tick" x1="881" y1="920" x2="881" y2="926"/><text class="tk" x="881" y="938" text-anchor="middle">2026</text><line class="tick" x1="1050" y1="920" x2="1050" y2="926"/><text class="tk" x="1050" y="938" text-anchor="end">ago/2026</text>
 
 <line class="st2" x1="90"  y1="920" x2="90"  y2="900" stroke="#4a4a4a"/><circle cx="90"  cy="920" r="6" fill="#4a4a4a"/><text class="lk" x="86"  y="896">09/01 · desmonte do acampamento; 2.151 presos em flagrante nos dias 8 e 9</text>
-<line class="st2" x1="106" y1="920" x2="106" y2="942" stroke="#4a4a4a"/><circle cx="106" cy="920" r="6" fill="#4a4a4a"/><text class="lk" x="102" y="956">inquéritos e 1.335 ações penais</text>
-<circle cx="194" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/>
-<line class="st2" x1="314" y1="920" x2="314" y2="964" stroke="#4a4a4a"/><circle cx="314" cy="920" r="6" fill="#4a4a4a"/><text class="lk" x="314" y="978" text-anchor="middle">out/2023 · CPMI: 61 indiciamentos</text>
-<line class="st2" x1="867" y1="920" x2="867" y2="900" stroke="#4a4a4a"/><circle cx="867" cy="920" r="6" fill="#4a4a4a"/><text class="lk" x="867" y="896" text-anchor="middle">11/09/2025 · Bolsonaro: 27 anos e 3 meses</text>
-<circle cx="899" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/>
-<circle cx="924" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/>
-<line class="st2" x1="967" y1="920" x2="967" y2="942" stroke="#4a4a4a"/><circle cx="967" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/><text class="l" x="1050" y="956" text-anchor="end">15/01/2026 · Sala de Estado Maior na Papuda · 24/03 · domiciliar humanitária</text>
-<circle cx="1010" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/>
-<line class="st2" x1="1050" y1="920" x2="1050" y2="878" stroke="#4a4a4a"/><circle cx="1050" cy="920" r="6" fill="#4a4a4a"/><text class="lk" x="1050" y="874" text-anchor="end">29/04/2026 · 1.402 responsabilizados</text>
+<line class="st2" x1="105" y1="920" x2="105" y2="942" stroke="#4a4a4a"/><circle cx="105" cy="920" r="6" fill="#4a4a4a"/><text class="lk" x="101" y="956">inquéritos e 1.335 ações penais</text>
+<circle cx="185" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/>
+<line class="st2" x1="294" y1="920" x2="294" y2="964" stroke="#4a4a4a"/><circle cx="294" cy="920" r="6" fill="#4a4a4a"/><text class="lk" x="294" y="978" text-anchor="middle">out/2023 · CPMI: 61 indiciamentos</text>
+<line class="st2" x1="799" y1="920" x2="799" y2="900" stroke="#4a4a4a"/><circle cx="799" cy="920" r="6" fill="#4a4a4a"/><text class="lk" x="799" y="896" text-anchor="middle">11/09/2025 · Bolsonaro: 27 anos e 3 meses</text>
+<circle cx="824" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/>
+<circle cx="852" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/>
+<line class="st2" x1="892" y1="920" x2="892" y2="942" stroke="#4a4a4a"/><circle cx="892" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/><text class="l" x="1050" y="956" text-anchor="end">15/01/2026 · Sala de Estado Maior na Papuda · 24/03 · domiciliar humanitária</text>
+<circle cx="941" cy="920" r="4" fill="#fff" stroke="#4a4a4a" stroke-width="1.8"/>
+<line class="st2" x1="967" y1="920" x2="967" y2="878" stroke="#4a4a4a"/><circle cx="967" cy="920" r="6" fill="#4a4a4a"/><text class="lk" x="967" y="874" text-anchor="end">29/04/2026 · 1.402 responsabilizados</text>
 <text class="spanl" x="1050" y="996" text-anchor="end">faixa sombreada: desmobilização das redes de rua (PT-62 — inferência do analista)</text>
 
 <!-- ================= LEGENDA E NOTA ================= -->
@@ -191,5 +191,5 @@
 <text class="note" x="90" y="1098">magnitude é faixa construída — 3.000 a 5.500 no conjunto mobilizado (PT-34). O arco judicial de 2017–2021 é condicionante, não proximal: opera sobre a estrutura de</text>
 <text class="note" x="90" y="1114">oportunidade e não constitui juízo sobre o mérito das decisões judiciais.</text>
 <text class="note" x="90" y="1140">Fontes primárias: Relatório Final da CPMI do 8 de Janeiro; Relatório do Interventor Federal (Cappelli); denúncia da PGR na PET 12.100; acórdãos do STF (AP 2668), do TRF-4 e do TSE;</text>
-<text class="note" x="90" y="1156">decisões na Pet 14.129 e na Execução Penal 169; balanço do Gabinete do Min. Moraes (29/04/2026). Codificação completa (87 sub-eventos) em process_tracing_8jan_eventos.json.</text>
+<text class="note" x="90" y="1156">decisões na Pet 14.129 e na Execução Penal 169; balanço do Gabinete do Min. Moraes (29/04/2026). Codificação completa (105 sub-eventos) em process_tracing_8jan_eventos.json.</text>
 </svg>

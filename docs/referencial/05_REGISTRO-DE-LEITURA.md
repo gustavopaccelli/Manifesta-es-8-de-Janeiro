@@ -2,20 +2,20 @@
 
 > **Peça gerada por `scripts/gerar_registro_leitura.py`. Não edite à mão.** É a resposta a um defeito com data: em 21/10/2026 eu relatei seis verbetes como *"lidos-a-ler"* e **os seis estavam lidos**, porque copiei uma lista de 30/09 do documento que **pedia** a leitura em vez de abrir o que a **registrava**. O estado de leitura vivia em prosa espalhada por sete documentos, e nada no ciclo conferia.
 
-**106 peças no corpus. 58 com estado MEDIDO, 48 com estado DECLARADO.**
+**128 peças no corpus. 80 com estado MEDIDO, 48 com estado DECLARADO.**
 
 ## 1. Como o estado é estabelecido — e a maior parte não é declarada
 
 | Origem | Quantas | Como |
 |:--|--:|:--|
-| **MEDIDO** | 58 | a peça **ancora registro** com `fonte_pagina`, e o passo 9 do ciclo confere a transcrição contra a folha do PDF. Leitura parcial **demonstrável**, não afirmada |
+| **MEDIDO** | 80 | a peça **ancora registro** com `fonte_pagina`, e o passo 9 do ciclo confere a transcrição contra a folha do PDF. Leitura parcial **demonstrável**, não afirmada |
 | **DECLARADO** | 48 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
 
 | Estado | Peças |
 |:--|--:|
 | `ILEGIVEL` | 1 |
 | `LIDO_INTEGRAL` | 32 |
-| `LIDO_PARCIAL` | 72 |
+| `LIDO_PARCIAL` | 94 |
 | `NAO_LIDO` | 1 |
 
 **Vocabulário.** `LIDO_INTEGRAL` · `LIDO_PARCIAL`, com o que foi lido · `NAO_LIDO` · `ILEGIVEL`, no corpus e sem camada de texto · `NAO_DECLARADO`, quando **nenhum documento do repositório registra o estado** — é confissão, não suposição.
@@ -44,7 +44,7 @@
 | `TSE_RCand-0600903-50_Acordao_2018-09-01.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 3 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `DODF-001_Decreto-01-01-2023_Nomeacao-Torres-SSPDF_2023-01-02.pdf` | 66 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 8 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `DODF-003_Decreto-03-01-2023_Ajudancia-de-Ordens-SSPDF_2023-01-04.pdf` | 66 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 8 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
-| `PGR_Denuncia_PET-12100_Nucleo-1_2025-02-18.pdf` | 272 | **LIDO_PARCIAL** | MEDIDO | ancora 3 registro(s) com 8 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `PGR_Denuncia_PET-12100_Nucleo-1_2025-02-18.pdf` | 272 | **LIDO_PARCIAL** | MEDIDO | ancora 4 registro(s) com 12 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `GDF-SSP_Relatorio-Interventor-Federal_Cappelli_2023-01-27.pdf` | 62 | **LIDO_PARCIAL** | MEDIDO | ancora 6 registro(s) com 27 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `IPHAN-DF_Relatorio-Preliminar-Vistoria-Bens-Culturais_2023-01-12.pdf` | 50 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 9 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `IPHAN-DF_Relatorio-Vistoria-Bens-Culturais_2023-03-02.pdf` | 72 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 9 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
@@ -80,8 +80,30 @@
 | `SciELO-Preprints_Drummond-Manginelli_Editoriais-8-jan_2023-10-09.pdf` | 24 | **NAO_LIDO** | DECLARADO | catalogada no LEIA-ME do eixo 08 como OBJETO DE ANÁLISE, não como fonte de dado. Nenhum documento registra leitura | — |
 | `AgenciaBrasil_2018-04-07_Prisao-Curitiba_PT-03D.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `AgenciaBrasil_2021-06_Moro-parcial-triplex_PT-06B.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 2 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `AgenciaBrasil_2024-02-01_MPF-arquiva-Ibaneis-e-Torres_PT-63.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `AgenciaBrasil_2024-08-16_PF-indicia-Torres-e-Vasques_PT-64.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `AgenciaBrasil_2024-09_Obras-recuperadas_PT-38.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 9 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `Correio-Braziliense_2023-10-04_Bomba-condenacao_PT-79.md` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `Estadao_2021-03-08_Eduardo-Bolsonaro-nega-atuacao-Capitolio.md` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 7 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `MPF-noticia_2025-04-22_Recebimento-Nucleo-2_PT-66.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 5 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `PF-nota_2024-11-21_Lista-de-indiciados_PT-65.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `SBT-News_2026-08-21_Cassacao-aposentadoria_PT-80.md` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-03-26_Recebimento-Nucleo-1_PT-67.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-04-22_Recebimento-Nucleo-2_PT-68.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-05-06_Recebimento-Nucleo-4_PT-69.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-05-20_Recebimento-Nucleo-3_PT-70.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-10-21_Condenacao-Nucleo-4_PT-71.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 1 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-10-21_Penas-AP-2694_PT-71.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 1 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-10-23_Carta-rogatoria-Paulo-Figueiredo_PT-74.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-11-18_Condenacao-Nucleo-3_PT-72.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 1 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-11-18_Penas-AP-2696_PT-72.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 1 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-12-16_Condenacao-Nucleo-2_PT-73.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 1 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-12-16_Penas-AP-2693_PT-73.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 1 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-12-17_Julgamentos-concluidos_PT-74.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-12-18_Recebimento-bomba-aeroporto_PT-78.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2025-12-26_Preventiva-Silvinei_PT-75.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2026-02-02_ANPP-Nucleo-3_PT-77.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `STF-noticias_2026-04-24_Cumprimento-Nucleo-2_PT-76.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 0 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `STF-noticias_Penas-16-a-27-anos_PT-56.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 1 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `STF-noticias_Suspeicao-Moro_PT-06B.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 2 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `STF_Democracia-Inabalada_Ebook_28x28cm.pdf` | 210 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 9 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |

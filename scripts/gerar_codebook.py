@@ -69,6 +69,72 @@ DICIONARIO = [
 # identificação oficial mas não foi localizado em domínio oficial — distinção que
 # precisa ficar declarada em pesquisa científica.
 PROCEDENCIA = {
+    "Fontes/09_Arquivamento-web/AgenciaBrasil_2024-02-01_MPF-arquiva-Ibaneis-e-Torres_PT-63.html":
+        ("Agência Brasil (EBC), https://agenciabrasil.ebc.com.br/politica/noticia/2024-02/8-de-janeiro-mpf-arquiva-investigacoes-contra-ibaneis-e-torres; cópia byte-idêntica ao arquivo capturado em 08/12/2026 23:06", "arquivamento web",
+         "Página de PT-63, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/AgenciaBrasil_2024-08-16_PF-indicia-Torres-e-Vasques_PT-64.html":
+        ("Agência Brasil (EBC), https://agenciabrasil.ebc.com.br/politica/noticia/2024-08/pf-indicia-torres-e-vasques-por-uso-ilegal-da-prf-nas-eleicoes-de-2022; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:28", "arquivamento web",
+         "Página de PT-64, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/PF-nota_2024-11-21_Lista-de-indiciados_PT-65.html":
+        ("Polícia Federal (gov.br/pf), https://www.gov.br/pf/pt-br/assuntos/noticias/2024/11/nota-a-imprensa-2013-pf-divulga-lista-de-indiciados-na-investigacao-que-apurou-golpe-de-estado-e-abolicao-violenta-do-estado-democratico-de-direito; cópia byte-idêntica ao arquivo capturado em 08/12/2026 23:06", "arquivamento web",
+         "Página de PT-65, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/MPF-noticia_2025-04-22_Recebimento-Nucleo-2_PT-66.html":
+        ("MPF (mpf.mp.br), https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/supremo-recebe-denuncia-da-pgr-e-transforma-em-reus-os-integrantes-do-nucleo-2-da-trama-golpista; cópia byte-idêntica ao arquivo capturado em 08/12/2026 23:05", "arquivamento web",
+         "Página de PT-66, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-03-26_Recebimento-Nucleo-1_PT-67.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-recebe-denuncia-contra-nucleo-1-por-tentativa-de-golpe-de-estado/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:42", "arquivamento web",
+         "Página de PT-67, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-04-22_Recebimento-Nucleo-2_PT-68.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-recebe-denuncia-contra-acusados-mais-seis-acusados-de-tentativa-de-golpe/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:42", "arquivamento web",
+         "Página de PT-68, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-05-06_Recebimento-Nucleo-4_PT-69.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-aceita-denuncia-contra-integrantes-do-nucleo-4-por-tentativa-de-golpe/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:35", "arquivamento web",
+         "Página de PT-69, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-05-20_Recebimento-Nucleo-3_PT-70.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-aceita-denuncia-contra-dez-integrantes-do-nucleo-3-por-tentativa-de-golpe/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:35", "arquivamento web",
+         "Página de PT-70, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-10-21_Condenacao-Nucleo-4_PT-71.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-condena-os-sete-reus-do-nucleo-4-da-tentativa-de-golpe-de-estado/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:35", "arquivamento web",
+         "Página de PT-71, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-10-21_Penas-AP-2694_PT-71.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/ap-2694-penas-do-nucleo-4-variam-de-sete-a-17-anos-de-prisao/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:37", "arquivamento web",
+         "Página de PT-71, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-11-18_Condenacao-Nucleo-3_PT-72.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-condena-nove-reus-do-nucleo-3-da-tentativa-de-golpe-de-estado/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:35", "arquivamento web",
+         "Página de PT-72, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-11-18_Penas-AP-2696_PT-72.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/ap-2696-penas-do-nucleo-3-variam-de-um-ano-e-11-meses-a-24-anos-de-prisao/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:37", "arquivamento web",
+         "Página de PT-72, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-12-16_Condenacao-Nucleo-2_PT-73.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/primeira-turma-do-stf-condena-cinco-reus-do-nucleo-2-por-tentativa-de-golpe/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:35", "arquivamento web",
+         "Página de PT-73, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-12-16_Penas-AP-2693_PT-73.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/ap-2693-penas-do-nucleo-2-variam-de-oito-anos-e-seis-meses-a-26-anos-e-seis-meses-de-prisao/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:37", "arquivamento web",
+         "Página de PT-73, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-12-17_Julgamentos-concluidos_PT-74.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-concluiu-julgamento-de-acoes-contra-reus-que-planejaram-golpe-de-estado/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:35", "arquivamento web",
+         "Página de PT-74, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-10-23_Carta-rogatoria-Paulo-Figueiredo_PT-74.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/relator-determina-notificacao-de-paulo-figueiredo-por-carta-rogatoria/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:56", "arquivamento web",
+         "Página de PT-74, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-12-26_Preventiva-Silvinei_PT-75.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-determina-prisao-preventiva-de-silvinei-vasques-apos-fuga-do-brasil/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:35", "arquivamento web",
+         "Página de PT-75, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2026-04-24_Cumprimento-Nucleo-2_PT-76.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-determina-inicio-do-cumprimento-de-pena-de-condenados-do-nucleo-2-por-tentativa-de-golpe/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:35", "arquivamento web",
+         "Página de PT-76, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2026-02-02_ANPP-Nucleo-3_PT-77.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-homologa-acordo-entre-pgr-e-dois-militares-do-nucleo-3-da-tentativa-de-golpe/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:46", "arquivamento web",
+         "Página de PT-77, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/STF-noticias_2025-12-18_Recebimento-bomba-aeroporto_PT-78.html":
+        ("STF (noticias.stf.jus.br), https://noticias.stf.jus.br/postsnoticias/stf-tem-unanimidade-para-abrir-acao-penal-contra-acusados-de-tentar-explodir-bomba-no-aeroporto-de-brasilia/; cópia byte-idêntica ao arquivo capturado em 09/12/2026 14:42", "arquivamento web",
+         "Página de PT-78, arquivada em 09/12/2026. Fora do git até a decisão do pesquisador sobre versionar as páginas novas."),
+    "Fontes/09_Arquivamento-web/Correio-Braziliense_2023-10-04_Bomba-condenacao_PT-79.md":
+        ("Correio Braziliense, https://www.correiobraziliense.com.br/cidades-df/2023/10/5131037-justica-aumenta-condenacao-de-reu-que-tentou-explodir-bomba-em-brasilia.html; transcrição literal de cópia capturada em 09/12/2026 14:46", "arquivamento web",
+         "Transcrição literal de PT-79, com trechos entre aspas simples; a cópia HTML não é versionada (item 77 da pasta 08)."),
+    "Fontes/09_Arquivamento-web/SBT-News_2026-08-21_Cassacao-aposentadoria_PT-80.md":
+        ("SBT News, https://sbtnews.sbt.com.br/noticia/politica/stf-determina-cassacao-da-aposentadoria-de-silvinei-vasques; transcrição literal de cópia capturada em 09/12/2026 11:17", "arquivamento web",
+         "Transcrição literal de PT-80, com trechos entre aspas simples; a cópia HTML não é versionada (item 77 da pasta 08)."),
     # SULLIVAN e EKMAN, ACRESCENTADOS EM 07/12/2026: o pesquisador baixou os dois
     # PDFs da SAGE e os enviou. A rota fica aqui para o manifesto não ficar
     # com "NAO DECLARADA".

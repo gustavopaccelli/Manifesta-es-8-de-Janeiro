@@ -1,7 +1,7 @@
 {
   "_leia_me": "LEDGER DAS DECISOES DO PESQUISADOR, criado em 27/10/2026 (item 90). Fonte da verdade da secao 'Decisoes pendentes' de docs/PENDENCIAS-ANALITICAS.md, que e GERADA por scripts/gerar_decisoes.py entre marcadores HTML. Nao editar a secao a mao: o ciclo sobrescreve. A razao de existir: as pendencias viviam nas secoes 'O que isto deixa' de cada item da agenda, que sao INSTANTANEOS DATADOS e nao lista viva -- em 25/10/2026 a colheita item a item devolveu oito pendencias ja resolvidas por itens posteriores. O defeito nao era a prosa: era NAO HAVER UM LUGAR UNICO ONDE VIRAR O BIT. As secoes de cada item ficam como estao, porque sao o registro do que se sabia naquele dia; esta secao e o que vale hoje. ATENCAO AO ESCREVER AQUI: os campos de PROSA sao lidos pelo pesquisador na agenda, e vao ACENTUADOS. Comentario de codigo neste repositorio vai sem acento; prosa para ele, nunca.",
   "_limite_declarado": "Este ledger conserta a COPIA, nao o JUIZO. Ele da um lugar unico para registrar que uma decisao saiu, e deriva a contagem; ele NAO detecta sozinho que uma decisao foi resolvida noutro item. Isso continua sendo leitura humana, e a guarda G-A existe para que ao menos o PONTEIRO nunca aponte para secao inexistente.",
-  "revisada": "30/10/2026",
+  "revisada": "09/12/2026",
   "antes": [
     "**As decisões abaixo são suas, e nenhuma delas bloqueia as tarefas abertas.** A lista é gerada de `data/decisoes_abertas.json`: **fechar uma decisão é virar um campo**, e a contagem acompanha. **O que não está aqui não está pendente** — as seções *\"O que isto deixa\"* de cada item da agenda são o registro do que se sabia naquele dia, e várias delas foram resolvidas por itens posteriores.",
     "**A ordem não é de prioridade, e sim de natureza.** Dentro de cada grupo, a ordem é a de nascimento."
@@ -116,6 +116,42 @@
       "o_que": "**Registrar-se na ACLED e trazer a série para `Fontes/`.** É a única PEA que cobre o Brasil de 2018 ao presente, por evento, com data, local, ator e tipo, e **gratuita com registro acadêmico**. A consulta está especificada na §13 de `docs/analise/16_CAMADA-A-MOBILIZATION.md` — país, janela de 09/01/2023 a 29/04/2026, tipos `protests` e `riots`, campos e recorte temático. **O que está em jogo não é mais dado: é a classe de PT-62.** Ele é o **único** registro do codebook em `Inferência do analista`, e o que o mantém ali é a ausência da medição do desfecho — o panorama da ACLED de outubro de 2025 registra 105 manifestações relacionadas ao julgamento de Bolsonaro, que é o lado que PT-62 afirma por inferência. **E é também o que permite testar a hipótese dos sinais opostos** (instrumento penal × físico, por visibilidade), que hoje não tem série brasileira 2023-2026. **Custo:** é coleta, com as quatro perguntas de sempre — licença, procedência, estado de leitura, lugar no manifesto —, e o limite de comparabilidade está escrito: a codificação da ACLED **não é a de Castro**, de modo que Brasil × Chile se compara por **desenho**, não somando séries.",
       "onde": "105.4",
       "nasceu": "29/10/2026"
+    },
+    {
+      "id": "lic-vinte-paginas",
+      "estado": "decidida",
+      "natureza": "o remoto é público",
+      "o_que": "**A licença das 20 páginas coletadas para PT-63 a PT-80.** **DECIDIDA em 09/12/2026: versionar.** É o critério de 30/10 (`lic-paginas-web`): noticiário institucional de órgão público (AB, STF, MPF e PF) entra como página, e a nota da PF declara Creative Commons Atribuição-SemDerivações 3.0. Imprensa comercial entra só como transcrição de trechos (os dois `.md` de PT-79 e PT-80), pelo critério do item 77. O LEIA-ME da pasta foi reescrito com as contagens medidas em 09/12. O que muda é o peso: sobem de dez para trinta as páginas web num remoto público, e **a decisão foi tomada sabendo disso**.",
+      "onde": "107.3",
+      "nasceu": "09/12/2026",
+      "quando": "✅ 09/12/2026 — versionadas as vinte páginas, e o LEIA-ME reescrito com a medição de hoje"
+    },
+    {
+      "id": "regra-contagem-61",
+      "estado": "decidida",
+      "natureza": "campo do codebook",
+      "o_que": "**A regra de contagem e a unidade (D2).** **DECIDIDA em 09/12/2026, pelo pesquisador:** a unidade é o **pedido** de indiciamento; o corte é **18/10/2023**, data da aprovação do relatório; pessoas e entidades só são contadas depois de a lista ser checada no texto; os nomes fora do item 6.3 formam população própria (*fora do 6.3*); e **homônimos não se unificam por nome**. A lista do cap. 6.3 saiu do PDF com 61 pessoas, cada uma com a subseção que a sustenta (agenda, item 112).",
+      "onde": "112",
+      "nasceu": "09/12/2026",
+      "quando": "✅ 09/12/2026 — regra aplicada, com a composição (a) de `composicao-61`"
+    },
+    {
+      "id": "guarda-temporal-d3",
+      "estado": "decidida",
+      "natureza": "campo do codebook",
+      "o_que": "**A guarda temporal dos campos de resposta e mecanismo (D3).** **DECIDIDA em 09/12/2026:** num registro T-1 ou T0, o campo de resposta estatal ou de mecanismo não narra como fato uma data de 2024 a 2026. Há duas saídas: a data ser anotação de decisão do próprio codebook (*DECIDIDA em 30/10/2026*) e a frase apontar o registro tardio por código (*PT-78*). A guarda é a checagem 11 de `scripts/verificar_integridade.py`, com autoteste embutido. Medida sobre o codebook de 09/12: 20 registros, 28 menções, 27 isentas por anotação, 1 com ponteiro, 0 acusadas.",
+      "onde": "112",
+      "nasceu": "09/12/2026",
+      "quando": "✅ 09/12/2026 — checagem 11 no ciclo, zero acusada no codebook atual"
+    },
+    {
+      "id": "composicao-61",
+      "estado": "decidida",
+      "natureza": "campo do codebook",
+      "o_que": "**A composição dos 61 pedidos.** **DECIDIDA em 09/12/2026, pelo pesquisador: a composição (a).** A soma do cap. 6.3 fecha em 61 por duas composições, e a conta sozinha não escolhe entre elas. Adotada, pelo texto: 26 indiciados por título individual, mais 9 do GSI (6.3.15.2), 7 da PMDF (6.3.16.2), 16 da seção de financiadores do MBVA (6.3.29.1 a 6.3.29.3), e os 3 de 6.3.30 que \"devem ser responsabilizados perante a justiça federal\". Ibaneis (6.3.25), Walter Delgatti (6.3.26) e Amauri Feres Saad (6.3.27) ficam de fora, porque o texto pede aprofundamento de investigação. Descartada: a composição (b), com os 29 títulos individuais e sem os 3 de 6.3.30.",
+      "onde": "112",
+      "nasceu": "09/12/2026",
+      "quando": "✅ 09/12/2026 — composição (a) adotada; (b) fica registrada como leitura descartada"
     }
   ],
   "depois": [

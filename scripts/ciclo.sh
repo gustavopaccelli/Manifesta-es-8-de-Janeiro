@@ -116,7 +116,7 @@ echo "== 11/18  gerar_registro_leitura — estado de leitura -> docs/referencial
 python scripts/gerar_registro_leitura.py
 echo
 
-echo "== 12/18  verificar_integridade — dez checagens estruturais"
+echo "== 12/18  verificar_integridade — checagens estruturais"
 python scripts/verificar_integridade.py
 
 echo "== 13/18  conferir_figuras — as figuras de reports/figures/ x codebook"

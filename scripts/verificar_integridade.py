@@ -3,7 +3,8 @@
 """
 Verificação de integridade do aparato do process tracing.
 
-Roda dez checagens e devolve código de saída != 0 se qualquer uma falhar.
+Roda todas as checagens numeradas em `main` e devolve código de saída != 0 se
+qualquer uma falhar.
 Pensada para ser executada depois de toda alteração no codebook — é o que
 garante que JSON, CSV e XLSX não voltem a divergir.
 
@@ -69,6 +70,43 @@ def cabecalho(n, titulo):
     print("\n" + "=" * 72)
     print("{}. {}".format(n, titulo))
     print("=" * 72)
+
+
+# A GUARDA TEMPORAL DE D3, decidida em 09/12/2026. Num registro T-1 ou T0, o
+# campo de resposta estatal ou de mecanismo não narra como fato uma data de
+# 2024 a 2026: o registro foi escrito antes desse fato. Duas saídas são
+# legítimas: a data ser anotação de decisão do próprio codebook ("DECIDIDA em
+# 30/10/2026"), ou a frase apontar o registro tardio por código ("PT-78").
+TARDIO_D3 = re.compile(r"\b(2024|2025|2026)\b")
+ANOTACAO_D3 = re.compile(
+    r"(ATRIBU[ÍI]D[OA]|DECIDID[OA]|declarad[oa]s?|separad[oa]s?|acrescentad[oa]|"
+    r"ACR[ÉE]SCIMO|RETIFICA[ÇC][ÃA]O|ACHAD[OA]|adotad[oa]|PRECIS[ÃA]O|"
+    r"ATRIBUI[ÇC][ÃA]O|CORRIG[IE]DA)[^.;|]{0,70}?\d{2}/\d{2}/\d{4}", re.I)
+
+
+def confere_temporal(eventos):
+    """Devolve (registros, menções, isentas por anotação, com ponteiro, acusadas)."""
+    registros, mencoes, anotadas, apontadas, acusadas = set(), 0, 0, 0, []
+    for e in eventos:
+        if e["fase"].startswith("T+1"):
+            continue
+        for campo in ("resposta_estatal", "mecanismo_causal"):
+            t = e.get(campo) or ""
+            for m in TARDIO_D3.finditer(t):
+                mencoes += 1
+                registros.add(e["id"])
+                if ANOTACAO_D3.search(t[max(0, m.start() - 80): m.end() + 12]):
+                    anotadas += 1
+                    continue
+                ini = t.rfind(".", 0, m.start()) + 1
+                fim = t.find(".", m.end())
+                frase = t[ini: len(t) if fim < 0 else fim]
+                if re.search(r"PT-\d+", frase):
+                    apontadas += 1
+                    continue
+                acusadas.append((e["id"], campo,
+                                 t[max(0, m.start() - 70): m.end() + 10]))
+    return len(registros), mencoes, anotadas, apontadas, acusadas
 
 
 def main():
@@ -970,6 +1008,41 @@ def main():
         print("  OK — as %d cifras de estado do README batem com o medido"
               % len(ESPERADO))
 
+    # ------------------------------------------------------------------ 11 ---
+    # D3 (guarda temporal dos campos de resposta e mecanismo), decidida em
+    # 09/12/2026. A prova negativa roda junto: a guarda tem de acusar o caso
+    # sem anotação nem ponteiro e isentar os outros três, senão é cega.
+    cabecalho(11, "DATA POSTERIOR NOS CAMPOS DE RESPOSTA E MECANISMO (D3)")
+    n_reg, n_men, n_anot, n_aponta, acus = confere_temporal(eventos)
+    print("  T-1 e T0 com data de 2024–2026 em resposta ou mecanismo: "
+          "{} registro(s), {} menção(ões); isentas por anotação de decisão: {}; "
+          "com ponteiro para registro tardio: {}; acusadas: {}".format(
+              n_reg, n_men, n_anot, n_aponta, len(acus)))
+    for ident, campo, trecho in acus:
+        falhas.append("data posterior narrada como fato em {} ({}): '{}'".format(
+            ident, campo, trecho))
+        print("    X {} · {}: '{}'".format(ident, campo, trecho))
+    _casos_d3 = [
+        ({"id": "X-1", "fase": "T0", "mecanismo_causal": "",
+          "resposta_estatal": "Em 2025 a PGR denunciou os réus."}, 1),
+        ({"id": "X-2", "fase": "T0", "mecanismo_causal": "",
+          "resposta_estatal": "Em 2025 a PGR denunciou os réus (PT-78)."}, 0),
+        ({"id": "X-3", "fase": "T0", "mecanismo_causal": "",
+          "resposta_estatal": "Atribuída em 30/10/2026 ao codebook."}, 0),
+        ({"id": "X-4", "fase": "T+1 Resposta", "mecanismo_causal": "",
+          "resposta_estatal": "Em 2025 a PGR denunciou os réus."}, 0),
+    ]
+    _reprova = [c["id"] for c, esperado in _casos_d3
+                if len(confere_temporal([c])[4]) != esperado]
+    if _reprova:
+        falhas.append("autoteste de D3 reprova: {}".format(_reprova))
+        print("    X autoteste de D3 reprova: {}".format(_reprova))
+    else:
+        print("  OK — autoteste de D3: acusa o caso sem anotação nem ponteiro "
+              "e isenta os outros três")
+    if not acus and not _reprova:
+        print("  OK — nenhuma data de 2024–2026 narrada como fato em T-1 e T0")
+
     # --------------------------------------------------------------------- --
     print("\n" + "=" * 72)
     if falhas:
@@ -977,7 +1050,7 @@ def main():
         for f in falhas:
             print("  X " + f)
     else:
-        print("RESULTADO: APROVADO — as dez checagens passaram")
+        print("RESULTADO: APROVADO — todas as checagens passaram")
     for a in avisos:
         print("  ~ aviso: " + a)
     print("=" * 72)

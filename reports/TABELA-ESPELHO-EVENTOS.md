@@ -2,18 +2,18 @@
 
 > **Peça gerada por `scripts/gerar_tabela_espelho.py`. Não edite à mão.** Ela existe para responder uma pergunta que o ciclo não respondia: *as figuras ainda dizem o que o codebook diz?* `conferir_figuras.py` confere cobertura, selo, procedência e cifras retiradas — **não o texto do mecanismo** (item 42.3, lacuna aberta desde 10/10/2026).
 
-**87 registros no codebook · 82 pontos na cronologia interativa · 3 deles compostos.**
+**105 registros no codebook · 100 pontos na cronologia interativa · 3 deles compostos.**
 
 ## 1. O que a comparação mede, e o que ela não pode cobrar
 
 | campo da figura | idêntico | contido | parafraseado | ausente na figura |
 |:--|--:|--:|--:|--:|
-| `ator` → `ator_grupo` | 52 | 9 | 26 | 0 |
-| `rep` → `repertorio_acao` | 46 | 4 | 37 | 0 |
-| `tgt` → `target_alvo` | 71 | 3 | 13 | 0 |
-| `frm` → `framing_narrativa` | 56 | 3 | 28 | 0 |
-| `res` → `resposta_estatal` | 62 | 4 | 21 | 0 |
-| `mec` → `mecanismo_causal` | 0 | 0 | 87 | 0 |
+| `ator` → `ator_grupo` | 70 | 9 | 26 | 0 |
+| `rep` → `repertorio_acao` | 64 | 4 | 37 | 0 |
+| `tgt` → `target_alvo` | 89 | 3 | 13 | 0 |
+| `frm` → `framing_narrativa` | 74 | 3 | 28 | 0 |
+| `res` → `resposta_estatal` | 81 | 3 | 21 | 0 |
+| `mec` → `mecanismo_causal` | 18 | 0 | 87 | 0 |
 
 > **`mec` parafraseado em toda parte é desenho, não defeito.** A figura precisa de uma frase legível; `mecanismo_causal` carrega a prosa de auditoria. **O que é conferível é o NOME** — a frase até o primeiro `:` —, e é só isso que a coluna `espelho_nome_mecanismo` cobra.
 
@@ -116,4 +116,22 @@ A versão completa — com os seis campos da figura ao lado dos seis do codebook
 | `PT-60` | 24/03/2026 | Prisão domiciliar humanitária | T+1 Resposta judicial | Confirmado em fonte primária | modulacao humanitaria da sancao | — | ✅ |
 | `PT-61` | 29/04/2026 | Balanço: 1.402 responsabilizados | T+1 Balanço institucional | Confirmado em fonte primária | encerramento formal do ciclo repressivo-judicial | — | ✅ |
 | `PT-62` | 2023–2026 | Desmobilização heterônoma por custo pen… | T+1 Efeito de processo | Inferência do analista | desmobilizacao heteronoma por custo penal | — | ✅ |
+| `PT-63` | 30/01/2024 (dia citado como “terça-feira (30)” na notícia da Agência Brasil de 01/02/2024; mês e ano vêm da data da notícia) | Arquivamento de Torres e Ibaneis | T+1 Resposta institucional | Confirmado | desqualificacao da imputacao parlamentar por vies politico | — | ✅ |
+| `PT-64` | 16/08/2024 (indiciamento; metadado de publicação da notícia da Agência Brasil às 23h58, horário de Brasília) | PF indicia Torres e Vasques | T+1 Resposta institucional | Confirmado | atribuicao de finalidade pela investigacao | — | ✅ |
+| `PT-65` | 21/11/2024 (nota publicada às 15h26; página atualizada em 26/10/2026, 13h29) | PF publica lista de 37 indiciados | T+1 Resposta institucional | Confirmado | sancao simbolica por publicizacao | — | ✅ |
+| `PT-66` | 18/02/2025 (assinatura da denúncia, 20h42; folhas 3, 4 e 272) | Denúncia da PGR: 34 imputados | T+1 Resposta judicial | Confirmado em fonte primária | fragmentacao processual em nucleos | — | ✅ |
+| `PT-67` | 26/03/2025 (13h42) | Recebimento: Núcleo 1 | T+1 Resposta judicial | Confirmado | admissibilidade como primeiro teste judicial | — | ✅ |
+| `PT-68` | 22/04/2025 (17h36) | Recebimento: Núcleo 2 | T+1 Resposta judicial | Confirmado | processamento sequencial por nucleo | — | ✅ |
+| `PT-69` | 06/05/2025 (18h54) | Recebimento: Núcleo 4 | T+1 Resposta judicial | Confirmado | imputacao informacional por admissibilidade | — | ✅ |
+| `PT-70` | 20/05/2025 (20h31) | Recebimento: Núcleo 3 | T+1 Resposta judicial | Confirmado | triagem individual de admissibilidade | — | ✅ |
+| `PT-71` | 21/10/2025 (condenação às 20h08; penas às 21h24) | Condenação: Núcleo 4 | T+1 Resposta judicial | Confirmado | dissenso no colegiado como medida da prova | — | ✅ |
+| `PT-72` | 18/11/2025 (condenação às 17h26; penas às 18h06) | Condenação: Núcleo 3 | T+1 Resposta judicial | Confirmado | graduacao da pena pelo papel na cadeia | — | ✅ |
+| `PT-73` | 16/12/2025 (condenação às 17h48; penas às 18h33) | Condenação: Núcleo 2 | T+1 Resposta judicial | Confirmado | perda do vinculo funcional como sancao | — | ✅ |
+| `PT-74` | 17/12/2025 (10h00) | Julgamentos concluídos: 29 condenações | T+1 Resposta judicial | Confirmado | fechamento agregado da fase de julgamento | — | ✅ |
+| `PT-75` | 26/12/2025 (15h39) | Preventiva de Silvinei Vasques | T+1 Resposta judicial | Confirmado | contencao de fuga apos condenacao | — | ✅ |
+| `PT-76` | 24/04/2026 (20h42) | Pena do Núcleo 2; domiciliar | T+1 Resposta judicial | Confirmado | execucao penal com excecao domiciliar | — | ✅ |
+| `PT-77` | 02/02/2026 (13h31) | ANPP de dois militares (N3) | T+1 Resposta judicial | Confirmado | negociacao penal por confissao | — | ✅ |
+| `PT-78` | 18/12/2025 (17h15); sessão virtual que termina na sexta-feira, dia 19 (mês e ano inferidos da data da notícia) | Denúncia da bomba no aeroporto | T+1 Resposta judicial | Confirmado | terror como instrumento de intervencao | — | ✅ |
+| `PT-79` | 2023 (decisão da 3.ª Turma Criminal do TJDFT; a data da decisão não é declarada). Notícia de 04/10/2023, 19h31 | TJDFT amplia pena de Washington | T+1 Resposta judicial | Confirmado | revisao recursal da pena por papel no atentado | — | ✅ |
+| `PT-80` | 21/08/2026 (“nesta sexta-feira (21)”; mês e ano pela data da notícia; carimbo 21:14:49 UTC, ou 18h14 em Brasília, por conversão minha) | Cassação da aposentadoria | T+1 Resposta judicial | Confirmado | extensao da perda do cargo a aposentadoria | — | ✅ |
 

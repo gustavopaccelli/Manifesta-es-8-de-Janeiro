@@ -33,6 +33,7 @@ import corpus  # noqa: E402
 sys.path.insert(0, str(RAIZ / "scripts"))
 
 from gerar_codebook import CABECALHOS, PROCEDENCIA  # noqa: E402
+import gerar_populacao_6_3 as populacao_6_3  # noqa: E402
 
 JSON_P = RAIZ / "process_tracing_8jan_eventos.json"
 CSV_P = RAIZ / "data/processed/process_tracing_8jan_eventos.csv"
@@ -1042,6 +1043,27 @@ def main():
               "e isenta os outros três")
     if not acus and not _reprova:
         print("  OK — nenhuma data de 2024–2026 narrada como fato em T-1 e T0")
+
+    # ------------------------------------------------------------------ 12 ---
+    # A POPULAÇÃO FORA DO 6.3 (decisão D2, item 112). O gerador recalcula os
+    # nomes da nota da PF que não estão entre os 61 pedidos do capítulo, e esta
+    # checagem confere a saída gravada contra esse recálculo. NÃO prova que os
+    # 61 batem com o PDF da CPMI: o PDF fica fora do git, e o ciclo não o lê.
+    cabecalho(12, "POPULAÇÃO FORA DO 6.3 (D2): SAÍDA GRAVADA x RECÁLCULO")
+    try:
+        _npf, _nfora, _ncit, _divpop = populacao_6_3.conferencia()
+    except (ValueError, OSError) as _e:
+        falhas.append("população fora do 6.3: {}".format(_e))
+        print("    X população fora do 6.3: {}".format(_e))
+    else:
+        print("  composição (a) dos pedidos conferida: 26 + 9 + 7 + 16 + 3; nota da PF "
+              "com {} nomes, {} entre os 61, {} fora do 6.3, {} citados em outra "
+              "peça medida".format(_npf, _npf - _nfora, _nfora, _ncit))
+        for _d in _divpop:
+            falhas.append(_d)
+            print("    X " + _d)
+        if not _divpop:
+            print("  OK — a saída gravada confere com o recálculo")
 
     # --------------------------------------------------------------------- --
     print("\n" + "=" * 72)

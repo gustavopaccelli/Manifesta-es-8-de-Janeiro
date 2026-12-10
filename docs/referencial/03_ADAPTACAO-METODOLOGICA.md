@@ -119,9 +119,9 @@ O Apêndice A.2 (p. 164-165 impressa) exige:
 | conglomerado de mecanismos sistemáticos **e** caso-específicos | os 85 campos `mecanismo_causal` | ✅ — e agora **citável** |
 | mecanismos como instrumentos heurísticos, não entidades a testar | o codebook declara as atribuições como do analista | ✅ |
 | evidência como manifestação observável, não lista de eventos | transcrição literal com folha conferida em todo registro que aponta para PDF (medido em `reports/AUDITORIA-FONTES.md`) | ✅ |
-| **lista declarada das facetas do desfecho** (critério de suficiência) | seis facetas, F1 a F6, em §8 | 🔶 **declarada; aguarda confirmação** |
+| **lista declarada das facetas do desfecho** (critério de suficiência) | seis facetas, F1 a F6, em §8 | ✅ **confirmada pelo pesquisador em 10/12/2026** |
 | **partes conceptualizadas como entidade + atividade** | 105 de 105 com entidade e atividade, em §8 | ✅ **medida no campo** |
-| **explicações alternativas plausíveis confrontadas** | concorrente declarado em cinco das seis facetas, em §8 | 🔶 **declarada em parte; a escolha dos concorrentes é sua** |
+| **explicações alternativas plausíveis confrontadas** | concorrente declarado nas seis facetas, confirmado pelo pesquisador, em §8 | 🔶 **declarada e confirmada; em F5 as duas vias estão em PT-62 como afirmação própria (§8)** |
 | distinção declarada entre partes sistemáticas e não sistemáticas | critério em §8 | 🔶 **declarada; classificação pendente** |
 
 > **Quatro dívidas, e nenhuma delas é de dado.** Todas são de **declaração**: exigem escrever o que o codebook já faz, não recodificar o que ele registra. Em 10/12/2026 cada uma foi declarada na §8.
@@ -142,7 +142,8 @@ O Apêndice A.2 (p. 164-165 impressa) exige:
 | | |
 |:--|:--|
 | **Glossário e Notas** | não lidos. Os capítulos 4 a 8 foram lidos em 10/12/2026 (§7) |
-| **as quatro dívidas da §4** | declaradas na §8 em 10/12/2026: (ii) medida no campo; (i), (iii) e (iv) aguardam a confirmação do pesquisador |
+| **as quatro dívidas da §4** | declaradas na §8 em 10/12/2026: (ii) medida no campo; (i) e (iii) confirmadas pelo pesquisador; (iv) aguarda confirmação do pesquisador |
+| **PT-62 e PT-52, nome e rivais** | as frases que negavam a exaustão e o convencimento foram reescritas em 10/12/2026; PT-62 afirma as duas vias como afirmação própria. Ficam abertos o nome 'heterônoma' de PT-62 e o parágrafo de rivais que diz 'SEM heteronomia', à luz da exaustão |
 | **o Apêndice A.4 como checklist operante** | o projeto pode passar a rodar o checklist da sua própria variante, item por item. Não está feito |
 
 ## 7. Leitura dos capítulos 4 a 8 (10/12/2026)
@@ -168,7 +169,7 @@ O que cada uma exige está na §7. Aqui está o que o ledger mede e o que fica c
 
 **(ii) Entidade e atividade — medida no campo.** Os 105 registros têm `ator_grupo` (entidade) e `repertorio_acao` (atividade) preenchidos, e `mecanismo_causal` em todos. A cifra antiga, "desigual entre os 85", estava errada. O que a medição não cobre é a forma em prosa, substantivo e verbo dentro de cada parte. O limite do macro, que a obra admite (p. 50), vale para o desfecho: o aparato estatal aparece como entidade no campo, sem decomposição em órgãos onde a fonte não a traz.
 
-**(i) Facetas do desfecho — declaradas, aguardam confirmação.** Seis facetas, cada uma com os registros de fase T0 e T+1 que a explicam. Os 47 registros T−1 explicam antecedentes e ficam fora da contagem.
+**(i) Facetas do desfecho — confirmadas pelo pesquisador em 10/12/2026.** Seis facetas, cada uma com os registros de fase T0 e T+1 que a explicam. Os 47 registros T−1 explicam antecedentes e ficam fora da contagem.
 
 - **F1 Contenção no dia**: T0 Resposta tática (5).
 - **F2 Invasão e dano aos prédios**: T0 Execução (11).
@@ -177,19 +178,19 @@ O que cada uma exige está na §7. Aqui está o que o ledger mede e o que fica c
 - **F5 Desmobilização**: T+1 Efeito de processo (1) e Desarticulação (1). Total 2.
 - **F6 Disputa de enquadramento do desfecho**: T+1 Enquadramento (2), e os registros de contraquadro (C) de outras fases.
 
-Por contagem, nenhuma faceta fica sem explicação: as seis têm ao menos um registro. A adequação da lista é juízo do analista. F5 é a mais frágil, com dois registros.
+Por contagem, nenhuma faceta fica sem explicação: as seis têm ao menos um registro. A lista foi confirmada pelo pesquisador em 10/12/2026. F5 segue a mais frágil, com dois registros.
 
-**(iii) Explicações alternativas — declaradas por faceta; a escolha dos concorrentes aguarda confirmação.** Por palavra-chave, 14 registros mencionam concorrente ou alternativa em `mecanismo_causal` ou `nota_auditoria`. Essa contagem não atende à regra por parte que a obra pede (p. 98). O concorrente que o ledger já confronta em cada faceta:
+**(iii) Explicações alternativas — declaradas por faceta e confirmadas pelo pesquisador em 10/12/2026.** Por palavra-chave, 14 registros mencionam concorrente ou alternativa em `mecanismo_causal` ou `nota_auditoria`. Essa contagem não atende à regra por parte que a obra pede (p. 98). O concorrente que o ledger já confronta em cada faceta:
 
 - **F1**: a justificativa da PMDF de que o público previsto para o dia 8 era menor que o da posse (PT-18, citando o comando).
 - **F2**: a tese de infiltrados como causa da invasão (PT-50A).
 - **F3**: lawfare e perseguição política (PT-03B), e a acusação de "STF ditador" (PT-05).
 - **F4**: o viés político atribuído ao relatório da CPMI, usado pelo MPF para arquivar (PT-63).
-- **F5**: nenhum concorrente confrontado. É a lacuna.
+- **F5**: o ledger já declara um concorrente, o declínio por fatores internos, de Jung (2010), que PT-62 discute sem testar: a institucionalização do movimento e o crescimento da violência durante os protestos (acrescentado em 28/10/2026). Castro (2025) saiu da lista em 28/10/2026 por razão de operacionalização, registrada em PT-62. O pesquisador declarou em 10/12/2026 duas vias que operaram juntas: o acionamento de dispositivos legais, que conferiu convencimento aos manifestantes e coerção dos seus atos; e a exaustão dos atores, no sentido de que o objetivo principal da mobilização não foi atendido, que era organizar e dar ação a uma mobilização que culminaria em golpe de Estado. Em 10/12/2026 as duas frases que negavam essas vias foram reescritas: PT-62 afirma as duas como afirmação própria do registro, sem remissão a fonte primária, e PT-52 remete o convencimento a PT-62. O nome 'heterônoma' de PT-62 e o parágrafo de rivais que diz 'SEM heteronomia' ficam para revisão do pesquisador.
 - **F6**: os próprios quadros de contraquadro (PT-03B, PT-50, PT-50A).
 
 **(iv) Sistemático e não sistemático — critério declarado; classificação pendente.** Parte sistemática é a forma que reaparece em outro evento do mesmo tipo: latência de resposta (PT-41), conversão falha de inteligência em ação, custo penal que desmobiliza (PT-62). Parte não sistemática é o fato sem forma geral, que só existe neste caso: a nomeação de um secretário (PT-18A), a data e as folhas de um acórdão (PT-57), a contagem de ônibus na manhã do dia 8 (PT-22). A classificação dos 105 registros ainda não foi feita; ela vem depois da confirmação do critério.
 
-**Estado.** (ii) medida no campo. (i), (iii) e (iv) declaradas, à espera de confirmação do pesquisador.
+**Estado.** (i) e (iii) confirmadas pelo pesquisador em 10/12/2026. (ii) medida no campo. (iv) declarada, à espera de confirmação do pesquisador. As frases de PT-62 e PT-52 foram reescritas para afirmar as duas vias; o nome de PT-62 e o parágrafo de rivais ficam para revisão.
 
 **Glossário e Notas** seguem não lidos.

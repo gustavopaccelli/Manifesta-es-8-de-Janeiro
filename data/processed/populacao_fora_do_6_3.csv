@@ -1,28 +1,31 @@
-n_pf,nome_pf,populacao,citado_em_outra_peca
-2,ALEXANDRE CASTILHO BITENCOURT DA SILVA,fora do 6.3,não
-3,ALEXANDRE RODRIGUES RAMAGEM,fora do 6.3,não
-5,AMAURI FERES SAAD,fora do 6.3,não
-7,ANDERSON LIMA DE MOURA,fora do 6.3,não
-8,ANGELO MARTINS DENICOLI,fora do 6.3,não
-10,BERNARDO ROMAO CORREA NETTO,fora do 6.3,sim
-11,CARLOS CESAR MORETZSOHN ROCHA,fora do 6.3,sim
-12,CARLOS GIOVANI DELEVATI PASINI,fora do 6.3,não
-13,CLEVERSON NEY MAGALHÃES,fora do 6.3,sim
-14,ESTEVAM CALS THEOPHILO GASPAR DE OLIVEIRA,fora do 6.3,sim
-15,FABRÍCIO MOREIRA DE BASTOS,fora do 6.3,sim
-16,FILIPE GARCIA MARTINS,fora do 6.3,sim
-17,FERNANDO CERIMEDO,fora do 6.3,não
-18,GIANCARLO GOMES RODRIGUES,fora do 6.3,não
-19,GUILHERME MARQUES DE ALMEIDA,fora do 6.3,não
-20,HÉLIO FERREIRA LIMA,fora do 6.3,sim
-22,JOSÉ EDUARDO DE OLIVEIRA E SILVA,fora do 6.3,não
-23,LAERCIO VERGILIO,fora do 6.3,não
-24,MARCELO BORMEVET,fora do 6.3,sim
-26,MARIO FERNANDES,fora do 6.3,sim
-28,NILTON DINIZ RODRIGUES,fora do 6.3,sim
-29,PAULO RENATO DE OLIVEIRA FIGUEIREDO FILHO,fora do 6.3,sim
-31,RAFAEL MARTINS DE OLIVEIRA,fora do 6.3,sim
-32,RONALD FERREIRA DE ARAUJO JUNIOR,fora do 6.3,não
-33,SERGIO RICARDO CAVALIERE DE MEDEIROS,fora do 6.3,sim
-35,VALDEMAR COSTA NETO,fora do 6.3,não
-37,WLADIMIR MATOS SOARES,fora do 6.3,sim
+n,nome,listas,grafias,populacao,citado_em_outra_peca
+1,ALEXANDRE CASTILHO BITENCOURT DA SILVA,PF,PF: ALEXANDRE CASTILHO BITENCOURT DA SILVA,fora do 6.3,não
+2,Alexandre Rodrigues Ramagem,PF;PGR;STF,PF: ALEXANDRE RODRIGUES RAMAGEM | PGR: Alexandre Rodrigues Ramagem | STF: Alexandre Ramagem,fora do 6.3,sim
+3,AMAURI FERES SAAD,PF,PF: AMAURI FERES SAAD,fora do 6.3,não
+4,ANDERSON LIMA DE MOURA,PF,PF: ANDERSON LIMA DE MOURA,fora do 6.3,não
+5,Ângelo Martins Denicoli,PF;PGR;STF,PF: ANGELO MARTINS DENICOLI | PGR: Ângelo Martins Denicoli | STF: Ângelo Denicoli,fora do 6.3,sim
+6,Bernardo Romão Correa Netto,PF;PGR;STF,PF: BERNARDO ROMAO CORREA NETTO | PGR: Bernardo Romão Correa Netto | STF: Bernardo Romão Correa Netto,fora do 6.3,sim
+7,Carlos Cesar Moretzsohn Rocha,PF;PGR;STF,PF: CARLOS CESAR MORETZSOHN ROCHA | PGR: Carlos Cesar Moretzsohn Rocha | STF: Carlos Cesar Moretzsohn Rocha,fora do 6.3,sim
+8,CARLOS GIOVANI DELEVATI PASINI,PF,PF: CARLOS GIOVANI DELEVATI PASINI,fora do 6.3,não
+9,Cleverson Ney Magalhães,PF;PGR,PF: CLEVERSON NEY MAGALHÃES | PGR: Cleverson Ney Magalhães,fora do 6.3,sim
+10,Estevam Cals Theophilo Gaspar de Oliveira,PF;PGR;STF,PF: ESTEVAM CALS THEOPHILO GASPAR DE OLIVEIRA | PGR: Estevam Cals Theophilo Gaspar de Oliveira | STF: Estevam Cals Theophilo Gaspar de Oliveira,fora do 6.3,sim
+11,Fabrício Moreira de Bastos,PF;PGR;STF,PF: FABRÍCIO MOREIRA DE BASTOS | PGR: Fabrício Moreira de Bastos | STF: Fabrício Moreira de Bastos,fora do 6.3,sim
+12,FERNANDO CERIMEDO,PF,PF: FERNANDO CERIMEDO,fora do 6.3,não
+13,Fernando de Sousa Oliveira,PGR;STF,PGR: Fernando de Sousa Oliveira | STF: Fernando Oliveira,fora do 6.3,sim
+14,Giancarlo Gomes Rodrigues,PF;PGR;STF,PF: GIANCARLO GOMES RODRIGUES | PGR: Giancarlo Gomes Rodrigues | STF: Giancarlo Rodrigues,fora do 6.3,sim
+15,Guilherme Marques de Almeida,PF;PGR;STF,PF: GUILHERME MARQUES DE ALMEIDA | PGR: Guilherme Marques de Almeida | STF: Guilherme Almeida,fora do 6.3,sim
+16,Hélio Ferreira Lima,PF;PGR;STF,PF: HÉLIO FERREIRA LIMA | PGR: Hélio Ferreira Lima | STF: Hélio Ferreira Lima,fora do 6.3,sim
+17,JOSÉ EDUARDO DE OLIVEIRA E SILVA,PF,PF: JOSÉ EDUARDO DE OLIVEIRA E SILVA,fora do 6.3,não
+18,LAERCIO VERGILIO,PF,PF: LAERCIO VERGILIO,fora do 6.3,não
+19,Marcelo Araújo Bormevet,PF;PGR;STF,PF: MARCELO BORMEVET | PGR: Marcelo Araújo Bormevet | STF: Marcelo Bormevet,fora do 6.3,sim
+20,Márcio Nunes de Resende Júnior,PGR;STF,PGR: Márcio Nunes de Resende Júnior | STF: Márcio Nunes de Resende Jr.,fora do 6.3,sim
+21,Mário Fernandes,PF;PGR;STF,PF: MARIO FERNANDES | PGR: Mário Fernandes | STF: Mário Fernandes,fora do 6.3,sim
+22,Nilton Diniz Rodrigues,PF;PGR,PF: NILTON DINIZ RODRIGUES | PGR: Nilton Diniz Rodrigues,fora do 6.3,sim
+23,Paulo Renato de Oliveira Figueiredo Filho,PF;PGR,PF: PAULO RENATO DE OLIVEIRA FIGUEIREDO FILHO | PGR: Paulo Renato de Oliveira Figueiredo Filho,fora do 6.3,não
+24,Rafael Martins de Oliveira,PF;PGR;STF,PF: RAFAEL MARTINS DE OLIVEIRA | PGR: Rafael Martins de Oliveira | STF: Rafael Martins de Oliveira,fora do 6.3,sim
+25,Reginaldo Vieira de Abreu,PGR;STF,PGR: Reginaldo Vieira de Abreu | STF: Reginaldo Abreu,fora do 6.3,sim
+26,Rodrigo Bezerra de Azevedo,PGR;STF,PGR: Rodrigo Bezerra de Azevedo | STF: Rodrigo Bezerra de Azevedo,fora do 6.3,sim
+27,Ronald Ferreira de Araújo Júnior,PF;PGR;STF,PF: RONALD FERREIRA DE ARAUJO JUNIOR | PGR: Ronald Ferreira de Araújo Júnior | STF: Ronald Ferreira de Araújo Jr.,fora do 6.3,sim
+28,Sérgio Ricardo Cavaliere de Medeiros,PF;PGR;STF,PF: SERGIO RICARDO CAVALIERE DE MEDEIROS | PGR: Sérgio Ricardo Cavaliere de Medeiros | STF: Sérgio Ricardo Cavaliere de Medeiros,fora do 6.3,sim
+29,VALDEMAR COSTA NETO,PF,PF: VALDEMAR COSTA NETO,fora do 6.3,não
+30,Wladimir Matos Soares,PF;PGR;STF,PF: WLADIMIR MATOS SOARES | PGR: Wladimir Matos Soares | STF: Wladimir Matos Soares,fora do 6.3,sim

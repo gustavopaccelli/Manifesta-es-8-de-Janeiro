@@ -1045,20 +1045,22 @@ def main():
         print("  OK — nenhuma data de 2024–2026 narrada como fato em T-1 e T0")
 
     # ------------------------------------------------------------------ 12 ---
-    # A POPULAÇÃO FORA DO 6.3 (decisão D2, item 112). O gerador recalcula os
-    # nomes da nota da PF que não estão entre os 61 pedidos do capítulo, e esta
-    # checagem confere a saída gravada contra esse recálculo. NÃO prova que os
-    # 61 batem com o PDF da CPMI: o PDF fica fora do git, e o ciclo não o lê.
+    # A POPULAÇÃO FORA DO 6.3 (decisão D2, item 112). O gerador une as três
+    # listas nomeadas em outras peças (PF, PGR, STF), tira os 61 pedidos do
+    # capítulo, e esta checagem confere a saída gravada contra esse recálculo.
+    # Confere também as contagens do STF com a própria página. NÃO reconfere a
+    # lista da PGR nem os 61 contra os PDFs: esses PDFs ficam fora do git.
     cabecalho(12, "POPULAÇÃO FORA DO 6.3 (D2): SAÍDA GRAVADA x RECÁLCULO")
     try:
-        _npf, _nfora, _ncit, _divpop = populacao_6_3.conferencia()
+        _cont, _divpop = populacao_6_3.conferencia()
     except (ValueError, OSError) as _e:
         falhas.append("população fora do 6.3: {}".format(_e))
         print("    X população fora do 6.3: {}".format(_e))
     else:
-        print("  composição (a) dos pedidos conferida: 26 + 9 + 7 + 16 + 3; nota da PF "
-              "com {} nomes, {} entre os 61, {} fora do 6.3, {} citados em outra "
-              "peça medida".format(_npf, _npf - _nfora, _nfora, _ncit))
+        print("  composição (a) dos pedidos conferida: 26 + 9 + 7 + 16 + 3; PF {PF}, "
+              "PGR {PGR}, STF {STF} nomes; {uniao} pessoas distintas, {dentro} entre "
+              "os 61, {fora} fora do 6.3, {citados} citadas em outra peça medida"
+              .format(**_cont))
         for _d in _divpop:
             falhas.append(_d)
             print("    X " + _d)

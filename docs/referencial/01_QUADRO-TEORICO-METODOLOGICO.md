@@ -45,7 +45,7 @@
 
 **O que ele entrega, e é posicional.** Tarrow estabelece *"a major methodological premise: that **a range of methodological strategies are compatible with a mechanism-based approach**"*, e cruza medição direta/indireta com sistemática/etnográfica. O primeiro quadrante — *"measured directly by using **systematic events data** to identify and track the mechanisms that produce episodes of contention"* — **é onde este projeto está**. Não é analogia: é a célula da tipologia que corresponde a um codebook de eventos construído sobre fonte documental.
 
-**Os quatro problemas, que funcionam como lista de verificação:** (i) a dificuldade de medir mecanismo diretamente; (ii) a relação com variáveis, e o risco de o mecanismo virar *"as-if statement"*; (iii) o condicionamento por contexto, com Falleti e Lynch, e a advertência de Büthe (2002) sobre *"the placement of **starting and ending points** in research using historical narratives"* — que incide diretamente sobre onde os 85 sub-eventos começam e terminam; (iv) mecanismo confundido com processo.
+**Os quatro problemas, que funcionam como lista de verificação:** (i) a dificuldade de medir mecanismo diretamente; (ii) a relação com variáveis, e o risco de o mecanismo virar *"as-if statement"*; (iii) o condicionamento por contexto, com Falleti e Lynch, e a advertência de Büthe (2002) sobre *"the placement of **starting and ending points** in research using historical narratives"* — que incide diretamente sobre onde os 105 sub-eventos começam e terminam; (iv) mecanismo confundido com processo.
 
 **A objeção que o projeto terá de enfrentar:**
 

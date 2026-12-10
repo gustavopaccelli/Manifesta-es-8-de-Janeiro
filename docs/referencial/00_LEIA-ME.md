@@ -24,4 +24,4 @@ O repositório tinha o aparato teórico **espalhado por sete documentos de anál
 2. **Inferência é marcada como inferência.** O que é juízo do analista — e a pasta tem — carrega a marca, a data e o critério, para que se possa discordar de um caso sem rediscutir o método.
 3. **Cifra é gerada ou carrega a data da medição.** Nenhum número desta pasta foi contado de cabeça; os que vêm de contagem trazem o script ou a data.
 
-> **O que esta pasta NÃO faz:** não altera o levantamento dos eventos. Por decisão do pesquisador em 21/10/2026 — *"Não interfira no levantamento dos eventos. Acredito que tudo o que já temos de evento levantado é o suficiente"* —, o codebook de 85 registros × 17 campos está fechado como dado, e o que se produz aqui é **camada analítica sobre ele**.
+> **O que esta pasta NÃO faz:** não altera o levantamento dos eventos. Por decisão do pesquisador em 21/10/2026 — *"Não interfira no levantamento dos eventos. Acredito que tudo o que já temos de evento levantado é o suficiente"* —, o codebook de 105 registros × 18 campos está fechado como dado, e o que se produz aqui é **camada analítica sobre ele**.

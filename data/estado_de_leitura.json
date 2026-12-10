@@ -35,7 +35,7 @@
     },
     "Fontes/05_Bibliografia-teorica/BEACH-PEDERSEN_Process-Tracing-Methods_Michigan-2013.pdf": {
       "estado": "LIDO_PARCIAL",
-      "o_que": "capítulos 1 a 3 (p. 1-44 impressas) e Apêndice A (p. 163-170); offset impressa = PDF − 8",
+      "o_que": "capítulos 1 a 8 (p. 1-161 impressas) e Apêndice A (p. 163-170); Glossário e Notas não lidos; caps. 4 a 8 lidos em 10/12/2026; offset impressa = PDF − 8",
       "registrado_em": "docs/referencial/03_ADAPTACAO-METODOLOGICA.md",
       "termos": [
         "Beach e Pedersen",
@@ -237,9 +237,9 @@
       ]
     },
     "Fontes/08_Imprensa-enquadramento/SciELO-Preprints_Drummond-Manginelli_Editoriais-8-jan_2023-10-09.pdf": {
-      "estado": "NAO_LIDO",
-      "o_que": "catalogada no LEIA-ME do eixo 08 como OBJETO DE ANÁLISE, não como fonte de dado. Nenhum documento registra leitura",
-      "registrado_em": "",
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 24 p.; preprint sem paginação própria (a folha do PDF é a referência). Lido em 10/12/2026. Objeto de análise, como catalogado no LEIA-ME do eixo 08; não ancora registro do codebook",
+      "registrado_em": "Fontes/08_Imprensa-enquadramento/LEIA-ME.md",
       "termos": [
         "Drummond e Manginelli",
         "Drummond & Manginelli"

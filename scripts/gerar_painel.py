@@ -228,9 +228,10 @@ def montar(m):
             len(m["tarefas_abertas"]), ", ".join(m["tarefas_abertas"]),
             m["passo"]["gerar_ordem_de_ataque"], m["tarefas_fechadas"]))
     out.append(
-        "| Decisões pendentes | **{}**, em {} naturezas. A lista vive na seção "
+        "| Decisões pendentes | **{}**, em {} {}. A lista vive na seção "
         "*Decisões pendentes*, no fim deste arquivo, gerada pelo passo {} "
         "|".format(m["decisoes_abertas"], m["decisoes_naturezas"],
+                   "natureza" if m["decisoes_naturezas"] == 1 else "naturezas",
                    m["passo"]["gerar_decisoes"]))
     out.append(
         "| **Redação do artigo** | **não iniciada — por decisão, é o último "

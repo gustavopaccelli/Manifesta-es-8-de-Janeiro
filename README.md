@@ -1,6 +1,6 @@
 # Manifestações 8 de Janeiro
 
-Reconstrução cronológico-causal do 8 de janeiro de 2023 por *process tracing*, com marco na Teoria do Processo Político (McAdam, Tarrow, Tilly). O produto central é um codebook de **87 sub-eventos × 17 campos**, ancorado documento a documento e página a página em um corpus de fontes primárias — relatório da CPMI, relatório do interventor federal, denúncia da PGR, acórdãos do STF, TRF-4 e TSE, decisões de execução penal e o balanço do Gabinete do Min. Moraes.
+Reconstrução cronológico-causal do 8 de janeiro de 2023 por *process tracing*, com marco na Teoria do Processo Político (McAdam, Tarrow, Tilly). O produto central é um codebook de **105 sub-eventos × 18 campos**, ancorado documento a documento e página a página em um corpus de fontes primárias — relatório da CPMI, relatório do interventor federal, denúncia da PGR, acórdãos do STF, TRF-4 e TSE, decisões de execução penal e o balanço do Gabinete do Min. Moraes.
 
 O artigo ainda não foi escrito: por decisão de 16/08/2026, a redação é o último item da fila.
 
@@ -29,12 +29,12 @@ A estrutura segue os princípios do padrão *Cookiecutter Data Science* — dado
 
 | Aqui | Papel | Equivalente CCDS |
 |:--|:--|:--|
-| `Fontes/` | Corpus, **imutável**. **96 PDFs, 14.174 p.** e **32 âncoras não-PDF** (20 delas ainda fora do git, por decisão pendente) — dos quais **25 PDFs / 7.092 p. são fonte documental**, e o resto é bibliografia teórica e literatura —, mais HTML, arquivamento web e sínteses. Inventário em `Fontes/LEIA-ME_fontes.md`, manifesto gerado em `Fontes/MANIFESTO-CORPUS.csv`. **Estes dois números são a linha de base de 07/12/2026 da checagem 6**, que **reprova** — e não só avisa — quando o corpus se move | `data/raw` |
+| `Fontes/` | Corpus, **imutável**. **96 PDFs, 14.174 p.** e **34 âncoras não-PDF** (todas no git) — dos quais **25 PDFs / 7.092 p. são fonte documental**, e o resto é bibliografia teórica e literatura —, mais HTML, arquivamento web e sínteses. Inventário em `Fontes/LEIA-ME_fontes.md`, manifesto gerado em `Fontes/MANIFESTO-CORPUS.csv`. **Estes dois números são a linha de base de 07/12/2026 da checagem 6**, que **reprova** — e não só avisa — quando o corpus se move | `data/raw` |
 | `process_tracing_8jan_eventos.json` | Codebook — a fonte única da verdade. Fica na raiz porque é a porta de entrada dos dados e o que todo script lê | `data/interim` (curado à mão) |
 | `data/processed/` | Derivados, **gerados**: o CSV e o XLSX do codebook, o SQL do codebook (`codebook.sql`, versionado; `codebook.db`, SQLite, ignorado pelo git — `scripts/gerar_sql.py`), o catálogo da imprensa, a planilha dos 411 DOIs das sínteses e a triagem deles por pertinência. Não editar — a próxima execução sobrescreve | `data/processed` |
 | `Caderno-de-evidencias/` | Transcrições literais com página, por registro | `references` |
 | `scripts/` | **Só o que roda hoje**: 18 geradores e verificadores. Ver `scripts/LEIA-ME.md` | `src` |
-| `scripts/historico/` | As **27 migrações de uso único** já executadas — `recodificar_*`, `inserir_*`, `migrar_*`. Não são parte do ciclo e **não se reexecutam**: cada uma afirma, por `assert`, o estado anterior que já não existe. Ficam como registro de o que mudou o codebook, e quando | `src` |
+| `scripts/historico/` | As **28 migrações de uso único** já executadas — `recodificar_*`, `inserir_*`, `migrar_*`. Não são parte do ciclo e **não se reexecutam**: cada uma afirma, por `assert`, o estado anterior que já não existe. Ficam como registro de o que mudou o codebook, e quando | `src` |
 | `reports/` | `AUDITORIA-FONTES.md`, a auditoria de vínculos, **gerada** | `reports` |
 | `reports/figures/` | **O único lugar das figuras**: cadeia causal e campo multiorganizacional, em SVG e HTML. As da cronologia são **escritas à mão** — editar o JSON não as atualiza, e `scripts/conferir_figuras.py` acusa a defasagem; as do campo são geradas por `desenhar_campo.py`. Até 14/10/2026 havia uma cópia em `projeto-pos-doc/figuras/`, declarada byte-idêntica e que **não era** — ver `docs/PENDENCIAS-ANALITICAS.md`, item 48 | `reports/figures` |
 | `reports/process_tracing_8jan_relatorio.md` | Relatório de pesquisa, **escrito à mão** — como as figuras, reproduz números do codebook e já ficou para trás duas vezes; `scripts/conferir_relatorio.py` acusa a defasagem | `reports` |

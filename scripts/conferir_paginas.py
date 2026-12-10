@@ -220,11 +220,6 @@ EXCECOES = {
         "desde 27/10/2026, nas duas parcelas da CPMI f. 676 (Ofício "
         "023/CDG/2023 – STF), mas a SOMA é derivada e a CPMI não a imprime: a "
         "aspa, que é o que esta exceção dispensa, continua fora do corpus",
-    ("PT-38", "furtados, quebrados ou completamente destruidos"):
-        "levantamento do STF divulgado pela imprensa (jan/2025), idem — e esta "
-        "metade da série segue SEM lastro primário, porque é posterior ao "
-        "relatório da CPMI. A série está no campo COM DATA porque a cifra de "
-        "2023 foi superada, e é isso que o registro existe para mostrar",
 }
 
 
@@ -445,6 +440,7 @@ NAO_PROSA = {
     "data_hora": "data, nao prosa — e `identificador nao e cifra` vale aqui",
     "fase": "vocabulario de quatro camadas",
     "autonomia_movimento": "vocabulario controlado de cinco valores",
+    "grade_funcional": "vocabulario controlado de funcoes (D, P, M, C, N, combinacoes; — e ∅) — juizo declarado, sem prosa para conferir na fonte",
     "status_classe": "vocabulario controlado de quatro classes",
     "fonte_url": "URL",
     "fonte_local": "caminhos, separados por ponto e virgula",
@@ -457,7 +453,8 @@ CAMPO_BASE = "fonte_trecho"
 # `gerar_codebook`, que arrastaria `openpyxl` para dentro de um conferidor.
 ESQUEMA = ("id", "data_hora", "fase", "ator_grupo", "repertorio_acao",
            "target_alvo", "framing_narrativa", "resposta_estatal",
-           "mecanismo_causal", "autonomia_movimento", "fonte_trecho",
+           "mecanismo_causal", "autonomia_movimento", "grade_funcional",
+           "fonte_trecho",
            "fonte_url", "fonte_local", "fonte_pagina", "status_verificacao",
            "status_classe", "nota_auditoria")
 

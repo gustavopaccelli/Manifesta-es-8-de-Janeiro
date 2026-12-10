@@ -2,7 +2,7 @@
 
 **21/10/2026.** Encaminhamento do pesquisador: *"leia e construa o quadro que solicitei desde o começo sobre a adaptação metodológica dele ao nosso projeto."*
 
-**O que foi lido, e a leitura é a razão de este documento existir.** BEACH, Derek; PEDERSEN, Rasmus Brun. *Process-Tracing Methods: Foundations and Guidelines*. Ann Arbor: The University of Michigan Press, 2013. 208 folhas, `impressa = PDF − 8` (offset medido folha a folha). **Lidos na fonte: capítulo 1 (p. 1-8), capítulo 2 (p. 9-22), capítulo 3 (p. 23-44) e Apêndice A (p. 163-170).** Não lidos: capítulos 4 a 8, o Glossário e as Notas.
+**O que foi lido, e a leitura é a razão de este documento existir.** BEACH, Derek; PEDERSEN, Rasmus Brun. *Process-Tracing Methods: Foundations and Guidelines*. Ann Arbor: The University of Michigan Press, 2013. 208 folhas, `impressa = PDF − 8` (offset medido folha a folha). **Lidos na fonte: capítulos 1 a 8 (p. 1-161 impressas) e Apêndice A (p. 163-170).** Não lidos: o Glossário e as Notas. Os capítulos 4 a 8 foram lidos em 10/12/2026 (§7).
 
 > **Até 20/10/2026 este documento não podia existir.** Tudo o que o projeto afirmava de Beach e Pedersen vinha de **citação colhida** em Cunha e Araújo (2018) e em Ricks e Liu (2018). A obra entrou no corpus em 21/10, fornecida pelo pesquisador, e o que segue é a primeira leitura na fonte.
 
@@ -30,11 +30,11 @@
 
 ## 2. Qual variante é este projeto — e a resposta é do próprio checklist
 
-O Apêndice A.1 (p. 163-164 impressa) dá o critério de escolha. Aplicado aos 85 registros:
+O Apêndice A.1 (p. 163-164 impressa) dá o critério de escolha. Aplicado aos 105 registros:
 
 | Pergunta do checklist | Resposta deste projeto | Variante que ela indica |
 |:--|:--|:--|
-| *"Are you more interested in making strong **within-case** inferences… or do you want to make **cross-case** inferences?"* | within-case: um episódio, 85 sub-eventos | **process tracing**, e não fsQCA |
+| *"Are you more interested in making strong **within-case** inferences… or do you want to make **cross-case** inferences?"* | within-case: um episódio, 105 sub-eventos | **process tracing**, e não fsQCA |
 | *"Do you have **theory-centric or case-centric** ambitions?"* | caso-cêntrica — o objeto é o 8 de Janeiro, não uma classe de golpes | **explaining-outcome** |
 | *"Choose explaining-outcome when you have a particular **interesting and puzzling outcome** that needs to be explained."* | o desfecho é intrigante por duas vias: um quadro **falso** produziu mobilização de massa, e a ação **fracassou** | **explaining-outcome** |
 
@@ -89,7 +89,7 @@ O Apêndice A.2 (p. 164-165 impressa) exige:
 | afirmar que um mecanismo **esteve presente** neste caso | ✅ |
 | generalizar qualquer mecanismo para uma população de casos | ❌ exigiria variante teórico-cêntrica e análise *cross-case* |
 | afirmar **necessidade** de um mecanismo fora deste caso | ❌ *"requires cross-case analysis"* |
-| apresentar os 85 registros como teste de uma teoria | ❌ é conglomerado caso-específico, não mecanismo sistemático único |
+| apresentar os 105 registros como teste de uma teoria | ❌ é conglomerado caso-específico, não mecanismo sistemático único |
 
 ---
 
@@ -114,11 +114,11 @@ O Apêndice A.2 (p. 164-165 impressa) exige:
 | Exigência da variante *explaining-outcome* | O que o projeto tem | Estado |
 |:--|:--|:--|
 | desfecho intrigante, escolhido substantiva ou teoricamente | o 8/1: quadro falso que mobilizou, e ação que fracassou | ✅ |
-| linha de tempo sequenciada | 85 sub-eventos datados em cinco fases | ✅ |
+| linha de tempo sequenciada | 105 sub-eventos datados em cinco fases | ✅ |
 | grafo causal | a cadeia em `reports/process_tracing_8jan_relatorio.md` e a cronologia interativa | ✅ |
 | conglomerado de mecanismos sistemáticos **e** caso-específicos | os 85 campos `mecanismo_causal` | ✅ — e agora **citável** |
 | mecanismos como instrumentos heurísticos, não entidades a testar | o codebook declara as atribuições como do analista | ✅ |
-| evidência como manifestação observável, não lista de eventos | transcrição literal com folha conferida em 74 registros | ✅ |
+| evidência como manifestação observável, não lista de eventos | transcrição literal com folha conferida em todo registro que aponta para PDF (medido em `reports/AUDITORIA-FONTES.md`) | ✅ |
 | **lista declarada das facetas do desfecho** (critério de suficiência) | — | 🔶 **dívida** |
 | **partes conceptualizadas como entidade + atividade** | desigual entre os 85 | 🔶 **dívida** |
 | **explicações alternativas plausíveis confrontadas** | existe em **um** nó, PT-28 | 🔶 **dívida, e é a mesma de Ricks e Liu** |
@@ -141,6 +141,25 @@ O Apêndice A.2 (p. 164-165 impressa) exige:
 
 | | |
 |:--|:--|
-| **capítulos 4 a 8** | não lidos. O capítulo 5 (inferência bayesiana) e o 6 (testes empíricos) são os que sustentariam a força probatória declarada de cada âncora; o 7 (observações em evidência) incide sobre a disciplina de transcrição que o ciclo já pratica |
+| **Glossário e Notas** | não lidos. Os capítulos 4 a 8 foram lidos em 10/12/2026 (§7) |
 | **as quatro dívidas da §4** | todas de declaração, e pertencem à redação |
 | **o Apêndice A.4 como checklist operante** | o projeto pode passar a rodar o checklist da sua própria variante, item por item. Não está feito |
+
+## 7. Leitura dos capítulos 4 a 8 (10/12/2026)
+
+Lidos integralmente (PDF 53 a 170; página impressa = PDF − 8). A leitura não altera a §3 nem a §4: as quatro dívidas continuam abertas. O que muda é que cada uma agora tem a exigência exata que a obra faz. Os capítulos não trazem a lista de facetas do desfecho nem a de partes do mecanismo; essas listas continuam sendo trabalho do projeto.
+
+| Dívida da §4 | O que os capítulos 4 a 8 exigem (página impressa) | Estado |
+|:--|:--|:--|
+| (i) lista das facetas do desfecho | Desfechos históricos normalmente contêm vários fenômenos teóricos (p. 63). A suficiência se sustenta quando não há aspecto importante do desfecho sem explicação (p. 92). Essa verificação só se faz com a lista de aspectos na mão | 🔶 aberta |
+| (ii) entidade e atividade | Cada parte é composta de entidades que realizam atividades, expressas em substantivos e verbos (p. 49). A forma ideal nem sempre é atingível, sobretudo no nível macro (p. 50). A predição de cada teste deve capturar entidade e atividade (p. 101) | 🔶 aberta; o livro dá a regra e admite o limite no macro |
+| (iii) explicações alternativas | Para cada parte, o concorrente (~h) deve ser buscado de forma ampla (p. 98). Um só mecanismo concorrente raramente é a alternativa mais plausível para todas as partes (p. 90). Testar duas teorias concorrentes num só processo, na variante teórico-cêntrica, é equivocado na maioria dos casos (p. 89). Congruência depois do teste de processo verifica viés (pp. 90-91) | 🔶 aberta |
+| (iv) sistemático e não sistemático | A variante caso-cêntrica inclui partes caso-específicas (p. 51), e por isso não se aninha a um desenho misto (p. 144 e p. 160). A linha entre as variantes é de grau, não de tipo (p. 157) | 🔶 aberta |
+
+**Força probatória (§6 do documento).** O capítulo 5 dá a lógica bayesiana: uma evidência pesa conforme seria improvável sem a parte do mecanismo (pp. 83-87). O capítulo 6 separa quatro testes por certeza e unicidade, palha ao vento, aro, pistola fumegante e duplamente decisivo, atribuídos a Van Evera (1997) (pp. 101-104). Passar no aro não confirma a parte; o aro só elimina quando falha (p. 102). Quando é preciso escolher, o livro manda priorizar a certeza (p. 104), porque cada parte é necessária (p. 105). A conclusão sobre o mecanismo vale o seu elo mais fraco (p. 91).
+
+**Imprensa como fonte (cap. 7).** O livro trata o jornal mais como contexto (k) do que como observação (o), salvo quando triangulado com outras fontes (pp. 142-143). Duas fontes que derivam de uma mesma fonte desconhecida não são independentes, e a segunda não acrescenta evidência (p. 133). No PT-38, as duas peças de imprensa atribuem ao STF a mesma cifra, e nenhuma fonte primária foi localizada. Se derivam de uma origem comum, valem como uma só observação. Isso não foi verificado.
+
+**Nesting e seleção (cap. 8).** Confirma o §3.4: a variante caso-cêntrica não se aninha a um desenho misto, e não autoriza inferência cross-case (pp. 69, 144 e 160). Os casos dessa variante são escolhidos pela importância substantiva, não por desenho (p. 145). Os capítulos 4 a 8 não tratam da seleção pela variável dependente, de modo que o §3.5 continua sendo análise do projeto.
+
+**Glossário e Notas** seguem não lidos.

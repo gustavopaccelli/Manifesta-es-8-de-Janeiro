@@ -628,7 +628,8 @@ def autoteste():
         assert any(e[1] == s for e in ENTIDADES), "nenhuma entidade em " + s
     assert fase_larga("T0/T+1 Resposta institucional") == "T0"
     assert fase_larga("T+1 Resposta judicial") == "T+1"
-    print("autoteste OK — 82 registros, {} entidades com lastro, prova negativa".format(
+    print("autoteste OK — {} registros, {} entidades com lastro, prova negativa".format(
+        len(corpus.codebook()["eventos"]),
         len(ENTIDADES)))
 
 

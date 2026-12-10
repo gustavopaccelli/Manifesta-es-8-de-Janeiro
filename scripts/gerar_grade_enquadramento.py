@@ -23,8 +23,8 @@ AS TRES GUARDAS, e cada uma ja pegou algo:
 O ENCAMINHAMENTO QUE O AUTORIZA, do pesquisador em 21/10/2026: "Classificarei
 essa funcao na escrita. Por enquanto, pode inferir as possiveis funcoes que
 julgar importantes analiticamente." E, no mesmo dia: "resolva isso criando um
-documento proprio. Nao interfira no levantamento dos eventos." Logo NADA disto
-entra no codebook -- criar campo e decisao dele.
+documento proprio. Nao interfira no levantamento dos eventos." Em 10/12/2026 ele decidiu criar o
+campo: a funcao vive em `grade_funcional`, no ledger, e este script a le de la.
 
 Rodado como passo do ciclo desde 21/10/2026. Uso: python scripts/gerar_grade_enquadramento.py
 """
@@ -49,25 +49,25 @@ os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 #   0 = campo vazio no codebook
 #   N = nao e quadro de acao coletiva
 G = {
-    "PT-01":  ("desafiante", "", "ausência MEDIDA, não vazio: a literatura lida registra que nenhum quadro unificou o ciclo"),
-    "PT-01A": ("partido derrotado", "DP", "dúvida sobre a urna é diagnóstico; voto impresso é o remédio, e aparece só no relatório de 2015"),
-    "PT-01B": ("partido da base", "DP", "a crise como 'grave risco' é diagnóstico; as reformas estruturais são o prognóstico"),
-    "PT-02":  ("contramovimento", "DPM", "'SOS Forças Armadas' já em março de 2015 é FRAME DE RECRUTAMENTO, não demanda do ciclo"),
-    "PT-02A": ("tribunal", "C", "díade: 'efetividade da jurisdição' × 'presunção de inocência'"),
-    "PT-03":  ("coalizão parlamentar", "P", "'legalidade constitucional' legitima a via adotada"),
-    "PT-03A": ("Judiciário/MPF", "D", "'combate à corrupção' nomeia o problema e o culpado"),
-    "PT-03B": ("tribunal", "DC", "'confirmação da Justiça' com o contraquadro 'lawfare' no mesmo campo"),
-    "PT-03C": ("tribunal", "C", "díade, e a decisão foi 6×5"),
-    "PT-03D": ("campos opostos", "C", "'ninguém está acima da lei' × 'preso político'"),
-    "PT-03E": ("tribunal eleitoral", "C", "'Ficha Limpa' × 'cassação da soberania popular'"),
-    "PT-04":  ("movimento no governo", "DP", "'anti-sistema' é diagnóstico; 'nova política' é prognóstico"),
-    "PT-05":  ("Executivo/base", "D", "'STF ditador' atribui culpa a instituição nomeada"),
-    "PT-05A": ("tribunal", "C", "'presunção de inocência' × 'impunidade'"),
-    "PT-06":  ("Executivo/base", "DP", "'liberdade' é diagnóstico; 'tratamento precoce' é prognóstico explícito"),
-    "PT-06A": ("tribunal/campo", "C", "'vício de competência' × 'anulação por tecnicalidade, não inocência'"),
-    "PT-06B": ("tribunal/campo", "C", "díade"),
-    "PT-06C": ("tribunal/campo", "C", "díade"),
-    "PT-07":  ("núcleo político", "D", "'fraude nas urnas' é O quadro diagnóstico do caso — e a PGR o declara FALSO"),
+    "PT-01": ("desafiante", "ausência MEDIDA, não vazio: a literatura lida registra que nenhum quadro unificou o ciclo"),
+    "PT-01A": ("partido derrotado", "dúvida sobre a urna é diagnóstico; voto impresso é o remédio, e aparece só no relatório de 2015"),
+    "PT-01B": ("partido da base", "a crise como 'grave risco' é diagnóstico; as reformas estruturais são o prognóstico"),
+    "PT-02": ("contramovimento", "'SOS Forças Armadas' já em março de 2015 é FRAME DE RECRUTAMENTO, não demanda do ciclo"),
+    "PT-02A": ("tribunal", "díade: 'efetividade da jurisdição' × 'presunção de inocência'"),
+    "PT-03": ("coalizão parlamentar", "'legalidade constitucional' legitima a via adotada"),
+    "PT-03A": ("Judiciário/MPF", "'combate à corrupção' nomeia o problema e o culpado"),
+    "PT-03B": ("tribunal", "'confirmação da Justiça' com o contraquadro 'lawfare' no mesmo campo"),
+    "PT-03C": ("tribunal", "díade, e a decisão foi 6×5"),
+    "PT-03D": ("campos opostos", "'ninguém está acima da lei' × 'preso político'"),
+    "PT-03E": ("tribunal eleitoral", "'Ficha Limpa' × 'cassação da soberania popular'"),
+    "PT-04": ("movimento no governo", "'anti-sistema' é diagnóstico; 'nova política' é prognóstico"),
+    "PT-05": ("Executivo/base", "'STF ditador' atribui culpa a instituição nomeada"),
+    "PT-05A": ("tribunal", "'presunção de inocência' × 'impunidade'"),
+    "PT-06": ("Executivo/base", "'liberdade' é diagnóstico; 'tratamento precoce' é prognóstico explícito"),
+    "PT-06A": ("tribunal/campo", "'vício de competência' × 'anulação por tecnicalidade, não inocência'"),
+    "PT-06B": ("tribunal/campo", "díade"),
+    "PT-06C": ("tribunal/campo", "díade"),
+    "PT-07": ("núcleo político", "'fraude nas urnas' é O quadro diagnóstico do caso — e a PGR o declara FALSO"),
     # OS DOIS DA CONTRAMOBILIZACAO, 29/10/2026 (item 102). Sao `C` por
     # definicao do capitulo: contraquadro e o quadro que DISPUTA outro, e os
     # dois disputam o de PT-07.
@@ -84,94 +84,92 @@ G = {
     # derrotado` e `movimento estrangeiro` --, e a prosa gerada diz
     # "desafiante OU DO CAMPO", que e a formula que cobre isso. O conjunto
     # separa ator ESTATAL de ator NAO ESTATAL, nao um campo do outro.
-    "PT-07A": ("partido", "C",
-               "disputa o quadro de fraude de PT-07, no dia seguinte à ameaça"),
-    "PT-07B": ("setor econômico", "C",
-               "disputa o mesmo quadro, e a folha atribui o motivo a interesse ameaçado"),
-    "PT-08":  ("movimento estrangeiro", "DM", "'Stop the Steal' diagnostica e convoca na mesma frase"),
-    "PT-08A": ("Estado", "D", "'combate à compra de votos' — diagnóstico PRETEXTUAL, recusado pela própria PF na Bahia"),
-    "PT-08B": ("tribunal eleitoral", "P", "'garantia do exercício do voto' é o remédio que a ordem impõe"),
-    "PT-08C": ("Estado", "P", "'fiscalização de rotina' justifica o ato; a mensagem interna desmente o quadro"),
-    "PT-09":  ("—", "0", ""),
-    "PT-10":  ("desafiante", "D", "'fraude eleitoral' e recusa do resultado"),
-    "PT-10A": ("setor econômico", "DPM", "contestação da lisura, apoio à intervenção, e 'Eu autorizo, Presidente!' nos caminhões"),
-    "PT-11":  ("liderança", "M", "agradecimento SEM reconhecimento da derrota: licencia a continuação por omissão"),
-    "PT-12":  ("desafiante", "PM", "'intervenção militar' é o prognóstico; 'SOS Forças Armadas' convoca"),
-    "PT-12A": ("rede de doadores", "M", "'permanência patriótica' sustenta a base acampada"),
-    "PT-13":  ("Presidência", "M", "'manifestação legítima' é certificação por elite: reduz o custo de agir"),
-    "PT-14":  ("partido", "D", "'fraude nas urnas eletrônicas' levado à arena institucional"),
-    "PT-15":  ("desafiante", "D", "a diplomação como agravo imediato"),
-    "PT-16":  ("flanco radical", "PM", "'provocar comoção para precipitar intervenção' é meio-fim explícito"),
-    "PT-17":  ("—", "0", ""),
-    "PT-18":  ("—", "0", ""),
-    "PT-18A": ("—", "0", ""),
-    "PT-19":  ("desafiante", "PM", "criptolinguagem convoca; o Sri Lanka é o modelo, isto é, o meio"),
-    "PT-19A": ("desafiante", "DPM", "as três tarefas num anúncio pago — o caso mais completo do codebook"),
-    "PT-19B": ("desafiante", "PM", "'Tomada de Poder' nomeia o fim e convoca"),
-    "PT-20":  ("desafiante", "P", "'intervenção militar'"),
-    "PT-20A": ("órgão estatal", "N", "avaliação interna de risco: não é quadro de ação coletiva"),
-    "PT-20B": ("órgão estatal", "N", "relato de inteligência: não é quadro de ação coletiva"),
-    "PT-21":  ("desafiante", "M", "'Festa da Selma' é convocação cifrada"),
-    "PT-22":  ("—", "0", ""),
-    "PT-23":  ("desafiante", "M", "convocações e incitações, com deliberação sobre a hora de marchar"),
-    "PT-24":  ("desafiante", "M", "'marcha patriótica'"),
-    "PT-25":  ("órgão estatal", "N", "'manifestação sob controle' é avaliação, não quadro"),
-    "PT-26":  ("desafiante", "M", "'o povo no poder'"),
-    "PT-27":  ("—", "0", ""),
-    "PT-28":  ("—", "0", ""),
-    "PT-29":  ("desafiante", "M", "'retomada do poder pelo povo'"),
-    "PT-30":  ("desafiante", "M", "'casa do povo' ressignifica o alvo como próprio"),
-    "PT-31":  ("—", "0", ""),
-    "PT-32":  ("—", "0", ""),
-    "PT-33":  ("desafiante", "M", "'ocupação do Poder Central'"),
-    "PT-34":  ("desafiante", "M", "'praça do povo'"),
-    "PT-35":  ("desafiante", "D", "'STF ditador' no momento da invasão do alvo que ele nomeia"),
-    "PT-36":  ("desafiante", "M", "'tomada do poder'"),
-    "PT-37":  ("—", "0", ""),
-    "PT-38":  ("desafiante", "D", "a ordem de 1988 como o problema, atacada na sua forma material"),
-    "PT-39":  ("—", "0", ""),
-    "PT-40":  ("—", "0", ""),
-    "PT-41":  ("—", "0", ""),
-    "PT-42":  ("Executivo local", "P", "'responsabilização individual' é o remédio oferecido sob pressão"),
-    "PT-43":  ("—", "0", ""),
-    "PT-44":  ("—", "0", ""),
-    "PT-45":  ("Estado", "P", "'defesa do Estado Democrático de Direito'"),
-    "PT-46":  ("desafiante", "M", "manutenção do confronto após a perda do território"),
-    "PT-47":  ("Executivo local", "N", "contrição não é nenhuma das três tarefas: é reparação reputacional"),
-    "PT-48":  ("Estado", "P", "'restabelecimento da ordem'"),
-    "PT-49":  ("Judiciário", "D", "o enquadramento penal É atribuição de responsabilidade"),
-    "PT-50":  ("liderança", "C", "distanciamento e negação de vínculo: contraquadro do próprio líder"),
-    "PT-50A": ("campo derrotado", "DC", "'infiltrados' re-atribui a culpa; 'o governo sabia' inverte o acusado"),
-    "PT-51":  ("Estado", "P", "'unidade dos Poderes'"),
-    "PT-52":  ("Estado", "P", "'cumprimento de ordem judicial'"),
-    "PT-53":  ("Judiciário", "D", "os tipos penais nomeiam o problema e os responsáveis"),
-    "PT-54":  ("Legislativo", "P", "'apuração de responsabilidades' é o procedimento proposto"),
-    "PT-55":  ("Legislativo", "D", "os indiciamentos atribuem responsabilidade nominal"),
-    "PT-56":  ("Judiciário", "D", "os cinco tipos da condenação"),
-    "PT-57":  ("—", "0", ""),
-    "PT-58":  ("—", "0", ""),
-    "PT-59":  ("—", "0", ""),
-    "PT-60":  ("Judiciário", "P", "'prisão domiciliar humanitária' é a medida, com fundamento clínico"),
-    "PT-61":  ("Estado", "M", "'Democracia Inabalada' é motivacional INVERTIDO: dissuasão dirigida a ciclos futuros"),
-    "PT-62":  ("campo derrotado", "DP", "'perseguição política' diagnostica; 'anistia' é o prognóstico"),
-    "PT-63":  ("—", "0", ""),
-    "PT-64":  ("—", "0", ""),
-    "PT-65":  ("órgão estatal", "DP", "'informações incorretas' diagnostica; 'combater' é o prognóstico"),
-    "PT-66":  ("Judiciário/MPF", "D", "'organização criminosa' nomeia o problema e atribui a culpa"),
-    "PT-67":  ("—", "0", ""),
-    "PT-68":  ("tribunal", "D", "'impedir o regular funcionamento dos Poderes' nomeia o problema e o culpado"),
-    "PT-69":  ("—", "0", ""),
-    "PT-70":  ("—", "0", ""),
-    "PT-71":  ("tribunal", "D", "'espalhar notícias falsas' e 'atacar instituições' atribuem a culpa ao núcleo"),
-    "PT-72":  ("tribunal", "D", "'ações mais severas e violentas' atribui a culpa pelo planejamento do núcleo"),
-    "PT-73":  ("tribunal", "D", "'minuta do golpe' e 'plano de assassinato' atribuem a culpa ao núcleo"),
-    "PT-74":  ("—", "0", ""),
-    "PT-75":  ("Judiciário", "N", "jurisprudência invocada para fundamentar a prisão: não é quadro de ação coletiva"),
-    "PT-76":  ("—", "0", ""),
-    "PT-77":  ("Judiciário/MPF", "N", "confissão em acordo penal é ato processual, como a contrição de PT-47"),
-    "PT-78":  ("Judiciário/MPF", "D", "'provocar terror' nomeia a finalidade do atentado e atribui culpa aos acusados"),
-    "PT-79":  ("—", "0", ""),
-    "PT-80":  ("—", "0", ""),
+    "PT-07A": ("partido", "disputa o quadro de fraude de PT-07, no dia seguinte à ameaça"),
+    "PT-07B": ("setor econômico", "disputa o mesmo quadro, e a folha atribui o motivo a interesse ameaçado"),
+    "PT-08": ("movimento estrangeiro", "'Stop the Steal' diagnostica e convoca na mesma frase"),
+    "PT-08A": ("Estado", "'combate à compra de votos' — diagnóstico PRETEXTUAL, recusado pela própria PF na Bahia"),
+    "PT-08B": ("tribunal eleitoral", "'garantia do exercício do voto' é o remédio que a ordem impõe"),
+    "PT-08C": ("Estado", "'fiscalização de rotina' justifica o ato; a mensagem interna desmente o quadro"),
+    "PT-09": ("—", ""),
+    "PT-10": ("desafiante", "'fraude eleitoral' e recusa do resultado"),
+    "PT-10A": ("setor econômico", "contestação da lisura, apoio à intervenção, e 'Eu autorizo, Presidente!' nos caminhões"),
+    "PT-11": ("liderança", "agradecimento SEM reconhecimento da derrota: licencia a continuação por omissão"),
+    "PT-12": ("desafiante", "'intervenção militar' é o prognóstico; 'SOS Forças Armadas' convoca"),
+    "PT-12A": ("rede de doadores", "'permanência patriótica' sustenta a base acampada"),
+    "PT-13": ("Presidência", "'manifestação legítima' é certificação por elite: reduz o custo de agir"),
+    "PT-14": ("partido", "'fraude nas urnas eletrônicas' levado à arena institucional"),
+    "PT-15": ("desafiante", "a diplomação como agravo imediato"),
+    "PT-16": ("flanco radical", "'provocar comoção para precipitar intervenção' é meio-fim explícito"),
+    "PT-17": ("—", ""),
+    "PT-18": ("—", ""),
+    "PT-18A": ("—", ""),
+    "PT-19": ("desafiante", "criptolinguagem convoca; o Sri Lanka é o modelo, isto é, o meio"),
+    "PT-19A": ("desafiante", "as três tarefas num anúncio pago — o caso mais completo do codebook"),
+    "PT-19B": ("desafiante", "'Tomada de Poder' nomeia o fim e convoca"),
+    "PT-20": ("desafiante", "'intervenção militar'"),
+    "PT-20A": ("órgão estatal", "avaliação interna de risco: não é quadro de ação coletiva"),
+    "PT-20B": ("órgão estatal", "relato de inteligência: não é quadro de ação coletiva"),
+    "PT-21": ("desafiante", "'Festa da Selma' é convocação cifrada"),
+    "PT-22": ("—", ""),
+    "PT-23": ("desafiante", "convocações e incitações, com deliberação sobre a hora de marchar"),
+    "PT-24": ("desafiante", "'marcha patriótica'"),
+    "PT-25": ("órgão estatal", "'manifestação sob controle' é avaliação, não quadro"),
+    "PT-26": ("desafiante", "'o povo no poder'"),
+    "PT-27": ("—", ""),
+    "PT-28": ("—", ""),
+    "PT-29": ("desafiante", "'retomada do poder pelo povo'"),
+    "PT-30": ("desafiante", "'casa do povo' ressignifica o alvo como próprio"),
+    "PT-31": ("—", ""),
+    "PT-32": ("—", ""),
+    "PT-33": ("desafiante", "'ocupação do Poder Central'"),
+    "PT-34": ("desafiante", "'praça do povo'"),
+    "PT-35": ("desafiante", "'STF ditador' no momento da invasão do alvo que ele nomeia"),
+    "PT-36": ("desafiante", "'tomada do poder'"),
+    "PT-37": ("—", ""),
+    "PT-38": ("desafiante", "a ordem de 1988 como o problema, atacada na sua forma material"),
+    "PT-39": ("—", ""),
+    "PT-40": ("—", ""),
+    "PT-41": ("—", ""),
+    "PT-42": ("Executivo local", "'responsabilização individual' é o remédio oferecido sob pressão"),
+    "PT-43": ("—", ""),
+    "PT-44": ("—", ""),
+    "PT-45": ("Estado", "'defesa do Estado Democrático de Direito'"),
+    "PT-46": ("desafiante", "manutenção do confronto após a perda do território"),
+    "PT-47": ("Executivo local", "contrição não é nenhuma das três tarefas: é reparação reputacional"),
+    "PT-48": ("Estado", "'restabelecimento da ordem'"),
+    "PT-49": ("Judiciário", "o enquadramento penal É atribuição de responsabilidade"),
+    "PT-50": ("liderança", "distanciamento e negação de vínculo: contraquadro do próprio líder"),
+    "PT-50A": ("campo derrotado", "'infiltrados' re-atribui a culpa; 'o governo sabia' inverte o acusado"),
+    "PT-51": ("Estado", "'unidade dos Poderes'"),
+    "PT-52": ("Estado", "'cumprimento de ordem judicial'"),
+    "PT-53": ("Judiciário", "os tipos penais nomeiam o problema e os responsáveis"),
+    "PT-54": ("Legislativo", "'apuração de responsabilidades' é o procedimento proposto"),
+    "PT-55": ("Legislativo", "os indiciamentos atribuem responsabilidade nominal"),
+    "PT-56": ("Judiciário", "os cinco tipos da condenação"),
+    "PT-57": ("—", ""),
+    "PT-58": ("—", ""),
+    "PT-59": ("—", ""),
+    "PT-60": ("Judiciário", "'prisão domiciliar humanitária' é a medida, com fundamento clínico"),
+    "PT-61": ("Estado", "'Democracia Inabalada' é motivacional INVERTIDO: dissuasão dirigida a ciclos futuros"),
+    "PT-62": ("campo derrotado", "'perseguição política' diagnostica; 'anistia' é o prognóstico"),
+    "PT-63": ("—", ""),
+    "PT-64": ("—", ""),
+    "PT-65": ("órgão estatal", "'informações incorretas' diagnostica; 'combater' é o prognóstico"),
+    "PT-66": ("Judiciário/MPF", "'organização criminosa' nomeia o problema e atribui a culpa"),
+    "PT-67": ("—", ""),
+    "PT-68": ("tribunal", "'impedir o regular funcionamento dos Poderes' nomeia o problema e o culpado"),
+    "PT-69": ("—", ""),
+    "PT-70": ("—", ""),
+    "PT-71": ("tribunal", "'espalhar notícias falsas' e 'atacar instituições' atribuem a culpa ao núcleo"),
+    "PT-72": ("tribunal", "'ações mais severas e violentas' atribui a culpa pelo planejamento do núcleo"),
+    "PT-73": ("tribunal", "'minuta do golpe' e 'plano de assassinato' atribuem a culpa ao núcleo"),
+    "PT-74": ("—", ""),
+    "PT-75": ("Judiciário", "jurisprudência invocada para fundamentar a prisão: não é quadro de ação coletiva"),
+    "PT-76": ("—", ""),
+    "PT-77": ("Judiciário/MPF", "confissão em acordo penal é ato processual, como a contrição de PT-47"),
+    "PT-78": ("Judiciário/MPF", "'provocar terror' nomeia a finalidade do atentado e atribui culpa aos acusados"),
+    "PT-79": ("—", ""),
+    "PT-80": ("—", ""),
 }
 
 dados = corpus.codebook()
@@ -182,6 +180,16 @@ faltam = [i for i in ids if i not in G]
 sobram = [i for i in G if i not in ids]
 assert not faltam, "sem classificação: %s" % faltam
 assert not sobram, "id inexistente: %s" % sobram
+
+# A FUNÇÃO vem do ledger, do campo `grade_funcional` (18º campo, 10/12/2026). O
+# dicionário G guarda só o ator e a observação. No ledger, "—" é o "0" da grade
+# (campo vazio) e "∅" é a ausência medida; "N" e as letras valem o que valem.
+for i in ids:
+    v = J[i].get("grade_funcional")
+    assert v is not None, "%s sem grade_funcional: rode scripts/historico/migrar_esquema18.py" % i
+    assert v in ("—", "∅", "N") or (v and all(c in "DPMC" for c in v)), (i, v)
+DECODIFICA = {"—": "0", "∅": ""}
+G = {i: (G[i][0], DECODIFICA.get(J[i]["grade_funcional"], J[i]["grade_funcional"]), G[i][1]) for i in ids}
 
 # conferir que o "0" casa com campo vazio ou "—" no codebook, e so com ele
 VAZIO = {"", "—", "-"}
@@ -257,10 +265,11 @@ w("**Encaminhamento:** *\"Classificarei essa função na escrita. Por enquanto, 
   "analiticamente.\"*")
 w("")
 w("> **ISTO É INFERÊNCIA, E A MARCA NÃO É FORMALIDADE.** A classificação "
-  "abaixo é **juízo meu**, registro por registro, e **não entrou no "
-  "codebook**: criar campo é decisão sua, e você disse que classifica na "
-  "escrita. O que está aqui é insumo para essa decisão — e o critério está "
-  "escrito, para que você possa discordar de casos sem discutir o método.")
+  "abaixo é **juízo meu**, registro por registro. **A função entrou no "
+  "codebook como 18º campo, `grade_funcional`, em 10/12/2026, por decisão "
+  "sua**; ator e observação seguem como juízo meu, registrados aqui, e o "
+  "critério está escrito, para que você possa discordar de casos sem "
+  "discutir o método.")
 w("")
 w("## 1. O critério, e ele vem da peça lida")
 w("")
@@ -365,8 +374,9 @@ w("## 4. O que isto deixa para você")
 w("")
 w("| | |")
 w("|:--|:--|")
-w("| **a grade entra no esquema?** | criar um 18º campo é **decisão sua**. "
-  "Hoje a classificação vive **só aqui**, e é inferência declarada |")
+w("| **a grade entrou no esquema** | 18º campo `grade_funcional`, em "
+  "10/12/2026, por decisão sua. A função vive no ledger; o ator e a "
+  "observação, só aqui |")
 w("| **a extensão a ator estatal** | **{} dos {}** quadros são de ator "
   "estatal — contra {} de desafiante e {} de díade entre campos. **Desde "
   "28/10/2026 a extensão cita Kriesi, Hutter e Bojár (2019)**, que "
@@ -374,10 +384,9 @@ w("| **a extensão a ator estatal** | **{} dos {}** quadros são de ator "
   "resta de escolha minha é aplicar a eles a grade de TAREFAS, que "
   "aquela peça não aplica |".format(estatal, com_quadro, desafiante,
                                    misto))
-w("| **os {} registros `N`** | PT-20A, PT-20B, PT-25 e PT-47 têm texto no "
-  "campo que **não é quadro de ação coletiva**. Se a grade entrar, eles "
-  "precisam de valor próprio, ou o campo precisa de outro nome |".format(
-      cont["N"]))
+w("| **os {} registros `N`** | {} — não são quadro de ação coletiva, e têm "
+  "valor próprio, `N`, no campo |".format(
+      cont["N"], ", ".join(i for i in ids if G[i][1] == "N")))
 w("| **os {} vazios** | são vazio de **ato sem enquadramento declarado** — "
   "retirada de barreira, chegada de tropa, decisão administrativa. Distintos "
   "de PT-01, que é **ausência medida na literatura** |".format(cont["0"]))

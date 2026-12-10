@@ -17,14 +17,6 @@
       "quando": "✅ 30/10/2026 — mantidas, com a razão escrita no LEIA-ME do eixo"
     },
     {
-      "id": "higiene-historico",
-      "estado": "aberta",
-      "natureza": "o remoto é público",
-      "o_que": "**A higiene que sobrou da tarefa 15:** os PDFs do corpus que seguem no **histórico** do git — removê-los exige reescrita e `push --force` —, o PDF versionado em `.backup_pre_lula/`, os oito `.docx` de síntese, e o ramo `backup-antes-de-destrackear-pdfs`, que segue local.",
-      "onde": "46.5",
-      "nasceu": "13/10/2026"
-    },
-    {
       "id": "licenca-obra-propria",
       "estado": "decidida",
       "natureza": "o remoto é público",
@@ -53,11 +45,12 @@
     },
     {
       "id": "grade-18o-campo",
-      "estado": "aberta",
+      "estado": "decidida",
       "natureza": "campo do codebook",
       "o_que": "**A grade funcional do enquadramento como 18º campo.** Hoje a classificação vive só em `docs/referencial/02_GRADE-FUNCIONAL-ENQUADRAMENTO.md`, gerada, e **declarada como inferência minha**. Criar campo é sua decisão, e você disse que classifica na escrita.",
       "onde": "73",
-      "nasceu": "21/10/2026"
+      "nasceu": "21/10/2026",
+      "quando": "✅ 10/12/2026 — por decisão do pesquisador, \"Faça isso e elabore esse campo\": `grade_funcional` é o 18º campo do ledger, copiado da grade pela migração `scripts/historico/migrar_esquema18.py`, sem alterar valor. Vocabulário: D, P, M, C e combinações; N; — (vazio declarado); ∅ (ausência medida). O gerador lê a função dele; ator e observação seguem no gerador, como juízo declarado."
     },
     {
       "id": "quatro-registros-n",
@@ -70,11 +63,12 @@
     },
     {
       "id": "pt38-sem-transcricao",
-      "estado": "aberta",
+      "estado": "decidida",
       "natureza": "campo do codebook",
       "o_que": "**As duas aspas de PT-38 que não estão em peça do corpus** — a sinopse do documentário (ago/2023) e o levantamento divulgado pela imprensa (jan/2025). **A premissa encolheu duas vezes em dois dias.** Em 27/10 o registro ganhou oito transcrições da CPMI; em 28/10 ganhou sete do Iphan e **foi promovido a `Confirmado em fonte primária`**. A cifra de ago/2023 tem lastro primário na CPMI, PDF f. 676; **só a de jan/2025 segue sem**, por ser posterior ao relatório. **Coletar as duas fontes continua sendo sua decisão**, e hoje o que está em jogo é apenas a revisão de 2025 — a alternativa é retirar as duas aspas, e o registro fica com quinze transcrições conferidas.",
       "onde": "97.5",
-      "nasceu": "25/10/2026"
+      "nasceu": "25/10/2026",
+      "quando": "✅ 10/12/2026 — fonte de jan/2025 coletada como duas peças de imprensa (Jurinews, 07/01/2025; Correio Braziliense, 08/01/2025), que atribuem o levantamento ao STF; relatório primário não localizado; cifras de Câmara, Senado e Planalto corrigidas no registro"
     },
     {
       "id": "alegacao-proof",
@@ -87,35 +81,39 @@
     },
     {
       "id": "duas-nao-lidas",
-      "estado": "aberta",
+      "estado": "decidida",
       "natureza": "leitura",
       "o_que": "**A peça `NAO_LIDO` que resta no registro de leitura:** o preprint de Drummond e Manginelli (eixo 08), catalogado como OBJETO DE ANÁLISE e não como fonte de dado. **Eram duas até 05/11/2026**, e o folder do STF saiu da lista — não por decisão, mas por medição: o inventário o dava por lido e o registro o dava por não lido, e as 6 folhas foram lidas por extração de imagem para resolver a divergência pelo fato (item 108.2). **Ler o preprint ou mantê-lo declarado segue sendo sua decisão**: ele não ancora registro e não é necessário ao desenho atual.",
       "onde": "108.2",
-      "nasceu": "21/10/2026"
+      "nasceu": "21/10/2026",
+      "quando": "✅ 10/12/2026 — lido integralmente; objeto de análise, como catalogado, e não ancora registro"
     },
     {
       "id": "seis-pecas-singer",
-      "estado": "aberta",
+      "estado": "decidida",
       "natureza": "leitura",
       "o_que": "**As seis peças não abertas da coletânea de Singer, Araujo e Rugitsky:** Rugitsky, Ayers e Saad-Filho, a entrevista com Streeck, Loureiro, Lavinas *et al.* e Braga e Santos. **Todas de economia política, nenhuma necessária ao desenho atual.**",
       "onde": "77.5",
-      "nasceu": "22/10/2026"
+      "nasceu": "22/10/2026",
+      "quando": "✅ 10/12/2026 — descartadas: nenhum dos 105 registros do codebook cita as seis peças (zero ocorrências por nome); a folha 316 que PT-02 cita é de Lacerda, cuja abertura está lida; são de economia política, fora do desenho"
     },
     {
       "id": "beach-cap-4-a-8",
-      "estado": "aberta",
+      "estado": "decidida",
       "natureza": "leitura",
       "o_que": "**Os capítulos 4 a 8 de Beach e Pedersen.** O 5 e o 6 sustentariam a **força probatória declarada de cada âncora**, que é a mais dura das quatro dívidas do documento 03.",
       "onde": "74",
-      "nasceu": "21/10/2026"
+      "nasceu": "21/10/2026",
+      "quando": "✅ 10/12/2026 — lidos os capítulos 4 a 8 (páginas 45 a 161 impressas); o Glossário e as Notas seguem não lidos. As quatro dívidas da §4 do documento 03 continuam abertas; o que os capítulos acrescentam está na §7 desse documento. Se alguma muda de estado, é juízo seu"
     },
     {
       "id": "acled-serie",
-      "estado": "aberta",
+      "estado": "decidida",
       "natureza": "coleta",
       "o_que": "**Registrar-se na ACLED e trazer a série para `Fontes/`.** É a única PEA que cobre o Brasil de 2018 ao presente, por evento, com data, local, ator e tipo, e **gratuita com registro acadêmico**. A consulta está especificada na §13 de `docs/analise/16_CAMADA-A-MOBILIZATION.md` — país, janela de 09/01/2023 a 29/04/2026, tipos `protests` e `riots`, campos e recorte temático. **O que está em jogo não é mais dado: é a classe de PT-62.** Ele é o **único** registro do codebook em `Inferência do analista`, e o que o mantém ali é a ausência da medição do desfecho — o panorama da ACLED de outubro de 2025 registra 105 manifestações relacionadas ao julgamento de Bolsonaro, que é o lado que PT-62 afirma por inferência. **E é também o que permite testar a hipótese dos sinais opostos** (instrumento penal × físico, por visibilidade), que hoje não tem série brasileira 2023-2026. **Custo:** é coleta, com as quatro perguntas de sempre — licença, procedência, estado de leitura, lugar no manifesto —, e o limite de comparabilidade está escrito: a codificação da ACLED **não é a de Castro**, de modo que Brasil × Chile se compara por **desenho**, não somando séries.",
       "onde": "105.4",
-      "nasceu": "29/10/2026"
+      "nasceu": "29/10/2026",
+      "quando": "✅ 10/12/2026 — adiada pelo pesquisador: ele já tem o conjunto da ACLED num repositório e vai fornecê-lo; a leitura e o julgamento da incorporação viram tarefa, penúltima antes da redação"
     },
     {
       "id": "lic-vinte-paginas",
@@ -152,6 +150,14 @@
       "onde": "112",
       "nasceu": "09/12/2026",
       "quando": "✅ 09/12/2026 — composição (a) adotada; (b) fica registrada como leitura descartada"
+    },
+    {
+      "id": "higiene-historico",
+      "estado": "aberta",
+      "natureza": "o remoto é público",
+      "o_que": "**A higiene que sobrou da tarefa 15:** os PDFs do corpus que seguem no **histórico** do git — removê-los exige reescrita e `push --force` —, o PDF versionado em `.backup_pre_lula/`, os oito `.docx` de síntese, e o ramo `backup-antes-de-destrackear-pdfs`, que segue local. **Deixada para o final por decisão do pesquisador em 10/12/2026:** o repositório público não é prioridade; o foco é o banco de dados do processo.",
+      "onde": "46.5",
+      "nasceu": "13/10/2026"
     }
   ],
   "depois": [

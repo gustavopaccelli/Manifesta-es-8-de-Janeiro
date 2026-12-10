@@ -2,7 +2,7 @@
 
 **Encaminhamento:** *"Classificarei essa função na escrita. Por enquanto, pode inferir as possíveis funções que julgar importantes analiticamente."*
 
-> **ISTO É INFERÊNCIA, E A MARCA NÃO É FORMALIDADE.** A classificação abaixo é **juízo meu**, registro por registro, e **não entrou no codebook**: criar campo é decisão sua, e você disse que classifica na escrita. O que está aqui é insumo para essa decisão — e o critério está escrito, para que você possa discordar de casos sem discutir o método.
+> **ISTO É INFERÊNCIA, E A MARCA NÃO É FORMALIDADE.** A classificação abaixo é **juízo meu**, registro por registro. **A função entrou no codebook como 18º campo, `grade_funcional`, em 10/12/2026, por decisão sua**; ator e observação seguem como juízo meu, registrados aqui, e o critério está escrito, para que você possa discordar de casos sem discutir o método.
 
 ## 1. O critério, e ele vem da peça lida
 
@@ -161,7 +161,7 @@ E duas categorias que a própria peça obriga a acrescentar, porque o campo do c
 
 | | |
 |:--|:--|
-| **a grade entra no esquema?** | criar um 18º campo é **decisão sua**. Hoje a classificação vive **só aqui**, e é inferência declarada |
+| **a grade entrou no esquema** | 18º campo `grade_funcional`, em 10/12/2026, por decisão sua. A função vive no ledger; o ator e a observação, só aqui |
 | **a extensão a ator estatal** | **32 dos 71** quadros são de ator estatal — contra 38 de desafiante e 1 de díade entre campos. **Desde 28/10/2026 a extensão cita Kriesi, Hutter e Bojár (2019)**, que incorporam o ator estatal à análise do episódio por construção. O que resta de escolha minha é aplicar a eles a grade de TAREFAS, que aquela peça não aplica |
-| **os 6 registros `N`** | PT-20A, PT-20B, PT-25 e PT-47 têm texto no campo que **não é quadro de ação coletiva**. Se a grade entrar, eles precisam de valor próprio, ou o campo precisa de outro nome |
+| **os 6 registros `N`** | PT-20A, PT-20B, PT-25, PT-47, PT-75, PT-77 — não são quadro de ação coletiva, e têm valor próprio, `N`, no campo |
 | **os 27 vazios** | são vazio de **ato sem enquadramento declarado** — retirada de barreira, chegada de tropa, decisão administrativa. Distintos de PT-01, que é **ausência medida na literatura** |

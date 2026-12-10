@@ -960,7 +960,18 @@ def main():
     def _mil10(n):
         return "{:,}".format(int(n)).replace(",", ".")
 
+    # Em 10/12/2026 entraram as duas cifras da frase de abertura do README. Ele
+    # dizia 87 sub-eventos com o ledger em 105, e nenhuma guarda as vigiava. A
+    # contagem vem de metadados.n_subeventos, que o gerador do SQL (passo 3)
+    # confere contra o numero de eventos, e os campos de colunas_codebook.
+    import json as _js10
+    _led10 = _js10.loads(
+        (RAIZ / "process_tracing_8jan_eventos.json").read_text(encoding="utf-8"))
     ESPERADO = [
+        ("sub-eventos do codebook", r"\*\*(\d+) sub-eventos × \d+ campos\*\*",
+         int(_led10["metadados"]["n_subeventos"])),
+        ("campos do codebook", r"\*\*\d+ sub-eventos × (\d+) campos\*\*",
+         len(_led10["metadados"]["colunas_codebook"])),
         ("passos do ciclo", r"\*\*(\d+) passos\*\*",
          max(int(x) for x in re.findall(r"== \d+/(\d+) ", _ci))),
         ("geradores", r"\*\*(\d+) geram\*\*",

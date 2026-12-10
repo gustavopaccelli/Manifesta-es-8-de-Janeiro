@@ -23,7 +23,7 @@ Nenhum número veiculado pela imprensa entra no codebook. O process tracing mant
 - Licença **CC-BY 4.0** · SHA-1 `f983f619796b72559055c18a31d879b7925e02a7`
 - Daniela Drummond (IESP-UERJ, ORCID 0000-0002-2000-6253) · Francieli Manginelli (UFPR, ORCID 0009-0002-9125-2651)
 
-**Corpus:** todos os editoriais sobre o tema publicados entre 1º e 18 de janeiro de 2023 — **105 textos**: Estadão 36, O Globo 35, Folha 34.
+**Corpus mapeado:** todos os editoriais impressos publicados entre 1º e 18 de janeiro de 2023, **de qualquer tema** — **105 textos**: Estadão 36, O Globo 35, Folha 34. Desses, 22 tratam do ataque de 8 de janeiro (ver a leitura abaixo).
 **Métodos:** análise temática (Braun & Clark, 2006) e análise de enquadramento (Entman, 1993).
 
 **Achados que interessam ao projeto:**
@@ -41,3 +41,15 @@ Nenhum número veiculado pela imprensa entra no codebook. O process tracing mant
 ## O que falta neste eixo
 
 As estimativas de multidão de **Folha, O Globo e Estadão** seguem não coletadas: os três domínios recusam acesso automatizado. O protocolo de coleta manual está na aba `Protocolo_Coleta` do catálogo.
+
+## Leitura integral — 10/12/2026
+
+Lido nas 24 páginas, do resumo às referências e à declaração de dados. Confere o acervo acima (34, 36 e 35 publicações; 105 textos) e as duas ressalvas.
+
+Três pontos que o resumo acima não traz:
+
+- **O enquadramento codifica um subconjunto do corpus, não os 105.** Os editoriais sobre o ataque, entre 08 e 18/01/2023, são 6 na Folha, 9 no Estadão (contando uma publicação prévia de 08/01) e 7 em O Globo: 22 no total. O resumo descreve o corpus como os editoriais sobre o assunto; o método mostra que os 105 são todos os editoriais do período, e é o recorte temático que dá 22.
+- **A Tabela 2 tem um erro de soma.** A linha "Críticas ao bolsonarismo radicalizado (e fragmentado)" traz 3, 6 e 4 nos jornais e total 14. As células somam 13, e a soma das colunas (18 + 30 + 19 = 67) só fecha com 13. As demais linhas fecham.
+- **A culpabilização de Bolsonaro é quase toda do Estadão.** Das 7 ocorrências da linha, 6 são do Estadão, 1 de O Globo e nenhuma da Folha.
+
+Uso: objeto de análise, como catalogado acima. A leitura não ancora registro do codebook, e nenhuma cifra do preprint entra nele.

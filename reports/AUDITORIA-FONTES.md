@@ -214,6 +214,8 @@ Além disso, **sete registros citavam dois documentos e declaravam apenas um**. 
 | Fontes/09_Arquivamento-web/AgenciaBrasil_2024-09_Obras-recuperadas_PT-38.html | 1 |  | — |
 | IPHAN PRELIMINAR | 1 | 50 | oficial |
 | IPHAN | 1 | 72 | oficial |
+| Fontes/09_Arquivamento-web/Jurinews_2025-01-07_Prejuizo-STF_PT-38.md | 1 |  | — |
+| Fontes/09_Arquivamento-web/Correio-Braziliense_2025-01-08_Prejuizo-STF_PT-38.md | 1 |  | — |
 | Manchetômetro | 1 | 16 | laboratório |
 | AP 2668-QO | 1 | 50 | oficial |
 | STF notícias penas | 1 |  | arquivamento web |
@@ -316,7 +318,7 @@ Cada um aponta arquivo e página. A numeração impressa do relatório da CPMI c
 | PT-35 | CPMI | CPMI: 673 | Confirmado em fonte primária |
 | PT-36 | CPMI | CPMI: 671 | Confirmado em fonte primária |
 | PT-37 | CPMI | CPMI: 667 | Confirmado em fonte primária |
-| PT-38 | Livro STF 2023 + Fontes/09_Arquivamento-web/AgenciaBrasil_2024-09_Obras-recuperadas_PT-38.html + CPMI + IPHAN PRELIMINAR + IPHAN | Livro STF 2023: inteiro teor \| CPMI: 668, 671-672, 676 \| IPHAN PRELIMINAR: 6-7 \| IPHAN: 47, 63 | Confirmado em fonte primária |
+| PT-38 | Livro STF 2023 + Fontes/09_Arquivamento-web/AgenciaBrasil_2024-09_Obras-recuperadas_PT-38.html + CPMI + IPHAN PRELIMINAR + IPHAN + Fontes/09_Arquivamento-web/Jurinews_2025-01-07_Prejuizo-STF_PT-38.md + Fontes/09_Arquivamento-web/Correio-Braziliense_2025-01-08_Prejuizo-STF_PT-38.md | Livro STF 2023: inteiro teor \| CPMI: 668, 671-672, 676 \| IPHAN PRELIMINAR: 6-7 \| IPHAN: 47, 63 | Confirmado em fonte primária |
 | PT-39 | CPMI + AP 2668 | CPMI: 677 \| AP 2668: 496 | Confirmado em fonte primária |
 | PT-40 | CPMI | CPMI: 678 | Confirmado em fonte primária |
 | PT-41 | CPMI | CPMI: 679 | Confirmado em fonte primária |

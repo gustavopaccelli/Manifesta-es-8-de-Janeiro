@@ -22,7 +22,7 @@ Os números abaixo foram **medidos em 09/12/2026** sobre os **33 arquivos** da p
 | **Portal de notícias do STF** | **20** `.html` | nenhuma declaração de licença encontrada |
 | **Ministério Público Federal** (notícia) | **1** `.html` | nenhuma declaração de licença encontrada |
 | **Polícia Federal** (nota) | **1** `.html` | **Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada** (CC BY-ND 3.0): atribuição exigida, sem obras derivadas |
-| **Imprensa comercial** | **3** `.md` | são **transcrições de trechos**, não cópias das páginas: Estadão (item 77), Correio Braziliense (PT-79) e SBT News (PT-80) |
+| **Imprensa comercial** | **5** `.md` | são **transcrições ou extrações de trechos**, não cópias das páginas: Estadão (item 77), Correio Braziliense (PT-79 e PT-38), Jurinews (PT-38) e SBT News (PT-80) |
 
 ### A razão de manter
 
@@ -102,13 +102,15 @@ A cópia da fonte de PT-03D está nesta pasta e é citada pelo registro desde 05
 |:--|:--|:--|
 | `PF-nota_2024-11-21_Lista-de-indiciados_PT-65.html` | PT-65 | sim |
 
-### Imprensa comercial — 3 arquivos, e são transcrição
+### Imprensa comercial — 5 arquivos, e são transcrição ou extração de trechos
 
 | Arquivo | Registros que o citam em `fonte_local` | No manifesto |
 |:--|:--|:--|
 | `Correio-Braziliense_2023-10-04_Bomba-condenacao_PT-79.md` | PT-79 | sim |
 | `Estadao_2021-03-08_Eduardo-Bolsonaro-nega-atuacao-Capitolio.md` | PT-08 | sim |
 | `SBT-News_2026-08-21_Cassacao-aposentadoria_PT-80.md` | PT-80 | sim |
+| `Correio-Braziliense_2025-01-08_Prejuizo-STF_PT-38.md` | PT-38 | sim |
+| `Jurinews_2025-01-07_Prejuizo-STF_PT-38.md` | PT-38 | sim |
 
 ---
 

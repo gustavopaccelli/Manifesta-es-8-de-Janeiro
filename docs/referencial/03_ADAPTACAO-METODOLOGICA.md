@@ -119,12 +119,12 @@ O Apêndice A.2 (p. 164-165 impressa) exige:
 | conglomerado de mecanismos sistemáticos **e** caso-específicos | os 85 campos `mecanismo_causal` | ✅ — e agora **citável** |
 | mecanismos como instrumentos heurísticos, não entidades a testar | o codebook declara as atribuições como do analista | ✅ |
 | evidência como manifestação observável, não lista de eventos | transcrição literal com folha conferida em todo registro que aponta para PDF (medido em `reports/AUDITORIA-FONTES.md`) | ✅ |
-| **lista declarada das facetas do desfecho** (critério de suficiência) | — | 🔶 **dívida** |
-| **partes conceptualizadas como entidade + atividade** | desigual entre os 85 | 🔶 **dívida** |
-| **explicações alternativas plausíveis confrontadas** | existe em **um** nó, PT-28 | 🔶 **dívida, e é a mesma de Ricks e Liu** |
-| distinção declarada entre partes sistemáticas e não sistemáticas | — | 🔶 **dívida** |
+| **lista declarada das facetas do desfecho** (critério de suficiência) | seis facetas, F1 a F6, em §8 | 🔶 **declarada; aguarda confirmação** |
+| **partes conceptualizadas como entidade + atividade** | 105 de 105 com entidade e atividade, em §8 | ✅ **medida no campo** |
+| **explicações alternativas plausíveis confrontadas** | concorrente declarado em cinco das seis facetas, em §8 | 🔶 **declarada em parte; a escolha dos concorrentes é sua** |
+| distinção declarada entre partes sistemáticas e não sistemáticas | critério em §8 | 🔶 **declarada; classificação pendente** |
 
-> **Quatro dívidas, e nenhuma delas é de dado.** Todas são de **declaração**: exigem escrever o que o codebook já faz, não recodificar o que ele registra. É por isso que a tarefa de redação as absorve.
+> **Quatro dívidas, e nenhuma delas é de dado.** Todas são de **declaração**: exigem escrever o que o codebook já faz, não recodificar o que ele registra. Em 10/12/2026 cada uma foi declarada na §8.
 
 ---
 
@@ -142,12 +142,12 @@ O Apêndice A.2 (p. 164-165 impressa) exige:
 | | |
 |:--|:--|
 | **Glossário e Notas** | não lidos. Os capítulos 4 a 8 foram lidos em 10/12/2026 (§7) |
-| **as quatro dívidas da §4** | todas de declaração, e pertencem à redação |
+| **as quatro dívidas da §4** | declaradas na §8 em 10/12/2026: (ii) medida no campo; (i), (iii) e (iv) aguardam a confirmação do pesquisador |
 | **o Apêndice A.4 como checklist operante** | o projeto pode passar a rodar o checklist da sua própria variante, item por item. Não está feito |
 
 ## 7. Leitura dos capítulos 4 a 8 (10/12/2026)
 
-Lidos integralmente (PDF 53 a 170; página impressa = PDF − 8). A leitura não altera a §3 nem a §4: as quatro dívidas continuam abertas. O que muda é que cada uma agora tem a exigência exata que a obra faz. Os capítulos não trazem a lista de facetas do desfecho nem a de partes do mecanismo; essas listas continuam sendo trabalho do projeto.
+Lidos integralmente (PDF 53 a 170; página impressa = PDF − 8). A leitura não altera a §3 nem a §4. No estado da leitura as quatro dívidas estavam abertas; a declaração que as responde está na §8. O que muda é que cada uma agora tem a exigência exata que a obra faz. Os capítulos não trazem a lista de facetas do desfecho nem a de partes do mecanismo; essas listas continuam sendo trabalho do projeto.
 
 | Dívida da §4 | O que os capítulos 4 a 8 exigem (página impressa) | Estado |
 |:--|:--|:--|
@@ -161,5 +161,35 @@ Lidos integralmente (PDF 53 a 170; página impressa = PDF − 8). A leitura não
 **Imprensa como fonte (cap. 7).** O livro trata o jornal mais como contexto (k) do que como observação (o), salvo quando triangulado com outras fontes (pp. 142-143). Duas fontes que derivam de uma mesma fonte desconhecida não são independentes, e a segunda não acrescenta evidência (p. 133). No PT-38, as duas peças de imprensa atribuem ao STF a mesma cifra, e nenhuma fonte primária foi localizada. Se derivam de uma origem comum, valem como uma só observação. Isso não foi verificado.
 
 **Nesting e seleção (cap. 8).** Confirma o §3.4: a variante caso-cêntrica não se aninha a um desenho misto, e não autoriza inferência cross-case (pp. 69, 144 e 160). Os casos dessa variante são escolhidos pela importância substantiva, não por desenho (p. 145). Os capítulos 4 a 8 não tratam da seleção pela variável dependente, de modo que o §3.5 continua sendo análise do projeto.
+
+## 8. As quatro dívidas da §4, declaradas (10/12/2026)
+
+O que cada uma exige está na §7. Aqui está o que o ledger mede e o que fica como juízo do analista, para confirmação do pesquisador. Os números são contagens do ledger nesta data; o argumento é a declaração.
+
+**(ii) Entidade e atividade — medida no campo.** Os 105 registros têm `ator_grupo` (entidade) e `repertorio_acao` (atividade) preenchidos, e `mecanismo_causal` em todos. A cifra antiga, "desigual entre os 85", estava errada. O que a medição não cobre é a forma em prosa, substantivo e verbo dentro de cada parte. O limite do macro, que a obra admite (p. 50), vale para o desfecho: o aparato estatal aparece como entidade no campo, sem decomposição em órgãos onde a fonte não a traz.
+
+**(i) Facetas do desfecho — declaradas, aguardam confirmação.** Seis facetas, cada uma com os registros de fase T0 e T+1 que a explicam. Os 47 registros T−1 explicam antecedentes e ficam fora da contagem.
+
+- **F1 Contenção no dia**: T0 Resposta tática (5).
+- **F2 Invasão e dano aos prédios**: T0 Execução (11).
+- **F3 Responsabilização penal**: T+1 Resposta judicial (22).
+- **F4 Responsabilização institucional, legislativa e política**: T+1 Resposta institucional (5), legislativa (2), balanço institucional (1) e política (1); T0 política (1); T0/T+1 institucional (1). Total 11.
+- **F5 Desmobilização**: T+1 Efeito de processo (1) e Desarticulação (1). Total 2.
+- **F6 Disputa de enquadramento do desfecho**: T+1 Enquadramento (2), e os registros de contraquadro (C) de outras fases.
+
+Por contagem, nenhuma faceta fica sem explicação: as seis têm ao menos um registro. A adequação da lista é juízo do analista. F5 é a mais frágil, com dois registros.
+
+**(iii) Explicações alternativas — declaradas por faceta; a escolha dos concorrentes aguarda confirmação.** Por palavra-chave, 14 registros mencionam concorrente ou alternativa em `mecanismo_causal` ou `nota_auditoria`. Essa contagem não atende à regra por parte que a obra pede (p. 98). O concorrente que o ledger já confronta em cada faceta:
+
+- **F1**: a justificativa da PMDF de que o público previsto para o dia 8 era menor que o da posse (PT-18, citando o comando).
+- **F2**: a tese de infiltrados como causa da invasão (PT-50A).
+- **F3**: lawfare e perseguição política (PT-03B), e a acusação de "STF ditador" (PT-05).
+- **F4**: o viés político atribuído ao relatório da CPMI, usado pelo MPF para arquivar (PT-63).
+- **F5**: nenhum concorrente confrontado. É a lacuna.
+- **F6**: os próprios quadros de contraquadro (PT-03B, PT-50, PT-50A).
+
+**(iv) Sistemático e não sistemático — critério declarado; classificação pendente.** Parte sistemática é a forma que reaparece em outro evento do mesmo tipo: latência de resposta (PT-41), conversão falha de inteligência em ação, custo penal que desmobiliza (PT-62). Parte não sistemática é o fato sem forma geral, que só existe neste caso: a nomeação de um secretário (PT-18A), a data e as folhas de um acórdão (PT-57), a contagem de ônibus na manhã do dia 8 (PT-22). A classificação dos 105 registros ainda não foi feita; ela vem depois da confirmação do critério.
+
+**Estado.** (ii) medida no campo. (i), (iii) e (iv) declaradas, à espera de confirmação do pesquisador.
 
 **Glossário e Notas** seguem não lidos.

@@ -461,6 +461,23 @@ for _arq in ["AgenciaBrasil_2018-04-07_Prisao-Curitiba_PT-03D.html",
         "Cópia preservada contra link rot. NÃO é fonte primária: serve como evidência de que a "
         "notícia existiu e do que dizia.")
 
+# PT-38 (10/12/2026): duas peças de imprensa de jan/2025, guardadas como EXTRAÇÃO DE
+# DADOS (cifras e atribuição), não como transcrição. A rota declarada aqui é a que a
+# checagem de procedência exige: sem ela, quem conferir esta pesquisa não as acharia.
+PROCEDENCIA["Fontes/09_Arquivamento-web/Jurinews_2025-01-07_Prejuizo-STF_PT-38.md"] = (
+    "Jurinews — jurinews.com.br, página capturada em 10/12/2026 fora do repositório; "
+    "URL: https://jurinews.com.br/brasil/depredacao-do-8-de-janeiro-no-stf-gerou-prejuizo-de-r-12-milhoes-106-itens-sao-imensuraveis/",
+    "extração de dados",
+    "Redação, Jurinews, 07/01/2025, 16h30. Guarda só as cifras e a atribuição; o texto "
+    "integral não é versionado. Relatório primário do STF não localizado.")
+PROCEDENCIA["Fontes/09_Arquivamento-web/Correio-Braziliense_2025-01-08_Prejuizo-STF_PT-38.md"] = (
+    "Correio Braziliense — edição impressa de 08/01/2025, p. A13; PDF da página capturado em "
+    "10/12/2026 fora do repositório; URL: https://edicao.correiobraziliense.com.br/correiobraziliense/"
+    "2025/01/08/0932d3/pdf/A13-CID-0801-DIG.pdf",
+    "extração de dados",
+    "Autoria não identificada no PDF capturado. Guarda só as cifras e a atribuição; o PDF não "
+    "é versionado. Relatório primário do STF não localizado.")
+
 # ACRESCENTADA EM 22/10/2026, rota (b) do item 76, por decisao do pesquisador. E
 # a PRIMEIRA peca do eixo 09 que NAO e do setor publico -- as outras sete sao
 # Agencia Brasil e noticias do STF -- e por isso entra de forma diferente: aqui

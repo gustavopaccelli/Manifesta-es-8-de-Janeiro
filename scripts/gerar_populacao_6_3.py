@@ -23,8 +23,9 @@ saída de main(), para revisão.
 
 Presença. "citado_em_outra_peca" é sim quando uma grafia da pessoa aparece numa
 peça medida (registros PT-63 a PT-80 e páginas da pasta 09 com esses
-identificadores) que não seja fonte de uma das listas em que ela está. Homônimos
-não são desfeitos: uma grafia curta pode casar com outra pessoa.
+identificadores) que não seja fonte de uma das listas em que ela está. Forma
+curta só conta se estiver em FORMAS_DECIDIDAS. Homônimos não são desfeitos: uma
+grafia curta pode casar com outra pessoa.
 
 Uso:  python scripts/gerar_populacao_6_3.py
 A checagem 12 de verificar_integridade.py recalcula a população e falha se a
@@ -53,6 +54,11 @@ ROTULO = "fora do 6.3"
 ORDEM = ["PF", "PGR", "STF"]
 # Peças que são a própria fonte de cada lista: não contam como citação dos seus nomes.
 FONTES = {"PF": {"PT-65", NOTA_PF.name}, "PGR": {"PT-66"}, "STF": {"PT-74", JULGAMENTO.name}}
+# Formas curtas que o pesquisador decidiu contar como grafia de uma pessoa, só na
+# presença (10/12/2026: a carta rogatória de PT-74 nomeia Paulo Renato só como
+# "Paulo Figueiredo"). Não entram na identidade. Chave: nome completo normalizado;
+# cada forma tem de aparecer numa peça medida (guarda em monta()).
+FORMAS_DECIDIDAS = {"paulo renato de oliveira figueiredo filho": ["Paulo Figueiredo"]}
 
 # Subseções do 6.3 por grupo. Individuais: 6.3.1 a 6.3.14 e 6.3.17 a 6.3.24.
 INDIVIDUAIS = {"6.3.%d" % k for k in [*range(1, 15), *range(17, 25)]}
@@ -181,6 +187,7 @@ def pecas_medidas():
 def citado(p, pecas):
     excluidas = set().union(*(FONTES[l] for l in p["grafias"]))
     formas = {" ".join(chaves(g)) for g in p["grafias"].values()} | {" ".join(p["chave"])}
+    formas |= {tira(f) for f in FORMAS_DECIDIDAS.get(" ".join(p["chave"]), [])}
     padroes = [re.compile(r"\b" + re.escape(f) + r"\b") for f in formas]
     return any(pat.search(t) for pid, t in pecas if pid not in excluidas for pat in padroes)
 
@@ -201,6 +208,13 @@ def monta():
             p["dentro"] = True
             if p["chave"] != chaves(l["nome"]):
                 vinculos.append(("61", l["nome"], p["nome"]))
+    nomes = {" ".join(p["chave"]) for p in pessoas}
+    for chave, formas in FORMAS_DECIDIDAS.items():
+        if chave not in nomes:
+            raise ValueError("forma decidida sem pessoa na união: {!r}".format(chave))
+        for f in formas:
+            if not any(tira(f) in t for _, t in pecas):
+                raise ValueError("forma decidida {!r} não aparece em nenhuma peça medida".format(f))
     fora = sorted((p for p in pessoas if not p["dentro"]), key=lambda p: p["chave"])
     for p in fora:
         p["citado"] = citado(p, pecas)

@@ -136,6 +136,12 @@ NO_CORPUS = {
         "Fontes/05_Bibliografia-teorica/"
         "DE-VYDT-KETELAARS_Linking-consensus-to-action_"
         "Social-Movement-Studies-20-4_2020_postprint.pdf",
+    # ACRESCENTADA EM 11/12/2026: a edição de 2013 de Beach e Pedersen, entregue pelo
+    # pesquisador em 21/10. A 2.ª edição, de 2019 (DOI 10.3998/mpub.10072208), é o
+    # mesmo livro e não é citada. CORPUS aqui diz que o arquivo está em Fontes/.
+    "10.3998/mpub.2556282":
+        "Fontes/05_Bibliografia-teorica/"
+        "BEACH-PEDERSEN_Process-Tracing-Methods_Michigan-2013.pdf",
 }
 
 # =============================================================================
@@ -368,8 +374,8 @@ LIDOS = {
         "Fontes/05_Bibliografia-teorica/ALMEIDA_Opportunity-organizations-threat-induced-contention_American-Journal-of-Sociology-109-2_2003.pdf"),
     "10.1080/14742837.2014.947253": (
         "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
-        "Taylor & Francis, integral, 22 p. (PDF), referências inclusas; paginação dos cabeçalhos (7 a 20) NÃO conferida com o fascículo; cite por folha",
-        "Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies_2014.pdf"),
+        "Taylor & Francis, integral, 22 folhas (PDF), referências inclusas; versão on-line, com paginação própria de 1 a 20 (folha = página + 2); citada como 2015 pelo fascículo 14(5), pp. 576-595, segundo o registro do DOI (o arquivo não traz essa paginação); a coluna ano traz a data on-line; cite por folha do PDF",
+        "Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies-14-5_2015.pdf"),
     "10.1177/0267323112441007": (
         "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
         "EJC, integral, 19 folhas (PDF): a folha 1 traz só o bloco de endereços da SAGE, sem texto do artigo; artigo nas folhas 2 a 19 = pp. 117-134; impressa = folha + 115, conferido nas folhas 2 e 19",
@@ -609,7 +615,7 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
         "KRIESI-HUTTER-BOJAR_Contentious-episode-analysis_Mobilization-24-3_2019.pdf",
         "Livro_Process tracing.pdf",
         "MAYNTZ_Mechanisms-in-the-analysis-of-social-macro-phenomena_PSS-34-2_2004.pdf",
-        "MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies_2014.pdf",
+        "MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies-14-5_2015.pdf",
         "McADAM-TARROW-TILLY_Dynamics-of-Contention_Cambridge-2001.pdf",
         "Mobilization_structures_LeapSpace.docx",
         "Political_Process_by_Charles_Tilly_LeapSpace.docx",

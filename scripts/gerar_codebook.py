@@ -1432,17 +1432,17 @@ PROCEDENCIA["Fontes/05_Bibliografia-teorica/ALMEIDA_Opportunity-organizations-th
     "in authoritarian settings. American Journal of Sociology 109(2): 345-400. Versão "
     "publicada, com cabeçalhos da revista na folha 1. SERVE A: contenção induzida por ameaça "
     "e onda de protesto (PT-09 e PT-12 pelo uso declarado na triagem; ficha 4).")
-PROCEDENCIA["Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies_2014.pdf"] = (
+PROCEDENCIA["Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies-14-5_2015.pdf"] = (
     "Entregue pelo pesquisador na raiz do repositório em 11/12/2026 e movido para esta "
     "pasta no mesmo dia. Origem de aquisição não declarada ao projeto. PDF da Taylor & "
     "Francis com carimbo de download da New York University, 30/04/2015, na folha 1. LIDO "
     "INTEGRALMENTE, 22 folhas, com referências",
     "literatura",
-    "MOTTA, Renata (2014). Transnational discursive opportunities and social movement risk "
-    "frames opposing GMOs. Social Movement Studies. DOI 10.1080/14742837.2014.947253. "
-    "Publicado on-line em 13/08/2014. A data do fascículo impresso (2015) veio de busca na "
-    "web, não conferida no arquivo. SERVE A: oportunidade discursiva e quadro de risco "
-    "(ficha 5).")
+    "MOTTA, Renata (2015). Transnational discursive opportunities and social movement risk "
+    "frames opposing GMOs. Social Movement Studies 14(5): 576-595. DOI 10.1080/14742837.2014.947253. "
+    "Publicado on-line em 13/08/2014. O fascículo e as páginas vêm do registro do DOI (Crossref e "
+    "OpenAlex); o PDF é a versão on-line, sem a paginação do fascículo. SERVE A: oportunidade "
+    "discursiva e quadro de risco (ficha 5).")
 
 # QUATRO FONTES DA CAMADA A, entregues pelo pesquisador na raiz em 11/12/2026 e lidas
 # integralmente no mesmo dia. Ancoram registro: docs/analise/16, §14.12.

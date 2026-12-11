@@ -181,7 +181,7 @@ TRIAGEM = [
     ("Framing Processes and Social Movements", 1, "A", "PT-07 e PT-50A: a referência canônica de enquadramento e alinhamento de quadros"),
     ("The Framing Perspective on Social Movements", 1, "A", "PT-07: balanço da perspectiva de enquadramento, posterior ao de 2000"),
     ("Linking Mobilization Frames and Political Opportunities", 1, "A", "PT-07 com PT-03D: quadro de mobilização acoplado à oportunidade política"),
-    ("Protest logics and the mediation opportunity structure", 1, "A", "PT-50A: estrutura de oportunidade de mediação — o mecanismo da recaptura do enquadramento"),
+    ("Protest logics and the mediation opportunity structure", 1, "A", "PT-50A: estrutura de oportunidade de mediação — adaptação parcial à lógica midiática"),
     ("Transnational Discursive Opportunities", 1, "A", "PT-07 e PT-50A: oportunidade discursiva e quadro de risco; ficha 5 já conferida"),
     ("The Missing Link Between Structure and Agency", 1, "A", "PT-01 e PT-05A: o elo entre estrutura de oportunidade e ação; ficha 6 já conferida"),
     ("Opportunity Organizations and Threat", 1, "A", "PT-09 e PT-12: contenção induzida por ameaça e onda de protesto; ficha 4 já conferida"),

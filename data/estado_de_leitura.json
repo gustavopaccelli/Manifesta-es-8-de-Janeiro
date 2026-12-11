@@ -499,6 +499,25 @@
       "estado": "NAO_LIDO",
       "o_que": "entregue pelo pesquisador em 10/12/2026 para a tarefa 10 (análise contextual da conjuntura anterior ao ciclo); não lido ainda; não ancora registro; arquivo parcial, de 21 páginas",
       "registrado_em": "entrega do pesquisador (raiz do repositório, 10/12/2026); movido para Fontes/14 em 11/12/2026"
+    },
+    "Fontes/05_Bibliografia-teorica/ALMEIDA_Opportunity-organizations-threat-induced-contention_American-Journal-of-Sociology-109-2_2003.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 56 p. (PDF); impressa = PDF + 344 (folhas 345-400); lida em 11/12/2026",
+      "registrado_em": "docs/analise/16_CAMADA-A-MOBILIZATION.md",
+      "termos": [
+        "Almeida (2003)",
+        "Almeida 2003"
+      ]
+    },
+    "Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies_2014.pdf": {
+      "estado": "LIDO_INTEGRAL",
+      "o_que": "integral, 22 p. (PDF), referências inclusas; paginação dos cabeçalhos (7 a 20) não conferida com o fascículo; lida em 11/12/2026",
+      "registrado_em": "docs/analise/16_CAMADA-A-MOBILIZATION.md",
+      "termos": [
+        "Motta (2014)",
+        "Motta (2015)",
+        "Renata Motta"
+      ]
     }
   },
   "fora_do_corpus": {

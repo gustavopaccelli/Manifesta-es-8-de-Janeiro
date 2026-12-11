@@ -360,6 +360,16 @@ LIDOS = {
         "07/12",
         "capítulo 8 integral, folhas 194-224 de 369 (PDF), impressa = PDF - 21 (pp. 173-203; offset medido em 15 folhas), paginação impressa NÃO conferida, cite por folha. Oliver e Myers (2003), 'Networks, Diffusion, and Cycles of Collective Action', em Diani e McAdam (eds.), Social Movements and Networks. NÃO LIDAS as demais partes do volume (369 p.)",
         "Fontes/Artigos/diani2003.pdf"),
+    # ACRESCENTADOS EM 11/12/2026: entregues pelo pesquisador na raiz e lidos
+    # integralmente no mesmo dia. A folha n do PDF de Almeida é a página n+344.
+    "10.1086/378395": (
+        "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
+        "AJS, integral, 56 p. (PDF); impressa = PDF + 344 (folhas 345-400), conferido nas folhas 1 e 2",
+        "Fontes/05_Bibliografia-teorica/ALMEIDA_Opportunity-organizations-threat-induced-contention_American-Journal-of-Sociology-109-2_2003.pdf"),
+    "10.1080/14742837.2014.947253": (
+        "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
+        "Taylor & Francis, integral, 22 p. (PDF), referências inclusas; paginação dos cabeçalhos (7 a 20) NÃO conferida com o fascículo; cite por folha",
+        "Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies_2014.pdf"),
 }
 
 # Impedimento declarado, para a conta não sugerir que só falta querer.
@@ -367,6 +377,15 @@ IMPEDIDOS = {
     "10.1017/CBO9780511813245": "varredura sem camada de texto, 2 págs. por folha",
     "10.1086/226464": "referência sem arquivo coletado",
     "10.1002/9780470674871.wbespm127.pub2": "revisão de 2022; não está no volume de 2013",
+}
+
+# Rota declarada que o depósito não cumpre: o registro aponta um PDF, e o PDF é só a
+# capa (1 folha, 1.348 caracteres, medido em 27/11/2026; docs/analise/16, §14.4). A
+# rota passa a VITRINE: o registro diz "acesso aberto" e não devolve o texto.
+# ponytail: declarado à mão. O teto é não abrir e medir o PDF automaticamente; o
+# caminho de melhoria é medir páginas e caracteres no passo de coleta.
+DEPOSITO_VAZIO = {
+    "10.1177/0267323112441007": "LSE: 1 folha de capa; o artigo não está no depósito",
 }
 
 
@@ -499,7 +518,7 @@ def rota(linha, reg):
         return "CORPUS"
     if not reg.get("achado"):
         return "FECHADO"
-    if reg["pdf_url"]:
+    if reg["pdf_url"] and linha["doi"] not in DEPOSITO_VAZIO:
         return "ABERTO"
     if reg["is_oa"]:
         return "VITRINE"
@@ -560,6 +579,9 @@ def carregar():
 BASE_ARQUIVOS_POR_DIRETORIO = {
     "Fontes/05_Bibliografia-teorica": (
         "ALIMI-BOSI-DEMETRIOU_Relational-dynamics-processes-of-radicalization_Mobilization-17-1_2012.pdf",
+        # ACRESCENTADO EM 11/12/2026: ALMEIDA (2003) e MOTTA (2014), entregues pelo
+        # pesquisador na raiz e lidos integralmente; declarados em LIDOS na mesma data.
+        "ALMEIDA_Opportunity-organizations-threat-induced-contention_American-Journal-of-Sociology-109-2_2003.pdf",
         "BEACH-PEDERSEN_Process-Tracing-Methods_Michigan-2013.pdf",
         "BEISSINGER_Mechanisms-of-Maidan_Mobilization-16-1_2011.pdf",
         "BROER-DUYVENDAK_Discursive-opportunities-feeling-rules_Mobilization-14-3_2009.pdf",
@@ -577,6 +599,7 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
         "KRIESI-HUTTER-BOJAR_Contentious-episode-analysis_Mobilization-24-3_2019.pdf",
         "Livro_Process tracing.pdf",
         "MAYNTZ_Mechanisms-in-the-analysis-of-social-macro-phenomena_PSS-34-2_2004.pdf",
+        "MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies_2014.pdf",
         "McADAM-TARROW-TILLY_Dynamics-of-Contention_Cambridge-2001.pdf",
         "Mobilization_structures_LeapSpace.docx",
         "Political_Process_by_Charles_Tilly_LeapSpace.docx",
@@ -776,11 +799,15 @@ def autoteste():
     assert rota({"doi": "x"}, {"achado": True, "is_oa": True, "pdf_url": ""}) == "VITRINE"
     assert rota({"doi": "x"}, {"achado": True, "is_oa": True, "pdf_url": "u"}) == "ABERTO"
     assert rota({"doi": "x"}, {"achado": False}) == "FECHADO"
+    # O depósito vazio: registro com PDF que é só capa não pode dar ABERTO.
+    assert rota({"doi": "10.1177/0267323112441007"},
+                {"achado": True, "is_oa": True, "pdf_url": "u"}) == "VITRINE"
 
     # Todo DOI declarado em FICHAS, LIDOS ou IMPEDIDOS tem de estar na camada A;
     # senão a conta de estado divide um universo que não é o dela.
     dois = {r["doi"] for r in linhas}
-    for nome, d in (("FICHAS", FICHAS), ("LIDOS", LIDOS), ("IMPEDIDOS", IMPEDIDOS)):
+    for nome, d in (("FICHAS", FICHAS), ("LIDOS", LIDOS), ("IMPEDIDOS", IMPEDIDOS),
+                    ("DEPOSITO_VAZIO", DEPOSITO_VAZIO)):
         for doi in d:
             assert doi in dois, "{} declara DOI fora da camada A: {}".format(nome, doi)
 

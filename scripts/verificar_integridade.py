@@ -508,7 +508,11 @@ def main():
         # entregues pelo pesquisador em 10/12/2026 e NAO LIDOS (NAO_LIDO em
         # data/estado_de_leitura.json): Solano (189 p.) e Campos Mello (21 p., arquivo
         # parcial). Documental segue 25 / 7.092.
-        BASE = (98, 14384, 25, 7092)
+        # 98 -> 100 PDFs, 14.384 -> 14.462 paginas: entram ALMEIDA (2003, 56 p.) e
+        # MOTTA (2014, 22 p.), entregues pelo pesquisador em 11/12/2026 e LIDOS
+        # integralmente na mesma data. Ficam em Fontes/05, bibliografia teorica, fora
+        # da documental. Documental segue 25 / 7.092.
+        BASE = (100, 14462, 25, 7092)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "

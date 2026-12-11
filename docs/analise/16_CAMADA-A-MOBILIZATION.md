@@ -518,6 +518,8 @@ A §11 deixou um limite escrito: **o lado do tratamento está ancorado folha por
 - **Almeida (2003)**, *Opportunity Organizations and Threat-Induced Contention*, AJS — serve a **PT-09 e PT-12**. `bronze`, versão publicada, **403 na Chicago**.
 - As duas da **SAGE** em vitrine — *Subnational State Capacity* (2020), `hybrid` CC BY, e *Anti-refugee Mobilization* (2018), `gold` CC BY-NC — **403 nas duas**. **São licenças que autorizam a cópia e um servidor que não a entrega**: o limite aqui não é de licença nem de assinatura, é de borda.
 
+> **Atualização de 11/12/2026:** Almeida (2003) saiu desta lista. O pesquisador entregou o PDF da versão publicada, e a leitura integral está em §14.11.
+
 ### 14.6 Um erro meu de atribuição, pego pelo próprio arquivo
 
 Eu nomeei o arquivo obtido como `vanlaer-2020-...`. **A autoria é De Vydt e Ketelaars**, e está declarada na folha 1 do depósito. **O sobrenome que eu usei não vinha de lugar nenhum da minha medição** — nem do CSV da triagem, que traz título e veículo e não traz autor, nem do OpenAlex, que eu não havia consultado por autoria. Corrigido antes de a peça entrar no corpus.
@@ -660,6 +662,15 @@ Quatro células saíram erradas, e a causa é a mesma de sempre nesta sequência
 > **Um erro meu de ferramenta, pego pela regra da casa.** O escritor que atualizou a mensagem do autoteste usou `pathlib.write_text`, que **no Windows grava CRLF** — e o arquivo é LF. O diff foi a **989 inserções / 945 remoções para uma mudança de três linhas**, matando a legibilidade. **Pego pelo `git diff --numstat` contra o tamanho da mudança**, que é exatamente a conferência que a lição de 27/10/2026 manda fazer, e convertido de volta. **Segunda vez em dois dias** — a primeira foi em `data/estado_de_leitura.json`, e lá o conserto ficou escrito dentro do próprio script.
 
 ---
+
+### 14.11 Almeida e Motta, lidas integralmente — 11/12/2026
+
+**O pesquisador entregou os dois PDFs na raiz do repositório em 11/12/2026**, e eles foram para `Fontes/05_Bibliografia-teorica/` no mesmo dia. Leitura integral, nesta ordem:
+
+- **Almeida (2003)**, *Opportunity organizations and threat-induced contention*, AJS 109(2): 345–400. PDF de 56 folhas; a folha *n* é a página *n* + 344, conferido nos cabeçalhos das folhas 1 e 2. A tese: em El Salvador dos anos 1960, a abertura institucional e as eleições competitivas produziram organizações civis nos setores trabalhista, educacional e eclesial. Essas organizações sobreviveram à fraude de 1972, e as ameaças atribuídas ao Estado (crise econômica, perda de direitos, repressão) as radicalizaram: a segunda onda, de 1977 a 1981, respondeu a ameaças, não à abertura. Dados: 4.151 eventos de protesto, 1962–1981, de *La Prensa Gráfica*.
+- **Motta (2014)**, *Transnational discursive opportunities and social movement risk frames opposing GMOs*, *Social Movement Studies*. PDF de 22 folhas, com referências; publicado on-line em 13/08/2014. Analisa a imprensa da Argentina, do Brasil e do México em 2009–2010. A oportunidade discursiva transnacional chega à mídia, mas a imprensa de referência dá espaço a atores da rede de bio-hegemonia e trata o risco como residual; a mídia alternativa abre espaço a movimentos e cientistas. No caso do arroz transgênico brasileiro, a objeção veio de atores pró-biotecnologia, como a EMBRAPA e produtores de arroz. O modelo exploratório está na Tabela 5.
+
+**O que isto não faz.** Não toca o ledger, nem decide a edição de Beach, nem o ano de Motta: 2014, pela publicação on-line, ou 2015, pelo fascículo impresso, que veio de busca na web e não foi conferido no arquivo. Cammaerts (2012) continua não lido; o único PDF que o depósito dá é a capa (§14.4). Os usos declarados na triagem (PT-07, PT-09, PT-12, PT-50A) não foram conferidos contra o ledger, que não cita essas obras.
 
 ## 15. De Vydt e Ketelaars (2020) — o alinhamento de quadros, medido: o efeito existe, é mediado e é pequeno — 02/12/2026
 

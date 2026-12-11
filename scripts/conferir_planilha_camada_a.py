@@ -23,8 +23,8 @@ import localizar_camada_a as loc
 
 def main():
     linhas = loc.carregar()
-    if len(linhas) != 43:
-        print("FALHA: a camada A tem {} itens, não 43 (o gerador aborta com esta contagem)"
+    if len(linhas) != 44:  # 43 -> 44 em 11/12/2026, com a obra de 2016
+        print("FALHA: a camada A tem {} itens, não 44 (o gerador aborta com esta contagem)"
               .format(len(linhas)))
         return 1
     guardado = loc.cache_lido()

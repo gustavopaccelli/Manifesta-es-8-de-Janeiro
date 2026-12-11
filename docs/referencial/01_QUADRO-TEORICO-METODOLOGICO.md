@@ -11,6 +11,7 @@
 | Collier (2011) | impressa = PDF + 822 |
 | Ricks e Liu (2018) | impressa = PDF + 841 |
 | Beach e Pedersen (2013) | impressa = PDF − 8 |
+| Beach e Pedersen (2016) | impressa = PDF − 8, medido em 11/12/2026 |
 | *Wiley-Blackwell Encyclopedia* (2013) | numeração impressa própria por verbete |
 
 ---

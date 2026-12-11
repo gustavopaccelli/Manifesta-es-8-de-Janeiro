@@ -194,3 +194,51 @@ Por contagem, nenhuma faceta fica sem explicação: as seis têm ao menos um reg
 **Estado.** (i) e (iii) confirmadas pelo pesquisador em 10/12/2026. (ii) medida no campo. (iv) decidida pelo pesquisador em 11/12/2026, no sentido de candidata; nenhuma parte declarada ainda. As frases de PT-62 e PT-52 foram reescritas para afirmar as duas vias; o nome de PT-62 e o parágrafo de rivais ficam para revisão.
 
 **Glossário e Notas** seguem não lidos.
+
+## 9. A segunda obra, de 2016: categorização própria e aplicação ao modelo (11/12/2026)
+
+A pergunta foi se as duas obras de Beach e Pedersen que o projeto tinha à mão eram o mesmo livro em edições diferentes. Não são. A de 2013 é *Process-Tracing Methods: Foundations and Guidelines* (DOI `10.3998/mpub.2556282`), a edição do corpus desde 21/10. A de 2016 é *Causal Case Study Methods: Foundations and Guidelines for Comparing, Matching, and Tracing* (DOI `10.3998/mpub.6576809`), com mesma autoria e mesma editora, mas título, sumário e tese próprios. A 2.ª edição, de 2019 (DOI `10.3998/mpub.10072208`), é a de 2013 e não foi comparada texto a texto.
+
+A de 2016 entrou no corpus em 11/12/2026, entregue pelo pesquisador. A procedência da cópia não está verificada e a editora não foi consultada; o registro de procedência diz isso. A leitura foi **em partes** (§9.5). A paginação segue impressa = PDF − 8, medida nos capítulos 1, 2, 8, 9 e 10.
+
+### 9.1 O que cada obra propõe
+
+| | Edição de 2013 | Obra de 2016 |
+|:--|:--|:--|
+| Unidade de categorização | a finalidade da análise, dentro do rastreio de processo | o tipo de afirmação causal e a posição ontológica, antes do método |
+| Categorias centrais | três variantes do rastreio, pela finalidade: explicar um desfecho (centrada no caso), construir teoria e testar teoria (pp. 9–10 impressas) | três métodos, comparativo, congruência e rastreio de processo, ligados a quatro tipos de explicação causal (cap. 3, figura 3.1, pp. 62–63 impressas) |
+| Variantes | três, no rastreio | quatro na congruência e quatro no rastreio: as três de 2013 mais refinar teoria (pp. 269, 302–303 impressas) |
+| Testes | os quatro testes (*straw-in-the-wind*, *hoop*, *smoking gun* e *doubly decisive*) como tipologia do peso probatório, atribuídos a Van Evera (1997) (pp. 99–107 impressas) | o tipo de teste não define o método (p. 269 impressa); a congruência usa teste singular e teste de conjunto (pp. 273–274); *hoop* e *smoking gun* aparecem como termos de inferência, com *hoop* atribuído a Van Evera (p. 287) |
+| Singular | a forma parcimoniosa do mecanismo, em oposição ao conglomerado específico do caso (p. 32 impressa) | tipo de afirmação causal, compatível com congruência e rastreio (pp. 42–44) |
+| Evidência | não verificado nesta leitura | duas categorias: evidência de diferença e evidência mecanística (pp. 159–160) |
+
+### 9.2 Diferenças que mudam a leitura do projeto
+
+1. **Explicar desfecho não pertence a um método só.** Em 2013 é variante do rastreio. Em 2016 é uma finalidade que a congruência (p. 275 impressa) e o rastreio (pp. 308–309 impressas) podem perseguir. O que separa os dois é o entendimento do mecanismo: minimalista na congruência, de sistema no rastreio (pp. 270–271).
+2. **Singular não é método.** Em 2016, singular e regular são tipos de afirmação, compatíveis com os dois métodos que trabalham com mecanismo (pp. 42–44). Em 2013 o mesmo termo descreve a forma do mecanismo. São sentidos diferentes, e a obra de 2016 não atribui a singularidade ao rastreio de modo exclusivo.
+3. **Testes não definem o método.** Em 2013 os quatro testes são a tipologia central. Em 2016, o tipo de teste não define o método (p. 269 impressa), e o livro diz isso ao criticar a identificação do rastreio com dois tipos de teste. *Hoop* e *smoking gun* permanecem como termos de inferência.
+4. **O rastreio tem quatro variantes em 2016**, com refinar teoria acrescida (pp. 302–303 impressas).
+5. **A suficiência depende de uma posição sobre a ciência.** Em 2016, afirmar suficiência dentro do caso só é possível sob a posição pragmática ou analítica, que sustenta explicar desfecho na congruência (p. 273 impressa) e no rastreio (p. 308 impressa). Em 2013 a suficiência já é o objetivo da variante (§2 deste documento).
+
+### 9.3 Aplicação ao modelo
+
+1. **A variante continua sendo explicar desfecho no rastreio.** A obra de 2016 define a mesma variante (pp. 308–309 impressas) e a mesma exigência de mecanismo desdobrado. O checklist da §2 e o Apêndice A continuam sendo de 2013, porque só ali eles existem.
+2. **A congruência que explica desfecho fica como alternativa, não como método do projeto.** Ela produz evidência mecanística mais fraca, porque o mecanismo é minimalista (pp. 271–273 impressas). O projeto não a usa para inferências que dependem do mecanismo desdobrado.
+3. **A atribuição de singularidade da doc 09 fica corrigida.** O livro de 2016 chama de nível de operação o caso único (pp. 159–160 impressas), não a singularidade, e a singularidade é compartilhada pela congruência (pp. 42–44). A errata está na doc 09.
+4. **PT-28 não muda de classe de teste, mas muda o apoio que o texto dá ao teste.** A obra de 2016 atribui *hoop* a Van Evera (p. 287 impressa) e diz que o tipo de teste não define o método (p. 269 impressa). A advertência de necessidade da §3.3 continua valendo; o que sai é a ideia de que o teste define a variante.
+5. **A obra de 2016 entra como segunda âncora metodológica**, com uso restrito a três pontos: a definição de explicar desfecho no rastreio e na congruência, a separação entre singular e regular, e a posição pragmática que a suficiência exige. Não substitui a de 2013, que é a fonte do checklist.
+
+### 9.4 Para o pesquisador decidir
+
+- Se o marco declara a posição pragmática que a suficiência exige (§9.2, item 5). Não verifiquei o texto do marco para isso nesta leitura.
+- Se a justificativa de PT-28 passa a apresentar o *hoop test* como teste de inferência, e não como o que define a variante.
+- Se a quarta variante de 2016, refinar teoria, tem lugar no projeto. Nesta leitura, não tem.
+- Se a obra de 2016 deve ser substituída por cópia da editora ou de biblioteca, dada a procedência não verificada da cópia entregue.
+
+### 9.5 O que foi lido e o que não foi
+
+Lido em partes, na obra de 2016: caps. 1.1 e 1.3, com trecho de 1.2; 2.5; 3.1 e 3.2 até o início da assimetria; 6.2; 8.1 a 8.4 (8.4 em parte); 9.1, o trecho final de 9.3, 9.4, o início de 9.5 e o início de 9.6; 10.1 no trecho final e 10.2.
+
+Não lidos: caps. 2.1 a 2.4 e 2.6; 3.3 a 3.6; caps. 4 e 5; 6.1 e 6.3 a 6.10; cap. 7; 8.5 a 8.9; 9.2; o restante de 9.5 e 9.6; 9.7 a 9.9; 10.3 e 10.4; Notas e Referências.
+
+**Estado.** As afirmações de §9.1 e §9.2 saem das partes lidas. A classificação de 2016 **não é a classificação completa do livro**: o comparativo (cap. 7) e a conceitualização e medição (caps. 4 e 5) não entraram.

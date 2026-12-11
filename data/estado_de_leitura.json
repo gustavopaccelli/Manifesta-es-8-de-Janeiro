@@ -553,6 +553,17 @@
         "Waldner (2015)",
         "Waldner 2015"
       ]
+    },
+    "Fontes/05_Bibliografia-teorica/BEACH-PEDERSEN_Causal-Case-Study-Methods_Michigan-2016.pdf": {
+      "estado": "LIDO_PARCIAL",
+      "o_que": "lido em partes: caps. 1.1 e 1.3, com trecho de 1.2; 2.5; 3.1 e 3.2 ate o inicio da assimetria; 6.2; 8.1 a 8.4 (8.4 em parte); 9.1, trecho final de 9.3, 9.4, inicio de 9.5 e inicio de 9.6; 10.1 (trecho final) e 10.2. NAO LIDOS: caps. 2.1 a 2.4 e 2.6, 3.3 a 3.6, caps. 4 e 5, caps. 6.1 e 6.3 a 6.10, cap. 7, 8.5 a 8.9, 9.2, o restante de 9.5 e 9.6, 9.7 a 9.9, 10.3 e 10.4, Notas e Referencias; offset impressa = PDF - 8",
+      "registrado_em": "docs/referencial/03_ADAPTACAO-METODOLOGICA.md",
+      "termos": [
+        "Beach e Pedersen (2016)",
+        "Beach & Pedersen (2016)",
+        "Beach and Pedersen (2016)",
+        "Causal Case Study Methods"
+      ]
     }
   },
   "fora_do_corpus": {
@@ -560,7 +571,6 @@
     "BENFORD e SNOW (2000)": "PENDENTE e closed na camada A, sem depósito em repositório algum. Era o que `marco_teorico` declarava até 21/10/2026; hoje é referência de genealogia",
     "SNOW et al. (1986)": "a fonte dos quatro tipos de alinhamento de quadros, atribuídos pelo capítulo de 2019. Citá-los como de 1986 seria asserção sem leitura",
     "TILLY e TARROW (2007)": "o vocabulário que PT-03D atribuía até 21/10/2026. Não está no corpus",
-    "BEACH e PEDERSEN (2016)": "a 2. ed.; o corpus tem a de 2013",
     "WALDNER (2015)": "editor barrado; ficha 9, metadado só",
     "TARROW, verbete Mechanisms .pub2 (2022)": "revisão que não está no volume de 2013 do corpus"
   }

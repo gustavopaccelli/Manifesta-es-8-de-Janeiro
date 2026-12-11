@@ -549,6 +549,21 @@ PROCEDENCIA["Fontes/05_Bibliografia-teorica/McADAM-TARROW-TILLY_Dynamics-of-Cont
 # lacuna que a frente F12 havia MEDIDO no dia anterior: nenhuma edicao de Beach e
 # Pedersen estava no corpus, e a ancora metodologica declarada do projeto era a
 # unica que nao se podia citar por folha. O obstaculo de OBTENCAO da rota (B) do
+# ACRESCENTADA EM 11/12/2026: a obra de 2016, que NAO e a edicao de 2013. Lida em
+# partes na mesma data; a leitura esta no registro de leitura e na secao 9 de
+# docs/referencial/03_ADAPTACAO-METODOLOGICA.md.
+PROCEDENCIA["Fontes/05_Bibliografia-teorica/BEACH-PEDERSEN_Causal-Case-Study-Methods_Michigan-2016.pdf"] = (
+    "Arquivo entregue pelo pesquisador na pasta raiz do projeto em 11/12/2026. "
+    "Procedência da cópia não verificada: a editora não foi consultada.",
+    "bibliografia",
+    "BEACH, D.; PEDERSEN, R. B. 'Causal Case Study Methods: Foundations and Guidelines "
+    "for Comparing, Matching, and Tracing'. Ann Arbor: The University of Michigan Press, "
+    "2016. DOI 10.3998/mpub.6576809. 455 folhas de PDF, com camada de texto. PAGINAÇÃO MEDIDA EM "
+    "11/12/2026 pelo rodapé de composição: offset ÚNICO de impressa = PDF − 8 nos capítulos "
+    "conferidos (p. 7 na folha 15; p. 42 na 50; p. 269 na 277; p. 302 na 310; p. 338 na 346). "
+    "SERVE A: categorização própria de métodos, variantes e testes; distinção entre explicar "
+    "desfecho em congruência e em rastreio de processo.",
+)
 # item 72 deixa de existir; o de LEITURA permanece, e esta declarado.
 PROCEDENCIA["Fontes/05_Bibliografia-teorica/BEACH-PEDERSEN_Process-Tracing-Methods_Michigan-2013.pdf"] = (
     "Arquivo fornecido pelo pesquisador, anexado à conversa em 21/10/2026",

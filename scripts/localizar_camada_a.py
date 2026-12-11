@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-Onde ler cada um dos 43 itens da camada A — o passo que antecede a leitura.
+Onde ler cada um dos 44 itens da camada A — o passo que antecede a leitura.
 
 Passo 3 do encaminhamento do item 11.3 da agenda (tarefa 17 da "Ordem de
 ataque") começa aqui. A triagem de `scripts/triar_dois.py` disse *quais* obras
@@ -14,7 +14,7 @@ disso não sobrevive à leitura — as dez fichas de
 `docs/analise/08_BIBLIOGRAFIA-METODOLOGICA.md` nomeiam quatro modos de falha,
 e a segunda leva de 29/09 nomeou um quinto. Este script não lê nenhuma obra. Ele
 responde a pergunta anterior: **desta lista, o que eu consigo abrir?** A resposta
-divide os 43 em rotas de acesso, e só a primeira delas permite ficha hoje.
+divide os 44 em rotas de acesso, e só a primeira delas permite ficha hoje.
 
 O TERCEIRO REGISTRO, E O QUE ELE ACRESCENTA. A verificação de 29/09 usou dois
 eixos — o DOI resolve (CrossRef, DataCite) e o título registrado casa com o
@@ -142,6 +142,12 @@ NO_CORPUS = {
     "10.3998/mpub.2556282":
         "Fontes/05_Bibliografia-teorica/"
         "BEACH-PEDERSEN_Process-Tracing-Methods_Michigan-2013.pdf",
+    # ACRESCENTADA EM 11/12/2026: a obra de 2016, que NAO e a edicao de 2013
+    # (outro livro, mesma autoria e editora). Entregue pelo pesquisador na raiz
+    # do projeto e lida em partes na mesma data.
+    "10.3998/mpub.6576809":
+        "Fontes/05_Bibliografia-teorica/"
+        "BEACH-PEDERSEN_Causal-Case-Study-Methods_Michigan-2016.pdf",
 }
 
 # =============================================================================
@@ -157,6 +163,7 @@ NO_CORPUS = {
 # projeto para "verificado"; nem toda ficha é leitura integral.
 FICHAS = {
     "10.3998/mpub.2556282": "ficha 1 — Beach & Pedersen, edição do corpus (2013), citada desde 11/12/2026",
+    "10.3998/mpub.6576809": "ficha 1B — Beach & Pedersen, Causal Case Study Methods (2016), obra distinta da de 2013; lida em partes em 11/12/2026",
     "10.1086/392759": "ficha 2 — Machamer, Darden & Craver",
     "10.1177/0267323112441007": "ficha 3 — Cammaerts",
     "10.1086/378395": "ficha 4 — Almeida",
@@ -598,6 +605,8 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
         # ACRESCENTADO EM 11/12/2026: ALMEIDA (2003) e MOTTA (2014), entregues pelo
         # pesquisador na raiz e lidos integralmente; declarados em LIDOS na mesma data.
         "ALMEIDA_Opportunity-organizations-threat-induced-contention_American-Journal-of-Sociology-109-2_2003.pdf",
+        # ACRESCENTADO EM 11/12/2026: a obra de 2016, lida em partes na mesma data.
+        "BEACH-PEDERSEN_Causal-Case-Study-Methods_Michigan-2016.pdf",
         "BEACH-PEDERSEN_Process-Tracing-Methods_Michigan-2013.pdf",
         "BEISSINGER_Mechanisms-of-Maidan_Mobilization-16-1_2011.pdf",
         "BROER-DUYVENDAK_Discursive-opportunities-feeling-rules_Mobilization-14-3_2009.pdf",
@@ -811,7 +820,8 @@ def autoteste():
     assert normalizar("<i>Event</i> Catalogs, as Theories") == "event catalogs as theories"
 
     linhas = carregar()
-    assert len(linhas) == 43, "a camada A tem 43 itens; achei {}".format(len(linhas))
+    # 43 -> 44 em 11/12/2026: entra a obra de 2016 (Causal Case Study Methods), lida em partes.
+    assert len(linhas) == 44, "a camada A tem 44 itens; achei {}".format(len(linhas))
 
     for doi, caminho in NO_CORPUS.items():
         assert (RAIZ / caminho).exists(), "arquivo declarado no corpus nao existe: " + caminho
@@ -1007,7 +1017,7 @@ def autoteste():
     finally:
         NO_CORPUS[_doi_nos_dois] = _guardado
 
-    print("autoteste OK — 43 itens, normalizador, as quatro rotas, os quatro "
+    print("autoteste OK — 44 itens, normalizador, as quatro rotas, os quatro "
           "estados, as duas guardas de declaracao (disco e LIDOS), o contrato do "
           "cache e dez provas negativas")
 
@@ -1075,8 +1085,8 @@ def main():
         return 0
 
     linhas = carregar()
-    if len(linhas) != 43:
-        print("ABORTA: a camada A tem {} itens, nao 43".format(len(linhas)))
+    if len(linhas) != 44:
+        print("ABORTA: a camada A tem {} itens, nao 44".format(len(linhas)))
         return 1
 
     guardado = cache_lido()
@@ -1094,7 +1104,7 @@ def main():
         print("consultei {} DOIs no OpenAlex; {} vieram do cache".format(
             len(novos), len(linhas) - len(novos)))
     else:
-        print("todos os 43 vieram do cache de {}".format(CACHE.relative_to(RAIZ)))
+        print("todos os 44 vieram do cache de {}".format(CACHE.relative_to(RAIZ)))
 
     saida, divergencias = montar_planilha(linhas, guardado)
     contagem = {"CORPUS": 0, "ABERTO": 0, "VITRINE": 0, "FECHADO": 0}
@@ -1145,7 +1155,7 @@ def main():
     # Legivel e o que tem camada de texto: CORPUS e ABERTO menos o IMPEDIDO, que e arquivo
     # sem texto (o Tarrow de 2009). Somar a rota contava esse arquivo como legivel.
     legiveis = sum(1 for d in saida if d["rota"] in ("CORPUS", "ABERTO") and d["estado"] != "IMPEDIDO")
-    print("Legíveis hoje: **{}** dos 43.".format(legiveis))
+    print("Legíveis hoje: **{}** dos 44.".format(legiveis))
     print("Planilha: {}".format(SAIDA.relative_to(RAIZ)))
 
     if divergencias:

@@ -2,20 +2,20 @@
 
 > **Peça gerada por `scripts/gerar_registro_leitura.py`. Não edite à mão.** É a resposta a um defeito com data: em 21/10/2026 eu relatei seis verbetes como *"lidos-a-ler"* e **os seis estavam lidos**, porque copiei uma lista de 30/09 do documento que **pedia** a leitura em vez de abrir o que a **registrava**. O estado de leitura vivia em prosa espalhada por sete documentos, e nada no ciclo conferia.
 
-**138 peças no corpus. 82 com estado MEDIDO, 56 com estado DECLARADO.**
+**139 peças no corpus. 82 com estado MEDIDO, 57 com estado DECLARADO.**
 
 ## 1. Como o estado é estabelecido — e a maior parte não é declarada
 
 | Origem | Quantas | Como |
 |:--|--:|:--|
 | **MEDIDO** | 82 | a peça **ancora registro** com `fonte_pagina`, e o passo 9 do ciclo confere a transcrição contra a folha do PDF. Leitura parcial **demonstrável**, não afirmada |
-| **DECLARADO** | 56 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
+| **DECLARADO** | 57 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
 
 | Estado | Peças |
 |:--|--:|
 | `ILEGIVEL` | 1 |
 | `LIDO_INTEGRAL` | 39 |
-| `LIDO_PARCIAL` | 96 |
+| `LIDO_PARCIAL` | 97 |
 | `NAO_LIDO` | 2 |
 
 **Vocabulário.** `LIDO_INTEGRAL` · `LIDO_PARCIAL`, com o que foi lido · `NAO_LIDO` · `ILEGIVEL`, no corpus e sem camada de texto · `NAO_DECLARADO`, quando **nenhum documento do repositório registra o estado** — é confissão, não suposição.
@@ -56,6 +56,7 @@
 | `STF_Pet-14129_Decisao-Prisao-Preventiva_2025-11-22.pdf` | 17 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 8 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `ALIMI-BOSI-DEMETRIOU_Relational-dynamics-processes-of-radicalization_Mobilization-17-1_2012.pdf` | 20 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 7 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `ALMEIDA_Opportunity-organizations-threat-induced-contention_American-Journal-of-Sociology-109-2_2003.pdf` | 56 | **LIDO_INTEGRAL** | DECLARADO | integral, 56 p. (PDF); impressa = PDF + 344 (folhas 345-400); lida em 11/12/2026 | docs/analise/16_CAMADA-A-MOBILIZATION.md |
+| `BEACH-PEDERSEN_Causal-Case-Study-Methods_Michigan-2016.pdf` | 455 | **LIDO_PARCIAL** | DECLARADO | lido em partes: caps. 1.1 e 1.3, com trecho de 1.2; 2.5; 3.1 e 3.2 ate o inicio da assimetria; 6.2; 8.1 a 8.4 (8.4 em parte); 9.1, trecho final de 9.3, 9.4, inicio de 9.5 e inicio de 9.6; 10.1 (trecho final) e 10.2. NAO LIDOS: caps. 2.1 a 2.4 e 2.6, 3.3 a 3.6, caps. 4 e 5, caps. 6.1 e 6.3 a 6.10, cap. 7, 8.5 a 8.9, 9.2, o restante de 9.5 e 9.6, 9.7 a 9.9, 10.3 e 10.4, Notas e Referencias; offset impressa = PDF - 8 | docs/referencial/03_ADAPTACAO-METODOLOGICA.md |
 | `BEACH-PEDERSEN_Process-Tracing-Methods_Michigan-2013.pdf` | 208 | **LIDO_PARCIAL** | DECLARADO | capítulos 1 a 8 (p. 1-161 impressas) e Apêndice A (p. 163-170); Glossário e Notas não lidos; caps. 4 a 8 lidos em 10/12/2026; offset impressa = PDF − 8 | docs/referencial/03_ADAPTACAO-METODOLOGICA.md |
 | `BEISSINGER_Mechanisms-of-Maidan_Mobilization-16-1_2011.pdf` | 19 | **LIDO_INTEGRAL** | DECLARADO | integral, 19 folhas; offset impressa = PDF + 24 | docs/analise/16_CAMADA-A-MOBILIZATION.md |
 | `BROER-DUYVENDAK_Discursive-opportunities-feeling-rules_Mobilization-14-3_2009.pdf` | 20 | **LIDO_INTEGRAL** | DECLARADO | integral, 20 folhas; offset impressa = PDF + 336 | docs/analise/16_CAMADA-A-MOBILIZATION.md |
@@ -182,7 +183,6 @@
 | **BENFORD e SNOW (2000)** | PENDENTE e closed na camada A, sem depósito em repositório algum. Era o que `marco_teorico` declarava até 21/10/2026; hoje é referência de genealogia |
 | **SNOW et al. (1986)** | a fonte dos quatro tipos de alinhamento de quadros, atribuídos pelo capítulo de 2019. Citá-los como de 1986 seria asserção sem leitura |
 | **TILLY e TARROW (2007)** | o vocabulário que PT-03D atribuía até 21/10/2026. Não está no corpus |
-| **BEACH e PEDERSEN (2016)** | a 2. ed.; o corpus tem a de 2013 |
 | **WALDNER (2015)** | editor barrado; ficha 9, metadado só |
 | **TARROW, verbete Mechanisms .pub2 (2022)** | revisão que não está no volume de 2013 do corpus |
 

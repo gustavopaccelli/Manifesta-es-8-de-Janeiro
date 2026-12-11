@@ -516,7 +516,10 @@ def main():
         # KOOPMANS (2005, 17), MACHAMER, DARDEN e CRAVER (2000, 25) e WALDNER (2015, 13),
         # entregues pelo pesquisador na raiz em 11/12/2026 e LIDOS integralmente na mesma
         # data. Contagem por PyPDF2, como nas linhas acima. Documental segue 25 / 7.092.
-        BASE = (104, 14536, 25, 7092)
+        # 104 -> 105 PDFs, 14.536 -> 14.991 paginas: entra BEACH-PEDERSEN, Causal Case
+        # Study Methods (Michigan, 2016), 455 folhas, entregue pelo pesquisador na raiz
+        # em 11/12/2026 e LIDO EM PARTES na mesma data. Documental segue 25 / 7.092.
+        BASE = (105, 14991, 25, 7092)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "

@@ -512,12 +512,16 @@ def main():
         # MOTTA (2014, 22 p.), entregues pelo pesquisador em 11/12/2026 e LIDOS
         # integralmente na mesma data. Ficam em Fontes/05, bibliografia teorica, fora
         # da documental. Documental segue 25 / 7.092.
-        BASE = (100, 14462, 25, 7092)
+        # 100 -> 104 PDFs, 14.462 -> 14.536 paginas: entram CAMMAERTS (2012, 19 folhas),
+        # KOOPMANS (2005, 17), MACHAMER, DARDEN e CRAVER (2000, 25) e WALDNER (2015, 13),
+        # entregues pelo pesquisador na raiz em 11/12/2026 e LIDOS integralmente na mesma
+        # data. Contagem por PyPDF2, como nas linhas acima. Documental segue 25 / 7.092.
+        BASE = (104, 14536, 25, 7092)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "
                           "razão escrita".format(n, total, doc_n, doc_total, *BASE))
-            print("  ~ corpus difere da linha de base de 07/12/2026 ({} PDFs / {} p., "
+            print("  ~ corpus difere da linha de base de 11/12/2026 ({} PDFs / {} p., "
                   "{} documentais / {} p.)".format(*BASE))
         else:
             print("  OK — bate com o inventário")

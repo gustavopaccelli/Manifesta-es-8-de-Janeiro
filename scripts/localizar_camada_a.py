@@ -150,7 +150,7 @@ NO_CORPUS = {
 # `docs/analise/08_BIBLIOGRAFIA-METODOLOGICA.md` §1. Ficha é o padrão do
 # projeto para "verificado"; nem toda ficha é leitura integral.
 FICHAS = {
-    "10.3998/mpub.2556282": "ficha 1 — Beach & Pedersen, divergência de edição",
+    "10.3998/mpub.2556282": "ficha 1 — Beach & Pedersen, edição do corpus (2013), citada desde 11/12/2026",
     "10.1086/392759": "ficha 2 — Machamer, Darden & Craver",
     "10.1177/0267323112441007": "ficha 3 — Cammaerts",
     "10.1086/378395": "ficha 4 — Almeida",
@@ -370,6 +370,22 @@ LIDOS = {
         "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
         "Taylor & Francis, integral, 22 p. (PDF), referências inclusas; paginação dos cabeçalhos (7 a 20) NÃO conferida com o fascículo; cite por folha",
         "Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies_2014.pdf"),
+    "10.1177/0267323112441007": (
+        "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
+        "EJC, integral, 19 folhas (PDF): a folha 1 traz só o bloco de endereços da SAGE, sem texto do artigo; artigo nas folhas 2 a 19 = pp. 117-134; impressa = folha + 115, conferido nas folhas 2 e 19",
+        "Fontes/05_Bibliografia-teorica/CAMMAERTS_Protest-logics-mediation-opportunity-structure_European-Journal-of-Communication-27-2_2012.pdf"),
+    "10.17813/maiq.10.1.t5767064661w2u34": (
+        "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
+        "Mobilization, integral, 17 folhas (PDF), pp. 19-35 (corpo 19-33, notas 34, referências 35); impressa = folha + 18, conferido nas folhas 1, 2 e 17",
+        "Fontes/05_Bibliografia-teorica/KOOPMANS_Missing-link-structure-agency_Mobilization-10-1_2005.pdf"),
+    "10.1086/392759": (
+        "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
+        "Philosophy of Science, integral, 25 folhas (PDF), pp. 1-25; impressa = folha, conferido nas folhas 1, 2 e 25. Carimbo de download de 15/11/2016 em cada folha, sem o endereço, que não se reproduz",
+        "Fontes/05_Bibliografia-teorica/MACHAMER-DARDEN-CRAVER_Thinking-about-mechanisms_Philosophy-of-Science-67-1_2000.pdf"),
+    "10.1080/09636412.2015.1036624": (
+        "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
+        "Security Studies, integral, 13 folhas (PDF): a folha 1 é a capa de download da Taylor & Francis; artigo nas folhas 2 a 13 = pp. 239-250; impressa = folha + 237, conferido nas folhas 2 e 13",
+        "Fontes/05_Bibliografia-teorica/WALDNER_Process-tracing-qualitative-causal-inference_Security-Studies-24-2_2015.pdf"),
 }
 
 # Impedimento declarado, para a conta não sugerir que só falta querer.
@@ -377,15 +393,6 @@ IMPEDIDOS = {
     "10.1017/CBO9780511813245": "varredura sem camada de texto, 2 págs. por folha",
     "10.1086/226464": "referência sem arquivo coletado",
     "10.1002/9780470674871.wbespm127.pub2": "revisão de 2022; não está no volume de 2013",
-}
-
-# Rota declarada que o depósito não cumpre: o registro aponta um PDF, e o PDF é só a
-# capa (1 folha, 1.348 caracteres, medido em 27/11/2026; docs/analise/16, §14.4). A
-# rota passa a VITRINE: o registro diz "acesso aberto" e não devolve o texto.
-# ponytail: declarado à mão. O teto é não abrir e medir o PDF automaticamente; o
-# caminho de melhoria é medir páginas e caracteres no passo de coleta.
-DEPOSITO_VAZIO = {
-    "10.1177/0267323112441007": "LSE: 1 folha de capa; o artigo não está no depósito",
 }
 
 
@@ -512,13 +519,16 @@ def _caminho_de_lidos(doi):
     return None
 
 
+# ponytail: a checagem de depósito que devolve só capa (DEPOSITO_VAZIO) saiu em 11/12/2026:
+# Cammaerts (2012) entrou no corpus, e rota() devolve CORPUS antes de chegar a ABERTO.
+# → skipped: a checagem de capa; add when outro depósito devolver só a capa (docs/analise/16, §14.4).
 def rota(linha, reg):
     """Classifica o item numa das quatro rotas. Ver o cabeçalho."""
     if arquivo_declarado(linha["doi"]):
         return "CORPUS"
     if not reg.get("achado"):
         return "FECHADO"
-    if reg["pdf_url"] and linha["doi"] not in DEPOSITO_VAZIO:
+    if reg["pdf_url"]:
         return "ABERTO"
     if reg["is_oa"]:
         return "VITRINE"
@@ -612,6 +622,12 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
         "SULLIVAN_Subnational-state-capacity-repression-protest.pdf",
         "TARROW_O-poder-em-movimento_Vozes-2009.pdf",
         "process-tracing-research-designs-a-practical-guide.pdf",
+        # ACRESCENTADOS EM 11/12/2026: entregues pelo pesquisador na raiz e lidos
+        # integralmente no mesmo dia; declarados em LIDOS.
+        "CAMMAERTS_Protest-logics-mediation-opportunity-structure_European-Journal-of-Communication-27-2_2012.pdf",
+        "KOOPMANS_Missing-link-structure-agency_Mobilization-10-1_2005.pdf",
+        "MACHAMER-DARDEN-CRAVER_Thinking-about-mechanisms_Philosophy-of-Science-67-1_2000.pdf",
+        "WALDNER_Process-tracing-qualitative-causal-inference_Security-Studies-24-2_2015.pdf",
     ),
     "Fontes/15_Comparado-6-de-janeiro": (
         "CASTANEDA-JENKS_January-6th-and-de-democratization_Social-Sciences-12-4_2023.pdf",
@@ -799,15 +815,11 @@ def autoteste():
     assert rota({"doi": "x"}, {"achado": True, "is_oa": True, "pdf_url": ""}) == "VITRINE"
     assert rota({"doi": "x"}, {"achado": True, "is_oa": True, "pdf_url": "u"}) == "ABERTO"
     assert rota({"doi": "x"}, {"achado": False}) == "FECHADO"
-    # O depósito vazio: registro com PDF que é só capa não pode dar ABERTO.
-    assert rota({"doi": "10.1177/0267323112441007"},
-                {"achado": True, "is_oa": True, "pdf_url": "u"}) == "VITRINE"
 
     # Todo DOI declarado em FICHAS, LIDOS ou IMPEDIDOS tem de estar na camada A;
     # senão a conta de estado divide um universo que não é o dela.
     dois = {r["doi"] for r in linhas}
-    for nome, d in (("FICHAS", FICHAS), ("LIDOS", LIDOS), ("IMPEDIDOS", IMPEDIDOS),
-                    ("DEPOSITO_VAZIO", DEPOSITO_VAZIO)):
+    for nome, d in (("FICHAS", FICHAS), ("LIDOS", LIDOS), ("IMPEDIDOS", IMPEDIDOS)):
         for doi in d:
             assert doi in dois, "{} declara DOI fora da camada A: {}".format(nome, doi)
 

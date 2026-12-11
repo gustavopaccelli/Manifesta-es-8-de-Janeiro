@@ -1444,6 +1444,46 @@ PROCEDENCIA["Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-oppor
     "web, não conferida no arquivo. SERVE A: oportunidade discursiva e quadro de risco "
     "(ficha 5).")
 
+# QUATRO FONTES DA CAMADA A, entregues pelo pesquisador na raiz em 11/12/2026 e lidas
+# integralmente no mesmo dia. Ancoram registro: docs/analise/16, §14.12.
+PROCEDENCIA["Fontes/05_Bibliografia-teorica/CAMMAERTS_Protest-logics-mediation-opportunity-structure_European-Journal-of-Communication-27-2_2012.pdf"] = (
+    "Entregue pelo pesquisador na raiz do repositório em 11/12/2026 e movido para esta "
+    "pasta no mesmo dia. Origem de aquisição não declarada ao projeto. PDF da SAGE, versão "
+    "publicada; a folha 1 traz só o bloco de endereços da versão online. LIDO INTEGRALMENTE, "
+    "19 folhas, com o artigo nas folhas 2 a 19 (pp. 117-134)",
+    "literatura",
+    "CAMMAERTS, Bart (2012). Protest logics and the mediation opportunity structure. European "
+    "Journal of Communication 27(2): 117-134. DOI 10.1177/0267323112441007. SERVE A: estrutura "
+    "de oportunidade de mediação, cruzada com as lógicas de protesto (PT-50A; ficha 3).")
+PROCEDENCIA["Fontes/05_Bibliografia-teorica/KOOPMANS_Missing-link-structure-agency_Mobilization-10-1_2005.pdf"] = (
+    "Entregue pelo pesquisador na raiz do repositório em 11/12/2026 e movido para esta "
+    "pasta no mesmo dia. Origem de aquisição não declarada ao projeto. PDF sem carimbo de "
+    "origem no texto. LIDO INTEGRALMENTE, 17 folhas, pp. 19-35",
+    "literatura",
+    "KOOPMANS, Ruud (2005). The missing link between structure and agency: outline of an "
+    "evolutionary approach to social movements. Mobilization 10(1): 19-33. DOI "
+    "10.17813/maiq.10.1.t5767064661w2u34. SERVE A: o elo entre estrutura de oportunidade e "
+    "ação (PT-01 e PT-05A; ficha 6).")
+PROCEDENCIA["Fontes/05_Bibliografia-teorica/MACHAMER-DARDEN-CRAVER_Thinking-about-mechanisms_Philosophy-of-Science-67-1_2000.pdf"] = (
+    "Entregue pelo pesquisador na raiz do repositório em 11/12/2026 e movido para esta "
+    "pasta no mesmo dia. Origem de aquisição não declarada ao projeto. PDF com carimbo de "
+    "download de 15/11/2016 em cada folha, com as condições de uso da University of Chicago "
+    "Press; o endereço do carimbo não é reproduzido. LIDO INTEGRALMENTE, 25 folhas, pp. 1-25",
+    "literatura",
+    "MACHAMER, Peter; DARDEN, Lindley; CRAVER, Carl F. (2000). Thinking about mechanisms. "
+    "Philosophy of Science 67(1): 1-25. DOI 10.1086/392759. SERVE A: a definição de mecanismo "
+    "de que o codebook depende (ficha 2).")
+PROCEDENCIA["Fontes/05_Bibliografia-teorica/WALDNER_Process-tracing-qualitative-causal-inference_Security-Studies-24-2_2015.pdf"] = (
+    "Entregue pelo pesquisador na raiz do repositório em 11/12/2026 e movido para esta "
+    "pasta no mesmo dia. Origem de aquisição não declarada ao projeto. PDF da Taylor & "
+    "Francis com carimbo de download da UQ Library, de 16/07/2015, em cada folha; a folha 1 "
+    "traz a capa de download. LIDO INTEGRALMENTE, 13 folhas, com o artigo nas folhas 2 a 13 "
+    "(pp. 239-250)",
+    "literatura",
+    "WALDNER, David (2015). Process tracing and qualitative causal inference. Security Studies "
+    "24(2): 239-250. DOI 10.1080/09636412.2015.1036624. SERVE A: o que a inferência de "
+    "mecanismo pode e não pode afirmar (ficha 9).")
+
 # O VOLUME INTEGRAL, que entrou em 08/10/2026 a noite no lugar dos oito offprints.
 PROCEDENCIA["Fontes/14_Livros-brasileiros/"
             "FARIA-MARQUES_Giros-a-direita-volume-integral_SertaoCult_2020.pdf"] = (

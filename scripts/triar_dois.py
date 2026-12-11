@@ -150,7 +150,7 @@ TRIAGEM = [
     # ---------------------------------------------------------------- MÉTODO (A)
     ("Understanding Process Tracing", 1, "A", "método: os quatro testes; o codebook usa 'hoop test' pelo nome em PT-28"),
     ("The Logic of Process Tracing Tests", 1, "A", "método: formalização dos testes de process tracing"),
-    ("Process-Tracing Methods", 1, "A", "método: manual de referência — ATENÇÃO, é a 1ª ed. (2013); o projeto cita a 2ª (2019), 10.3998/mpub.10072208"),
+    ("Process-Tracing Methods", 1, "A", "método: manual de referência — 1ª ed. (2013), a que o projeto cita desde 11/12/2026 e que está no corpus"),
     ("Process Tracing and Qualitative Causal Inference", 1, "A", "método: o que a inferência de mecanismo pode e não pode afirmar"),
     ("=Case Study Research", 1, "A", "método: desenho de estudo de caso único, que é o desenho deste projeto"),
     ("Thinking about Mechanisms", 1, "A", "método: a definição de mecanismo de que o codebook depende em 82 campos"),

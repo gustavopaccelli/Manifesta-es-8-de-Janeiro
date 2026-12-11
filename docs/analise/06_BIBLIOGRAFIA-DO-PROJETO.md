@@ -273,7 +273,7 @@ Estas são as obras que fazem o trabalho de **integração**, e não de cobertur
 
 ### Método
 
-- ✅ BEACH, D.; PEDERSEN, R. B. *Process-Tracing Methods: Foundations and Guidelines*. 2. ed. University of Michigan Press, 2019. DOI: `10.3998/mpub.10072208`
+- ✅ BEACH, D.; PEDERSEN, R. B. *Process-Tracing Methods: Foundations and Guidelines*. 1. ed. University of Michigan Press, 2013. DOI: `10.3998/mpub.2556282`. Edição citada pelo projeto desde 11/12/2026, a que está no corpus; a 2.ª ed. (2019, DOI `10.3998/mpub.10072208`) não está no corpus e deixou de ser citada.
 - ✅ COLLIER, D. Understanding Process Tracing. *PS: Political Science & Politics*, v. 44, n. 4, p. 823–830, 2011. DOI: `10.1017/s1049096511001429`
 - ✅ HUTTER, S. Protest Event Analysis and Its Offspring. In: DELLA PORTA (org.), Oxford, 2014. DOI: `10.1093/acprof:oso/9780198719571.003.0014`
 - KOOPMANS, R.; RUCHT, D. Protest Event Analysis. In: KLANDERMANS; STAGGENBORG (orgs.), Univ. of Minnesota Press, 2002

@@ -167,7 +167,7 @@ Também no eixo: `Livro_Process tracing.pdf` (104 p.) — **CUNHA, Eleonora Sche
 
 **Primeira leva de verificação executada em 01/09/2026 — 10 itens, dos quais 4 divergentes.** A suspeita registrada acima confirmou-se: as listas de referências destas sínteses contêm erros de metadados demonstráveis. Achados que valem para todo o acervo:
 
-- `10.3998/mpub.2556282`, atribuído a "Beach & Pedersen (2019)", é a **1ª edição, de 2013**. O DOI da 2ª edição, já usado no projeto, é `10.3998/mpub.10072208`.
+- `10.3998/mpub.2556282`, atribuído a "Beach & Pedersen (2019)", é a **1ª edição, de 2013**. O DOI da 2ª edição, que o projeto citava até 11/12/2026, é `10.3998/mpub.10072208`.
 - `10.1007/9781139858472`, atribuído a Bennett & Checkel, **não existe** (HTTP 404). O correto é `10.1017/CBO9781139858472` — o prefixo 10.1007 é da Springer, não da Cambridge. E os dois são **organizadores**, não autores.
 - Escribà-Folch (2008), em *Dados*, é indexado pelo título em inglês, mas **o artigo foi publicado em português**: "Participação arriscada: manifestações e tumultos em regimes ditatoriais".
 - McCammon (2013), "Discursive Opportunity Structure", tem **duas versões com DOIs distintos**: a de 2013 e a `.pub2`, de 27/09/2022.

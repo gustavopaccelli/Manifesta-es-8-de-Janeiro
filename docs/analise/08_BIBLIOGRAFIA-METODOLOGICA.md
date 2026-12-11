@@ -14,7 +14,7 @@ As sete sínteses são geradas por sistema automatizado, sem autoria identificá
 
 | # | Referência conferida | DOI | Veredito |
 |:--|:--|:--|:--|
-| 1 | BEACH, D.; PEDERSEN, R. B. *Process-tracing methods*: foundations and guidelines. Ann Arbor: University of Michigan Press, 2013. | `10.3998/mpub.2556282` | **Divergente** — é a 1ª ed. (2013), não a de 2019 |
+| 1 | BEACH, D.; PEDERSEN, R. B. *Process-tracing methods*: foundations and guidelines. Ann Arbor: University of Michigan Press, 2013. | `10.3998/mpub.2556282` | **Divergente** — é a 1ª ed. (2013), não a de 2019; **resolvido em 11/12/2026**, pois o projeto passou a citar essa edição |
 | 2 | MACHAMER, P.; DARDEN, L.; CRAVER, C. F. Thinking about mechanisms. *Philosophy of Science*, v. 67, n. 1, p. 1-25, 2000. | `10.1086/392759` | Confirmado |
 | 3 | CAMMAERTS, B. Protest logics and the mediation opportunity structure. *European Journal of Communication*, v. 27, n. 2, p. 117-134, 2012. | `10.1177/0267323112441007` | Confirmado |
 | 4 | ALMEIDA, P. D. Opportunity organizations and threat-induced contention. *American Journal of Sociology*, v. 109, n. 2, p. 345-400, 2003. | `10.1086/378395` | Confirmado |
@@ -27,7 +27,7 @@ As sete sínteses são geradas por sistema automatizado, sem autoria identificá
 
 **Os quatro modos de falha encontrados**, que valem como advertência para os 400 DOIs ainda não conferidos:
 
-1. **DOI de edição trocada.** `10.3998/mpub.2556282` é a 1ª edição de Beach e Pedersen, de 2013; a 2ª, de 2019, que o projeto cita, é `10.3998/mpub.10072208`. Um leitor que seguisse o DOI da síntese chegaria a um livro cujos capítulos de testes têm outra numeração.
+1. **DOI de edição trocada.** `10.3998/mpub.2556282` é a 1ª edição de Beach e Pedersen, de 2013; a 2ª, de 2019, que o projeto cita, é `10.3998/mpub.10072208`. **Resolvido em 11/12/2026:** o projeto passou a citar a 1ª edição, a que está no corpus, e a 2ª não é citada. Um leitor que seguisse o DOI da síntese chegaria a um livro cujos capítulos de testes têm outra numeração.
 2. **DOI inexistente.** `10.1007/9781139858472`, atribuído a Bennett e Checkel, retorna 404: o prefixo 10.1007 é da Springer, e a obra é da Cambridge. É exatamente o modo de falha do identificador fabricado que o projeto já registrou uma vez.
 3. **Título de indexação em lugar do título publicado.** Escribà-Folch (2008) saiu em português na *Dados*; o título em inglês é apenas o título paralelo do SciELO.
 4. **Colisão de homônimos.** A lista de *Process tracing* atribui a Derek Beach um artigo de cirurgia global no *The Lancet Global Health*. E há uma colisão que atinge diretamente este projeto: **MOTTA, Renata** (socióloga, oportunidades discursivas transnacionais) não é **MOTTA, Rodrigo Patto Sá** (historiador, anticomunismo e mito conspiratório), que o projeto já cita. Se as duas entrarem, a lista de referências precisa trazer o prenome por extenso.

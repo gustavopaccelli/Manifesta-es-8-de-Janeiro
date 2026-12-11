@@ -511,7 +511,7 @@ A §11 deixou um limite escrito: **o lado do tratamento está ancorado folha por
 
 > **E a lição é sobre o meu método, não sobre o deles.** Eu baixei com `curl` e contei a peça como obtida. **A ferramenta do projeto teria reprovado:** o `fetch.py` tem piso de 3.000 caracteres para PDF e devolveu `FAIL` com **1.288 caracteres** — e ainda tentou OCR, porque não há camada de texto. **Contornar a ferramenta é perder a guarda que ela carrega**, e a guarda existia exatamente para este caso.
 
-**Então Cammaerts (2012) NÃO foi obtida**, e a rota dela muda de classe: não é *aberta e barrada*, é **aberta no registro e vazia no depósito**.
+**Então Cammaerts (2012) NÃO foi obtida**, e a rota dela muda de classe: não é *aberta e barrada*, é **aberta no registro e vazia no depósito**. **ERRATA DE 11/12/2026:** esta frase deixou de valer: o PDF foi entregue pelo pesquisador nesse dia e lido integralmente (§14.12).
 
 ### 14.5 As duas que seguem barradas, e a razão é de servidor
 
@@ -532,7 +532,7 @@ Eu nomeei o arquivo obtido como `vanlaer-2020-...`. **A autoria é De Vydt e Ket
 
 > **E a entrada revelou um defeito do próprio gerador, que fica escrito ao lado do conserto.** `NO_CORPUS` e `LIDOS` são **dicionários escritos à mão dentro de `localizar_camada_a.py`**, com chave de DOI: **o script não varre `Fontes/`**. Por alguns minutos o arquivo estava no corpus, o manifesto o contava, a linha de base havia se movido — **e a camada A seguia dizendo `FECHADO`**. O autoteste confere que todo caminho declarado **existe** e que o DOI **pertence** à camada A; **não confere o inverso** — que arquivo presente em `Fontes/` e pertencente à camada A esteja declarado aqui. **É a forma de sempre: lista à mão dentro de gerador parece gerada.** O conserto da direção que falta é desenho, e não o executei.
 
-**O que resta da tarefa 17, com data de hoje:** **14 dependem de acesso institucional**, **2 são vitrine**, e **uma — Cammaerts — depende de pedir o arquivo**, porque o depósito dela não tem texto.
+**O que resta da tarefa 17, com data de hoje:** **14 dependem de acesso institucional**, **2 são vitrine**, e **uma — Cammaerts — depende de pedir o arquivo**, porque o depósito dela não tem texto. **ERRATA DE 11/12/2026:** esse item deixou de valer, porque o arquivo foi entregue nesse dia (§14.12).
 
 ### 14.8 A guarda da direção inversa, escrita em 27/11/2026
 
@@ -670,7 +670,27 @@ Quatro células saíram erradas, e a causa é a mesma de sempre nesta sequência
 - **Almeida (2003)**, *Opportunity organizations and threat-induced contention*, AJS 109(2): 345–400. PDF de 56 folhas; a folha *n* é a página *n* + 344, conferido nos cabeçalhos das folhas 1 e 2. A tese: em El Salvador dos anos 1960, a abertura institucional e as eleições competitivas produziram organizações civis nos setores trabalhista, educacional e eclesial. Essas organizações sobreviveram à fraude de 1972, e as ameaças atribuídas ao Estado (crise econômica, perda de direitos, repressão) as radicalizaram: a segunda onda, de 1977 a 1981, respondeu a ameaças, não à abertura. Dados: 4.151 eventos de protesto, 1962–1981, de *La Prensa Gráfica*.
 - **Motta (2014)**, *Transnational discursive opportunities and social movement risk frames opposing GMOs*, *Social Movement Studies*. PDF de 22 folhas, com referências; publicado on-line em 13/08/2014. Analisa a imprensa da Argentina, do Brasil e do México em 2009–2010. A oportunidade discursiva transnacional chega à mídia, mas a imprensa de referência dá espaço a atores da rede de bio-hegemonia e trata o risco como residual; a mídia alternativa abre espaço a movimentos e cientistas. No caso do arroz transgênico brasileiro, a objeção veio de atores pró-biotecnologia, como a EMBRAPA e produtores de arroz. O modelo exploratório está na Tabela 5.
 
-**O que isto não faz.** Não toca o ledger, nem decide a edição de Beach, nem o ano de Motta: 2014, pela publicação on-line, ou 2015, pelo fascículo impresso, que veio de busca na web e não foi conferido no arquivo. Cammaerts (2012) continua não lido; o único PDF que o depósito dá é a capa (§14.4). Os usos declarados na triagem (PT-07, PT-09, PT-12, PT-50A) não foram conferidos contra o ledger, que não cita essas obras.
+**O que isto não faz.** Não toca o ledger, nem decide a edição de Beach, nem o ano de Motta: 2014, pela publicação on-line, ou 2015, pelo fascículo impresso, que veio de busca na web e não foi conferido no arquivo. Cammaerts (2012) tinha no depósito só a capa (§14.4) e entrou no corpus nesse mesmo dia, quando foi entregue e lida (§14.12). Os usos declarados na triagem (PT-07, PT-09, PT-12, PT-50A) não foram conferidos contra o ledger, que não cita essas obras.
+
+---
+
+### 14.12 Quatro fontes lidas integralmente, entregues na raiz — 11/12/2026
+
+O pesquisador entregou quatro PDFs na raiz do repositório nesta data. Foram movidos para `Fontes/05_Bibliografia-teorica/`, com o padrão de nome da pasta, e lidos integralmente. A paginação foi medida folha a folha, pelo cabeçalho de cada uma, com PyPDF2. O censo (`data/estado_de_leitura.json`) e a camada A (`scripts/localizar_camada_a.py`) passam a registrar as quatro como lidas.
+
+- **Cammaerts (2012)**, *Protest logics and the mediation opportunity structure*, EJC 27(2): 117–134. PDF de 19 folhas: a folha 1 traz só o bloco de endereços da SAGE, e o artigo vai da folha 2 à 19 (pp. 117–134; impressa = folha + 115). Integra a estrutura de oportunidade à mídia em três níveis (mídia de massa, discursivo e em rede) e cruza esses níveis com as lógicas de protesto de della Porta e Diani: números, dano e testemunho. É conceitual, sem desenho empírico. **Ponto para o pesquisador:** a triagem declara, para PT-50A, o mecanismo da recaptura do enquadramento, e essa expressão não aparece no texto, que trata de *counter-spin* e de adaptação parcial à lógica midiática (p. 120). O uso da triagem não foi alterado.
+
+- **Koopmans (2005)**, *The missing link between structure and agency*, Mobilization 10(1): 19–33. PDF de 17 folhas (pp. 19–35: corpo 19–33, notas 34, referências 35; impressa = folha + 18). O artigo propõe uma explicação evolucionária para a ação coletiva, com quatro condições: superabundância, variação não dirigida, seleção ambiental diferencial e reprodução moderadamente fiel. A estrutura de oportunidade passa a ser dimensões que moldam os resultados e a informação disponível sobre a ação alheia. Usos: PT-01 e PT-05A.
+
+- **Machamer, Darden e Craver (2000)**, *Thinking about mechanisms*, Philosophy of Science 67(1): 1–25. PDF de 25 folhas (pp. 1–25; impressa = folha). Mecanismo é definido como entidades e atividades organizadas para produzir mudanças regulares. O escopo é declarado: biologia molecular e neurobiologia. A extensão a outros campos, inclusive a mecanismos cognitivos ou sociais, fica como pergunta aberta (p. 2). Uso: a definição de mecanismo de que o codebook depende.
+
+- **Waldner (2015)**, *Process tracing and qualitative causal inference*, Security Studies 24(2): 239–250. PDF de 13 folhas: a folha 1 é a capa de download da Taylor & Francis, e o artigo vai da folha 2 à 13 (pp. 239–250; impressa = folha + 237). Critica os ensaios do simpósio de Mahoney, Bennett e Tannenwald. Mecanismos definidos como eventos intervenientes são fracos; os fortes são princípios causais invariantes. Propõe o *completeness standard*, que combina grafo causal, mapa de histórias de eventos e mecanismos invariantes, e discute o hoop test, o smoking-gun test e a lógica bayesiana. Uso: o que a inferência de mecanismo pode e não pode afirmar.
+
+**Edição de Beach e Pedersen.** Por decisão do pesquisador nesta data, o projeto cita a edição que está no corpus, a de 2013 (DOI `10.3998/mpub.2556282`). A âncora metodológica do ledger já a declarava desde 21/10/2026. Ainda citavam a 2.ª edição, de 2019 (DOI `10.3998/mpub.10072208`), a bibliografia (`docs/analise/06` e `08`), o texto da triagem e a `Fontes/LEIA-ME_fontes.md`. Os três foram corrigidos nesta data.
+
+**Ponto para o pesquisador:** a linha de Beach na planilha segue FECHADO, porque a rota descreve o registro on-line e não o corpus, como ficou decidido em 21/10. Se a rota deve passar a dizer CORPUS, a decisão é dele.
+
+**O que isto não faz.** Não toca o ledger, nem decide o uso de Cammaerts na triagem. Os textos de 2019 que restam em `docs/analise/09`, `docs/referencial/03` e `docs/PENDENCIAS-ANALITICAS.md` são registros históricos e ficam como estão.
 
 ## 15. De Vydt e Ketelaars (2020) — o alinhamento de quadros, medido: o efeito existe, é mediado e é pequeno — 02/12/2026
 

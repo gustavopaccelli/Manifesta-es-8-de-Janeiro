@@ -103,6 +103,10 @@ Passar, aqui, não discrimina. H2 prevê a mesma evidência, porque um grupo ric
 
 > H2 (seletividade estrutural) explica o dimensionamento e a tolerância prolongada, e é a leitura por default da literatura para grupos ricos em recurso e em conexão política. Ela não explica o rebaixamento do **instrumento** e do **regime de acionamento** em relação à posse de sete dias antes (PT-18), a ausência de previsão de acionamento de quatro unidades especializadas e as férias simultâneas de oito comandos (Cappelli, conclusões D e H), nem a dispensa expressa de reforço (PT-20A). **A tese sustentada não é sobre o tamanho do efetivo, é sobre a remoção da capacidade de escalada.** H3 (sobrecarga analítica) está refutada por PT-19B e H5 (incapacidade operacional) por PT-41.
 
+**Registrado em 11/12/2026.** A declaração entrou no `mecanismo_causal` de PT-28, a pedido do pesquisador, mas na versão que incorpora a seção 6. O parágrafo acima nomeia só a seletividade, e a seção 6 moveu a rival mais forte para a descontinuidade administrativa; o registro declara as duas. A seletividade segue contrária, não contraditória, à tese, como na seção 2.
+
+**Classe de teste de PT-18 e PT-20A.** A evidência de escalada é *smoking gun* contra a rival de seletividade, por alta unicidade: ela não prevê a remoção, por ato nomeado e datado, da capacidade de escalada. A tese de omissão a prevê, e a descontinuidade administrativa também, de modo que contra esta última a evidência não discrimina. A separação depende dos atos de 02 e 03/01. PT-20A é ato do GSI, federal, que a descontinuidade do escalão do DF não alcança: ele testa a seletividade, não a separação entre omissão e descontinuidade. A classe depende de ler a seletividade como teoria de dimensionamento, como faz a seção 4. Se ela cobrir também o não reforço, PT-18 e PT-20A passam a *hoop*, e não *smoking gun*. É o ponto em que a classe pode cair, e o registro o declara.
+
 ## 6. A data, lida na fonte em 30/09/2026 — e ela troca a rival fraca por uma forte
 
 A pergunta desta seção, na versão anterior do documento, era: o decisor mudou entre a posse e o dia 8? Se sim, a variação sai do terreno de H2; se não, H2 ganha força. **A resposta está em duas fontes primárias independentes do corpus, e é mais específica do que a pergunta.**
@@ -177,7 +181,7 @@ O **pré-aval da Força Nacional na véspera** já está em PT-40, ancorado na C
 
 ## 7. O que não executei
 
-1. **Não alterei PT-28.** O parágrafo da seção 5 é proposta de acréscimo ao `mecanismo_causal`, não edição feita. A moldura, as páginas e a contraprova que o registro já tem permanecem intactas.
+1. **Alterei PT-28 em 11/12/2026, a pedido do pesquisador.** O parágrafo de rivais entrou no `mecanismo_causal`, na versão registrada na seção 5. A moldura, as páginas e a contraprova que o registro já tinha permanecem intactas.
 2. **Não busquei a data de posse de Torres na SSP-DF.** É coleta em fonte primária, e o que ela decide está dito na seção 6.
-3. **Não estendi a análise a PT-18, PT-20A e PT-19B**, que são os registros que carregam o peso do argumento e hoje não declaram rival nenhuma. Se a declaração de rival vale para PT-28, vale para os três.
+3. **Não estendi a declaração de rival a PT-18, PT-20A e PT-19B.** PT-18 e PT-20A receberam classe de teste em 11/12/2026, *smoking gun* contra a seletividade. PT-19B segue sem classe e sem rival declarada. Se a declaração completa vale para PT-28, vale para os três.
 4. **Não li Zaks (2017) na fonte.** A classificação em quatro relações vem da ficha de `08_BIBLIOGRAFIA-METODOLOGICA.md` §2.1, que é registro de metadado. **Está na camada B da triagem**, e é a referência que este documento mais usa — logo, a próxima a ler.

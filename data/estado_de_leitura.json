@@ -489,6 +489,16 @@
       "estado": "LIDO_PARCIAL",
       "o_que": "capítulo 8 integral, Oliver e Myers (2003), 'Networks, Diffusion, and Cycles of Collective Action', folhas 194-224 de 369 do PDF (impressa = PDF - 21; pp. 173-203, offset medido em 15 folhas); paginação impressa não conferida, cite por folha. NÃO LIDAS as demais partes do volume (369 p.)",
       "registrado_em": "scripts/localizar_camada_a.py"
+    },
+    "Fontes/14_Livros-brasileiros/SOLANO_O-odio-como-politica_Boitempo_2018.pdf": {
+      "estado": "NAO_LIDO",
+      "o_que": "entregue pelo pesquisador em 10/12/2026 para a tarefa 10 (análise contextual da conjuntura anterior ao ciclo); não lido ainda; não ancora registro",
+      "registrado_em": "entrega do pesquisador (raiz do repositório, 10/12/2026); movido para Fontes/14 em 11/12/2026"
+    },
+    "Fontes/14_Livros-brasileiros/CAMPOS-MELLO_A-maquina-do-odio_Companhia-das-Letras_2020.pdf": {
+      "estado": "NAO_LIDO",
+      "o_que": "entregue pelo pesquisador em 10/12/2026 para a tarefa 10 (análise contextual da conjuntura anterior ao ciclo); não lido ainda; não ancora registro; arquivo parcial, de 21 páginas",
+      "registrado_em": "entrega do pesquisador (raiz do repositório, 10/12/2026); movido para Fontes/14 em 11/12/2026"
     }
   },
   "fora_do_corpus": {

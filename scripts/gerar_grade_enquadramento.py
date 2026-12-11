@@ -13,8 +13,9 @@ dicionario `G` abaixo, versionado e auditavel, e tudo o que e cifra sai dele.
 AS TRES GUARDAS, e cada uma ja pegou algo:
   1. todo id do codebook tem de estar em `G`, e nenhum id de `G` pode faltar no
      codebook -- pega registro novo ou removido;
-  2. a classificacao "0" (campo vazio) tem de casar com campo REALMENTE vazio no
-     codebook, nos dois sentidos -- pega campo que deixou de ser vazio;
+  2. "—" so vale para campo REALMENTE vazio no codebook, e campo vazio so aceita
+     codigo INFERIDO com base escrita em G -- pega campo que deixou de ser vazio
+     e codigo sem base;
   3. desafiante + estatal + misto tem de somar os que TEM quadro -- e esta pegou
      um defeito meu na primeira execucao, que imprimia "28 dos 62" com 28 que
      nao era subconjunto de 62, porque incluia os 4 `N` e dois rotulos de ator
@@ -90,7 +91,7 @@ G = {
     "PT-08A": ("Estado", "'combate à compra de votos' — diagnóstico PRETEXTUAL, recusado pela própria PF na Bahia"),
     "PT-08B": ("tribunal eleitoral", "'garantia do exercício do voto' é o remédio que a ordem impõe"),
     "PT-08C": ("Estado", "'fiscalização de rotina' justifica o ato; a mensagem interna desmente o quadro"),
-    "PT-09": ("—", ""),
+    "PT-09": ("—", "inferido do ato: resultado proclamado pelo TSE é decisão institucional; o silêncio do derrotado não declara quadro"),
     "PT-10": ("desafiante", "'fraude eleitoral' e recusa do resultado"),
     "PT-10A": ("setor econômico", "contestação da lisura, apoio à intervenção, e 'Eu autorizo, Presidente!' nos caminhões"),
     "PT-11": ("liderança", "agradecimento SEM reconhecimento da derrota: licencia a continuação por omissão"),
@@ -100,9 +101,9 @@ G = {
     "PT-14": ("partido", "'fraude nas urnas eletrônicas' levado à arena institucional"),
     "PT-15": ("desafiante", "a diplomação como agravo imediato"),
     "PT-16": ("flanco radical", "'provocar comoção para precipitar intervenção' é meio-fim explícito"),
-    "PT-17": ("—", ""),
-    "PT-18": ("—", ""),
-    "PT-18A": ("—", ""),
+    "PT-17": ("liderança", "inferido do ato: a última live afirma ter agido dentro da lei e disputa a acusação de ruptura, contraquadro do próprio líder"),
+    "PT-18": ("—", "inferido do ato: decisão de planejamento do dispositivo, sem quadro declarado"),
+    "PT-18A": ("—", "inferido do ato: nomeação e exoneração na pasta, ato administrativo sem quadro declarado"),
     "PT-19": ("desafiante", "criptolinguagem convoca; o Sri Lanka é o modelo, isto é, o meio"),
     "PT-19A": ("desafiante", "as três tarefas num anúncio pago — o caso mais completo do codebook"),
     "PT-19B": ("desafiante", "'Tomada de Poder' nomeia o fim e convoca"),
@@ -110,29 +111,29 @@ G = {
     "PT-20A": ("órgão estatal", "avaliação interna de risco: não é quadro de ação coletiva"),
     "PT-20B": ("órgão estatal", "relato de inteligência: não é quadro de ação coletiva"),
     "PT-21": ("desafiante", "'Festa da Selma' é convocação cifrada"),
-    "PT-22": ("—", ""),
+    "PT-22": ("—", "inferido do ato: alerta de inteligência, informação circulada sem quadro de movimento"),
     "PT-23": ("desafiante", "convocações e incitações, com deliberação sobre a hora de marchar"),
     "PT-24": ("desafiante", "'marcha patriótica'"),
     "PT-25": ("órgão estatal", "'manifestação sob controle' é avaliação, não quadro"),
     "PT-26": ("desafiante", "'o povo no poder'"),
-    "PT-27": ("—", ""),
-    "PT-28": ("—", ""),
+    "PT-27": ("—", "inferido do ato: chegada da marcha à linha de contenção, ação sem quadro declarado"),
+    "PT-28": ("—", "inferido do ato: dispositivo de efetivo, sem quadro declarado"),
     "PT-29": ("desafiante", "'retomada do poder pelo povo'"),
     "PT-30": ("desafiante", "'casa do povo' ressignifica o alvo como próprio"),
-    "PT-31": ("—", ""),
-    "PT-32": ("—", ""),
+    "PT-31": ("órgão estatal", "inferido do ato: a tropa sinaliza tolerância, e o sinal disputa o quadro de contenção que a ordem enunciava"),
+    "PT-32": ("—", "inferido do ato: recolhimento da tropa, ação sem quadro declarado"),
     "PT-33": ("desafiante", "'ocupação do Poder Central'"),
     "PT-34": ("desafiante", "'praça do povo'"),
     "PT-35": ("desafiante", "'STF ditador' no momento da invasão do alvo que ele nomeia"),
     "PT-36": ("desafiante", "'tomada do poder'"),
-    "PT-37": ("—", ""),
+    "PT-37": ("—", "inferido do ato: abandono do prédio pela força de segurança, ação sem quadro declarado"),
     "PT-38": ("desafiante", "a ordem de 1988 como o problema, atacada na sua forma material"),
-    "PT-39": ("—", ""),
-    "PT-40": ("—", ""),
-    "PT-41": ("—", ""),
+    "PT-39": ("—", "inferido do ato: início da expulsão, ação operacional; alternativa P se lida como prognóstico de restabelecimento"),
+    "PT-40": ("—", "inferido do ato: chegada de tropa federal, ação sem quadro declarado"),
+    "PT-41": ("—", "inferido do ato: chegada tardia de batalhão, ação sem quadro declarado"),
     "PT-42": ("Executivo local", "'responsabilização individual' é o remédio oferecido sob pressão"),
-    "PT-43": ("—", ""),
-    "PT-44": ("—", ""),
+    "PT-43": ("—", "inferido do ato: entrada de tropa no palácio, ação sem quadro declarado"),
+    "PT-44": ("—", "inferido do ato: desocupação parcial, ação sem quadro declarado"),
     "PT-45": ("Estado", "'defesa do Estado Democrático de Direito'"),
     "PT-46": ("desafiante", "manutenção do confronto após a perda do território"),
     "PT-47": ("Executivo local", "contrição não é nenhuma das três tarefas: é reparação reputacional"),
@@ -146,30 +147,30 @@ G = {
     "PT-54": ("Legislativo", "'apuração de responsabilidades' é o procedimento proposto"),
     "PT-55": ("Legislativo", "os indiciamentos atribuem responsabilidade nominal"),
     "PT-56": ("Judiciário", "os cinco tipos da condenação"),
-    "PT-57": ("—", ""),
-    "PT-58": ("—", ""),
-    "PT-59": ("—", ""),
+    "PT-57": ("tribunal", "inferido do ato: acórdão que condena atribui responsabilidade penal, o que é diagnóstico (Snow et al. 2019, p. 396)"),
+    "PT-58": ("tribunal", "inferido do ato: a preventiva atribui ao réu conduta de risco à ordem e à investigação; alternativa N se lida como medida processual"),
+    "PT-59": ("—", "inferido do ato: transferência de custódia, execução penal sem quadro declarado"),
     "PT-60": ("Judiciário", "'prisão domiciliar humanitária' é a medida, com fundamento clínico"),
     "PT-61": ("Estado", "'Democracia Inabalada' é motivacional INVERTIDO: dissuasão dirigida a ciclos futuros"),
     "PT-62": ("campo derrotado", "'perseguição política' diagnostica; 'anistia' é o prognóstico"),
-    "PT-63": ("—", ""),
-    "PT-64": ("—", ""),
+    "PT-63": ("Judiciário/MPF", "inferido do ato: o arquivamento desqualifica a imputação parlamentar, contraquadro ao relatório da CPMI"),
+    "PT-64": ("órgão estatal", "inferido do ato: indiciamento imputa crime, o que é atribuição de responsabilidade (Snow et al. 2019, p. 396)"),
     "PT-65": ("órgão estatal", "'informações incorretas' diagnostica; 'combater' é o prognóstico"),
     "PT-66": ("Judiciário/MPF", "'organização criminosa' nomeia o problema e atribui a culpa"),
-    "PT-67": ("—", ""),
+    "PT-67": ("tribunal", "inferido do ato: o recebimento da denúncia admite a imputação de responsabilidade penal"),
     "PT-68": ("tribunal", "'impedir o regular funcionamento dos Poderes' nomeia o problema e o culpado"),
-    "PT-69": ("—", ""),
-    "PT-70": ("—", ""),
+    "PT-69": ("tribunal", "inferido do ato: o recebimento da denúncia admite a imputação de responsabilidade penal"),
+    "PT-70": ("tribunal", "inferido do ato: o recebimento contra dez atribui responsabilidade, e a rejeição contra dois a retira"),
     "PT-71": ("tribunal", "'espalhar notícias falsas' e 'atacar instituições' atribuem a culpa ao núcleo"),
     "PT-72": ("tribunal", "'ações mais severas e violentas' atribui a culpa pelo planejamento do núcleo"),
     "PT-73": ("tribunal", "'minuta do golpe' e 'plano de assassinato' atribuem a culpa ao núcleo"),
-    "PT-74": ("—", ""),
+    "PT-74": ("—", "inferido do ato: conclusão dos julgamentos, agregado numérico sem quadro declarado"),
     "PT-75": ("Judiciário", "jurisprudência invocada para fundamentar a prisão: não é quadro de ação coletiva"),
-    "PT-76": ("—", ""),
+    "PT-76": ("—", "inferido do ato: início do cumprimento de pena, execução penal sem quadro declarado"),
     "PT-77": ("Judiciário/MPF", "confissão em acordo penal é ato processual, como a contrição de PT-47"),
     "PT-78": ("Judiciário/MPF", "'provocar terror' nomeia a finalidade do atentado e atribui culpa aos acusados"),
-    "PT-79": ("—", ""),
-    "PT-80": ("—", ""),
+    "PT-79": ("tribunal", "inferido do ato: a turma atribui responsabilidade por papel na conduta, ao ampliar uma pena e reduzir outra"),
+    "PT-80": ("—", "inferido do ato: cassação de aposentadoria, efeito de sanção sem quadro declarado"),
 }
 
 dados = corpus.codebook()
@@ -184,6 +185,7 @@ assert not sobram, "id inexistente: %s" % sobram
 # A FUNÇÃO vem do ledger, do campo `grade_funcional` (18º campo, 10/12/2026). O
 # dicionário G guarda só o ator e a observação. No ledger, "—" é o "0" da grade
 # (campo vazio) e "∅" é a ausência medida; "N" e as letras valem o que valem.
+# Campo vazio com código é INFERÊNCIA: a base escrita em G é obrigatória (guarda 2).
 for i in ids:
     v = J[i].get("grade_funcional")
     assert v is not None, "%s sem grade_funcional: rode scripts/historico/migrar_esquema18.py" % i
@@ -191,14 +193,21 @@ for i in ids:
 DECODIFICA = {"—": "0", "∅": ""}
 G = {i: (G[i][0], DECODIFICA.get(J[i]["grade_funcional"], J[i]["grade_funcional"]), G[i][1]) for i in ids}
 
-# conferir que o "0" casa com campo vazio ou "—" no codebook, e so com ele
+# campo vazio no codebook pede "—" OU um código INFERIDO, e o inferido precisa de
+# base escrita em G (a observação). "—" só vale para campo vazio; "∅" (ausência
+# medida) exige campo preenchido.
 VAZIO = {"", "—", "-"}
 for i in ids:
     campo = (J[i].get("framing_narrativa") or "").strip()
-    zero = G[i][1] == "0"
-    if zero != (campo in VAZIO):
+    cod = G[i][1]
+    if cod == "0" and campo not in VAZIO:
+        raise AssertionError("%s: '—' mas o campo é %r" % (i, campo[:40]))
+    if cod == "" and campo in VAZIO:
+        raise AssertionError("%s: ausência medida sem texto no campo" % i)
+    if cod not in ("0", "") and campo in VAZIO and not G[i][2].strip():
         raise AssertionError(
-            "%s: classifiquei %r e o campo é %r" % (i, G[i][1], campo[:40]))
+            "%s: código %r sem texto de enquadramento e sem base escrita em G" % (i, cod))
+sem_texto = sum(1 for i in ids if (J[i].get("framing_narrativa") or "").strip() in VAZIO)
 
 cont = Counter()
 for _, f, _ in G.values():
@@ -321,7 +330,7 @@ w("|:--|--:|")
 w("| registros classificados | **{}** |".format(len(G)))
 w("| com quadro de ação coletiva | **{}** |".format(com_quadro))
 w("| dos quais **acumulam mais de uma função** | **{}** |".format(multi))
-w("| campo vazio no codebook (`—`) | **{}** |".format(cont["0"]))
+w("| sem texto de enquadramento (função inferida) | **{}** |".format(sem_texto))
 w("| não é quadro de ação coletiva | **{}** |".format(cont["N"]))
 w("| **ausência MEDIDA**, distinta de vazio | **{}** — PT-01 |".format(
     cont["ausencia"]))
@@ -341,12 +350,14 @@ w("1. **O motivacional concentra-se no dia.** Dos {} registros motivacionais, "
   "patriótica'*, *'o povo no poder'*, *'casa do povo'*, *'praça do povo'*, "
   "*'tomada do poder'*. **O diagnóstico é de anos; a convocação é de "
   "semanas.**".format(cont["M"]))
-w("2. **O contraquadro é quase todo judicial.** Das {} ocorrências de **C**, a "
-  "maior parte é **díade de arena** — *'presunção de inocência'* × "
-  "*'efetividade da jurisdição'* e variantes —, e só três são contraquadro de "
-  "ator político: PT-03B (*lawfare*), PT-50 (negação de vínculo) e PT-50A "
-  "(*'infiltrados'*). **A disputa de enquadramento deste caso corre, em boa "
-  "medida, dentro do Judiciário.**".format(cont["C"]))
+n_misto_c = sum(1 for a, f, _ in G.values() if "C" in f and a in MISTO)
+n_estat_c = sum(1 for a, f, _ in G.values() if "C" in f and a in ESTATAL)
+n_desaf_c = [i for i in ids if "C" in G[i][1] and G[i][0] in DESAFIANTE]
+assert n_misto_c + n_estat_c + len(n_desaf_c) == cont["C"], (n_misto_c, n_estat_c, len(n_desaf_c), cont["C"])
+w("2. **O contraquadro, por ator.** Das {} ocorrências de **C**, {} são díade "
+  "entre campos opostos, {} são de ator estatal e {} são de ator do campo "
+  "desafiante ou político: {}.".format(cont["C"], n_misto_c, n_estat_c,
+                                      len(n_desaf_c), ", ".join(n_desaf_c)))
 w("3. **E o prognóstico tem dois donos opostos.** *'Intervenção militar'* e "
   "*'anistia'* de um lado; *'defesa do Estado Democrático de Direito'*, "
   "*'restabelecimento da ordem'*, *'apuração de responsabilidades'* e "
@@ -355,7 +366,7 @@ w("3. **E o prognóstico tem dois donos opostos.** *'Intervenção militar'* e "
 w("")
 w("## 3. Registro por registro")
 w("")
-w("| id | de quem é o quadro | função inferida | base, no texto do campo |")
+w("| id | de quem é o quadro | função | base: texto do campo, ou inferência do ato |")
 w("|:--|:--|:--|:--|")
 ROT = {"D": "**D**", "P": "**P**", "M": "**M**", "C": "**C**"}
 for i in ids:
@@ -368,6 +379,8 @@ for i in ids:
         rot = "**∅** *(ausência medida)*"
     else:
         rot = " + ".join(ROT[c] for c in f)
+    if f not in ("0", "") and (J[i].get("framing_narrativa") or "").strip() in VAZIO:
+        rot += " *(sem texto: inferida)*"
     w("| `{}` | {} | {} | {} |".format(i, ator, rot, obs or "—"))
 w("")
 w("## 4. O que isto deixa para você")
@@ -387,9 +400,10 @@ w("| **a extensão a ator estatal** | **{} dos {}** quadros são de ator "
 w("| **os {} registros `N`** | {} — não são quadro de ação coletiva, e têm "
   "valor próprio, `N`, no campo |".format(
       cont["N"], ", ".join(i for i in ids if G[i][1] == "N")))
-w("| **os {} vazios** | são vazio de **ato sem enquadramento declarado** — "
-  "retirada de barreira, chegada de tropa, decisão administrativa. Distintos "
-  "de PT-01, que é **ausência medida na literatura** |".format(cont["0"]))
+w("| **os {} sem texto de enquadramento** | função **inferida do ato**, com a "
+  "base escrita registro a registro em §3. Aprovada pelo pesquisador em "
+  "11/12/2026. O gerador aceita código sem texto só com essa base. Distintos "
+  "de PT-01, que é **ausência medida na literatura** |".format(sem_texto))
 
 D = "docs/referencial/02_GRADE-FUNCIONAL-ENQUADRAMENTO.md"
 io.open(D, "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")

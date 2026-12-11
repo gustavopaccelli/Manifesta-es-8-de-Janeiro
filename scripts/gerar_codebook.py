@@ -1398,6 +1398,27 @@ for _arq, _ref, _desloc, _serve in [
     PROCEDENCIA["Fontes/14_Livros-brasileiros/" + _arq] = (
         _COLETA10, "literatura", "{} | {} | SERVE A: {}".format(_ref, _desloc, _serve))
 
+# OS DOIS LIVROS DA TAREFA 10, entregues pelo pesquisador em 10/12/2026. Não
+# ancoram registro: são análise contextual da conjuntura anterior ao ciclo, por
+# decisão dele, e não compõem o codebook nem os elementos causais.
+PROCEDENCIA["Fontes/14_Livros-brasileiros/SOLANO_O-odio-como-politica_Boitempo_2018.pdf"] = (
+    "Entregue pelo pesquisador na raiz do repositório em 10/12/2026 e movido para esta "
+    "pasta em 11/12/2026. Origem de aquisição não declarada ao projeto. COLETADO, NÃO "
+    "LIDO: não ancora registro",
+    "literatura",
+    "SOLANO (org.). O ódio como política. São Paulo: Boitempo, 2018. SERVE A: análise "
+    "contextual da conjuntura anterior ao ciclo (tarefa 10). A extração de texto do "
+    "arquivo não encontrou página de créditos (189 páginas).")
+PROCEDENCIA["Fontes/14_Livros-brasileiros/CAMPOS-MELLO_A-maquina-do-odio_Companhia-das-Letras_2020.pdf"] = (
+    "Entregue pelo pesquisador na raiz do repositório em 10/12/2026 e movido para esta "
+    "pasta em 11/12/2026. Origem de aquisição não declarada ao projeto. COLETADO, NÃO "
+    "LIDO: não ancora registro",
+    "literatura",
+    "CAMPOS MELLO, Patrícia. A máquina do ódio. São Paulo: Companhia das Letras, 2020. "
+    "ISBN 978-85-359-3362-8, conferido na página de créditos do arquivo (copyright 2020). "
+    "ARQUIVO PARCIAL: 21 páginas, contra 296 que o catálogo da editora registra. "
+    "SERVE A: análise contextual da conjuntura anterior ao ciclo (tarefa 10).")
+
 # O VOLUME INTEGRAL, que entrou em 08/10/2026 a noite no lugar dos oito offprints.
 PROCEDENCIA["Fontes/14_Livros-brasileiros/"
             "FARIA-MARQUES_Giros-a-direita-volume-integral_SertaoCult_2020.pdf"] = (

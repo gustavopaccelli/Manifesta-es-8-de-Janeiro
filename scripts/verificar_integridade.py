@@ -504,7 +504,11 @@ def main():
         # bibliografia teorica, fora da documental (FORA_DA_DOCUMENTAL). Documental segue 25 / 7.092.
         # 93 -> 96 PDFs, 13.310 -> 14.174 paginas: entram os TRES da Tarefa 17 (tilly2008 254 p.,
         # goertz2012 241 p., diani2003 369 p.), declarados em LIDOS em 07/12/2026. Documental segue 25 / 7.092.
-        BASE = (96, 14174, 25, 7092)
+        # 96 -> 98 PDFs, 14.174 -> 14.384 paginas: entram os DOIS livros da tarefa 10,
+        # entregues pelo pesquisador em 10/12/2026 e NAO LIDOS (NAO_LIDO em
+        # data/estado_de_leitura.json): Solano (189 p.) e Campos Mello (21 p., arquivo
+        # parcial). Documental segue 25 / 7.092.
+        BASE = (98, 14384, 25, 7092)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "

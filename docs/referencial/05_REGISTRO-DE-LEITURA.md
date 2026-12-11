@@ -2,20 +2,21 @@
 
 > **Peça gerada por `scripts/gerar_registro_leitura.py`. Não edite à mão.** É a resposta a um defeito com data: em 21/10/2026 eu relatei seis verbetes como *"lidos-a-ler"* e **os seis estavam lidos**, porque copiei uma lista de 30/09 do documento que **pedia** a leitura em vez de abrir o que a **registrava**. O estado de leitura vivia em prosa espalhada por sete documentos, e nada no ciclo conferia.
 
-**130 peças no corpus. 82 com estado MEDIDO, 48 com estado DECLARADO.**
+**132 peças no corpus. 82 com estado MEDIDO, 50 com estado DECLARADO.**
 
 ## 1. Como o estado é estabelecido — e a maior parte não é declarada
 
 | Origem | Quantas | Como |
 |:--|--:|:--|
 | **MEDIDO** | 82 | a peça **ancora registro** com `fonte_pagina`, e o passo 9 do ciclo confere a transcrição contra a folha do PDF. Leitura parcial **demonstrável**, não afirmada |
-| **DECLARADO** | 48 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
+| **DECLARADO** | 50 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
 
 | Estado | Peças |
 |:--|--:|
 | `ILEGIVEL` | 1 |
 | `LIDO_INTEGRAL` | 33 |
 | `LIDO_PARCIAL` | 96 |
+| `NAO_LIDO` | 2 |
 
 **Vocabulário.** `LIDO_INTEGRAL` · `LIDO_PARCIAL`, com o que foi lido · `NAO_LIDO` · `ILEGIVEL`, no corpus e sem camada de texto · `NAO_DECLARADO`, quando **nenhum documento do repositório registra o estado** — é confissão, não suposição.
 
@@ -140,10 +141,12 @@
 | `TATAGIBA_Entre-as-ruas-e-as-instituicoes-impeachment_Lusotopie-17-1_2018.pdf` | 20 | **LIDO_INTEGRAL** | DECLARADO | lida em 09-10/10/2026; não ancora registro. A camada de texto foi diagnosticada como cifrada por mim, e o diagnóstico estava errado — ver §8.6 do documento 13 | docs/analise/13_LITERATURA-BOLSONARISMO.md |
 | `VON-BULOW-ABERS_Denialism-and-populism-two-sides-of-a-coin_Government-and-Opposition-59_2024.pdf` | 19 | **LIDO_PARCIAL** | MEDIDO | ancora 2 registro(s) com 15 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `ABERS_Ativismo-institucional-criatividade-e-luta-na-burocracia_Editora-UnB_2021.pdf` | 359 | **LIDO_PARCIAL** | DECLARADO | lido em parte em 08/10/2026; offset medido impressa = PDF − 2 | docs/analise/14_LIVROS-BRASILEIROS.md |
+| `CAMPOS-MELLO_A-maquina-do-odio_Companhia-das-Letras_2020.pdf` | 21 | **NAO_LIDO** | DECLARADO | entregue pelo pesquisador em 10/12/2026 para a tarefa 10 (análise contextual da conjuntura anterior ao ciclo); não lido ainda; não ancora registro; arquivo parcial, de 21 páginas | entrega do pesquisador (raiz do repositório, 10/12/2026); movido para Fontes/14 em 11/12/2026 |
 | `FARIA-MARQUES_Giros-a-direita-volume-integral_SertaoCult_2020.pdf` | 258 | **LIDO_PARCIAL** | DECLARADO | capítulo de Marques, p. 241-255, identificado na leitura de 08/10/2026. O volume substituiu os oito offprints, e nenhum registro aponta para ele | docs/analise/14_LIVROS-BRASILEIROS.md |
 | `LAVALLE-CARLOS-DOWBOR-SZWAKO_Movimentos-sociais-e-institucionalizacao_EdUERJ_2018.pdf` | 414 | **LIDO_PARCIAL** | DECLARADO | lido em parte em 08/10/2026; offset medido impressa = PDF − 2. Traz a crítica ao marco teórico declarado do projeto | docs/analise/14_LIVROS-BRASILEIROS.md |
 | `MADEIRA-MARONA-DEL-RIO_Democracia-e-justica-na-America-Latina_EdUERJ_2022.pdf` | 427 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 7 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `SINGER-ARAUJO-RUGITSKY_O-Brasil-no-inferno-global_FFLCH-USP_2022.pdf` | 374 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 35 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `SOLANO_O-odio-como-politica_Boitempo_2018.pdf` | 189 | **NAO_LIDO** | DECLARADO | entregue pelo pesquisador em 10/12/2026 para a tarefa 10 (análise contextual da conjuntura anterior ao ciclo); não lido ainda; não ancora registro | entrega do pesquisador (raiz do repositório, 10/12/2026); movido para Fontes/14 em 11/12/2026 |
 | `CASTANEDA-JENKS_January-6th-and-de-democratization_Social-Sciences-12-4_2023.pdf` | 15 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 7 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `CHEN-LUKITO-KOO_Comparing-the-StopTheSteal-movement-across-platforms_Social-Media-and-Society-9-3_2023.pdf` | 13 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 7 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `PMDB-FUG_Uma-Ponte-para-o-Futuro_2015-10-29.pdf` | 19 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 5 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |

@@ -221,7 +221,7 @@ Os horários abaixo seguem a reconstituição do Relatório Final da CPMI. A seq
 ### 2.2 Ruptura (14h45–15h00)
 
 **14h45** — Diante do Congresso Nacional há **apenas 20 PMs** do 1º Batalhão de Policiamento de Choque (Patamo Alfa), sob comando do segundo-tenente Marco Aurélio Teixeira Feitosa (CPMI, p. 657).
-**Mecanismo.** *Subdimensionamento crítico do dispositivo*. Em termos de process tracing, esta é a condição necessária (*hoop test*) do sucesso da invasão: sem ela, nada do que se segue é possível. Combinada com os alertas das 08h53, 09h00 e 10h, torna-se também evidência forte (*smoking gun*) de disfunção não acidental.
+**Mecanismo.** *Subdimensionamento crítico do dispositivo*. Em termos de process tracing, a tese exige esse dispositivo como evidência, e o teste é de inferência (*hoop test*): se ele não tivesse existido, a afirmação de que o subdimensionamento foi condição da invasão cairia; como existiu, a hipótese sobrevive sem ficar confirmada, porque a rival de seletividade prevê o mesmo dispositivo. Combinada com os alertas das 08h53, 09h00 e 10h, torna-se também evidência forte (*smoking gun*) de disfunção não acidental.
 
 > **Contraprova que o relatório do interventor impõe — e que redireciona a atribuição de responsabilidade.** A conclusão G (p. 57) registra que o **Comandante-Geral da PMDF "esteve em campo atuando operacionalmente"** e "figurou entre os policiais militares feridos no combate direto aos ataques ao Supremo Tribunal Federal". Isso **enfraquece a leitura de conivência no topo da corporação** — quem está conivente não se fere na linha de frente.
 >

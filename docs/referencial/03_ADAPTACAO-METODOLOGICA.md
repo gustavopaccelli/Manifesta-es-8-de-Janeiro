@@ -231,14 +231,14 @@ A de 2016 entrou no corpus em 11/12/2026, entregue pelo pesquisador. A procedên
 ### 9.4 Para o pesquisador decidir
 
 - Se o marco declara a posição pragmática que a suficiência exige (§9.2, item 5). Não verifiquei o texto do marco para isso nesta leitura.
-- Se a justificativa de PT-28 passa a apresentar o *hoop test* como teste de inferência, e não como o que define a variante.
+- *Decidido em 11/12/2026, a pedido do pesquisador:* a justificativa de PT-28 passa a apresentar o *hoop test* como teste de inferência, e não como o que define a variante (`docs/analise/11_HIPOTESES-RIVAIS-PT-28.md`, §5).
 - Se a quarta variante de 2016, refinar teoria, tem lugar no projeto. Nesta leitura, não tem.
 - Se a obra de 2016 deve ser substituída por cópia da editora ou de biblioteca, dada a procedência não verificada da cópia entregue.
 
 ### 9.5 O que foi lido e o que não foi
 
-Lido em partes, na obra de 2016: caps. 1.1 e 1.3, com trecho de 1.2; 2.5; 3.1 e 3.2 até o início da assimetria; 6.2; 8.1 a 8.4 (8.4 em parte); 9.1, o trecho final de 9.3, 9.4, o início de 9.5 e o início de 9.6; 10.1 no trecho final e 10.2.
+Lido em partes, na obra de 2016: caps. 1.1 e 1.3, com trecho de 1.2; 2.5; 3.1 e 3.2 até o início da assimetria; 6.2; trecho de 6.8 em torno da passagem sobre hoops (impressa 201); 8.1 a 8.4 (8.4 em parte); 9.1, o trecho final de 9.3, 9.4, o início de 9.5 e o início de 9.6; 10.1 no trecho final e 10.2.
 
-Não lidos: caps. 2.1 a 2.4 e 2.6; 3.3 a 3.6; caps. 4 e 5; 6.1 e 6.3 a 6.10; cap. 7; 8.5 a 8.9; 9.2; o restante de 9.5 e 9.6; 9.7 a 9.9; 10.3 e 10.4; Notas e Referências.
+Não lidos: caps. 2.1 a 2.4 e 2.6; 3.3 a 3.6; caps. 4 e 5; 6.1, 6.3 a 6.7, o restante de 6.8, 6.9 e 6.10; cap. 7; 8.5 a 8.9; 9.2; o restante de 9.5 e 9.6; 9.7 a 9.9; 10.3 e 10.4; Notas e Referências.
 
 **Estado.** As afirmações de §9.1 e §9.2 saem das partes lidas. A classificação de 2016 **não é a classificação completa do livro**: o comparativo (cap. 7) e a conceitualização e medição (caps. 4 e 5) não entraram.

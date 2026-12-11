@@ -554,7 +554,7 @@ Escalada de repertório: da transposição de perímetro para a destruição mat
 
 <details><summary>Mecanismo causal atribuído (leitura do analista)</summary>
 
-Concentração simultânea no conjunto simbólico — por serem contíguas as três sedes, uma só concentração alcança os três alvos sem redeslocamento (nome atribuído em 10/10/2026, pela tarefa 19). A magnitude não repousa em estimativa pontual para as 15h26 — que não existe em fonte primária —, e sim na convergência de duas medições oficiais independentes na manhã do mesmo dia e na caracterização que a própria CPMI faz dos invasores. ACHADO ANALÍTICO: a SSP/DF dispunha de estimativa própria de público às 9h e ainda assim o Congresso estava guarnecido por 20 policiais às 14h45 (PT-28) — o número deixa de ser dado descritivo e passa a ser evidência sobre o conhecimento do Estado, reforçando o hoop test.
+Concentração simultânea no conjunto simbólico — por serem contíguas as três sedes, uma só concentração alcança os três alvos sem redeslocamento (nome atribuído em 10/10/2026, pela tarefa 19). A magnitude não repousa em estimativa pontual para as 15h26 — que não existe em fonte primária —, e sim na convergência de duas medições oficiais independentes na manhã do mesmo dia e na caracterização que a própria CPMI faz dos invasores. ACHADO ANALÍTICO: a SSP/DF dispunha de estimativa própria de público às 9h e ainda assim o Congresso estava guarnecido por 20 policiais às 14h45 (PT-28) — o número deixa de ser dado descritivo e passa a ser evidência sobre o conhecimento do Estado. O hoop test de PT-28 sobrevive a esse dado, sem por isso ficar confirmado.
 
 </details>
 

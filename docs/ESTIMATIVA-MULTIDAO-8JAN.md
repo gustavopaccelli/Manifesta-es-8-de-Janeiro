@@ -86,7 +86,7 @@ A resolução não só remove um risco — produz um argumento.
 
 **A SSP/DF tinha estimativa própria de público às 9h da manhã do dia 8.** Seis horas depois, às 14h45, o Congresso Nacional estava guarnecido por **20 policiais militares** (PT-28, CPMI p. 657).
 
-Isso desloca o número de categoria: ele deixa de ser dado descritivo sobre a multidão e passa a ser **evidência sobre o conhecimento do Estado**. A pergunta não é mais "quantos eram", e sim "por que um dispositivo de 20 policiais, com uma contagem de 3.000 pessoas em mãos desde as 9h". Reforça diretamente o *hoop test* de PT-28 e conversa com a moldura de **omissão dolosa** que o STF adotou na AP 2668.
+Isso desloca o número de categoria: ele deixa de ser dado descritivo sobre a multidão e passa a ser **evidência sobre o conhecimento do Estado**. A pergunta não é mais "quantos eram", e sim "por que um dispositivo de 20 policiais, com uma contagem de 3.000 pessoas em mãos desde as 9h". Sobrevive com o *hoop test* de PT-28, sem o confirmar, e conversa com a moldura de **omissão dolosa** que o STF adotou na AP 2668.
 
 Uma ressalva que estava enfraquecendo o texto passa a sustentá-lo.
 

@@ -87,7 +87,17 @@ Tolerância prolongada e dispositivo pequeno para um grupo rico em recurso e em 
 
 ## 5. Como fica PT-28
 
-**A redação do mecanismo está correta e não precisa mudar.** "Condição necessária (*hoop test*)" é exato nos termos de Collier (2011) e de Cunha & Araújo (2018, p. 97): condição necessária "tem que estar presente para um resultado ocorrer... mas ela não produz tal resultado quando isolada".
+**Reescrita em 11/12/2026.** A versão anterior desta seção dizia que a redação do mecanismo não precisava mudar, porque condição necessária (*hoop test*) seria exato nos termos de Collier (2011) e de Cunha & Araújo (2018, p. 97). O rótulo continua no registro. O que muda é o que ele afirma: o *hoop test* não é propriedade do mecanismo, e sim o modo como a evidência age sobre a hipótese. A advertência da §3.3 de `03_ADAPTACAO-METODOLOGICA.md` pedia essa precisão, e a obra de 2016 a sustenta (§9 do mesmo documento).
+
+**O que um *hoop test* faz.** A hipótese exige uma evidência para sobreviver. Se a evidência falta, a hipótese cai. Se ela aparece, a hipótese sobrevive, mas quase nada se confirma. A obra de 2016 diz que a falta de evidência desconfirma muito e que a presença diz pouco (impressa 201), e que, no teste de conjunto da congruência, cada passagem vale pouco e o valor se soma quando as evidências são independentes (impressa 287). Collier (2011, tabela 1, p. 825) registra o mesmo lado: passar afirma a relevância da hipótese, sem confirmá-la.
+
+**PT-28 como teste de inferência.** A hipótese de PT-28 é que o subdimensionamento foi condição sem a qual a invasão não se consumaria, neste caso. É uma inferência dentro do caso, e ela exige uma evidência: que o dispositivo era pequeno. A evidência existe no relatório da CPMI, p. 657: 20 policiais à frente do Congresso às 14h45. A hipótese passa no *hoop*, e é só isso que o teste garante.
+
+Passar, aqui, não discrimina. H2 prevê a mesma evidência, porque um grupo rico em recurso e em conexão política recebe dispositivo pequeno (seção 4). O que separa PT-28 de H2 é a evidência de escalada das seções 4 e 5, que H2 não prevê. A classe *hoop*, sozinha, não sustenta a tese.
+
+**O que a classe declara e o que não declara.** Declara a direção da inferência: a hipótese cai se a evidência falta, e sobrevive, sem se confirmar, se ela aparece. Não declara que o subdimensionamento seja condição necessária da invasão em geral, o que exigiria análise entre casos (§3.3 e §3.4 de `03_ADAPTACAO-METODOLOGICA.md`). E não declara que o teste define a variante: a obra de 2016 diz que o tipo de teste não define o método (impressa 269), e a variante do projeto é a de explicar o desfecho.
+
+**O registro.** O `mecanismo_causal` de PT-28 diz condição necessária (*hoop test*) para o sucesso da invasão. Dentro do caso, o enunciado é aceitável, porque a advertência permite afirmar que, neste caso, a condição faltava sem a qual a invasão não se consumaria. O parêntese deve ser lido como o teste da evidência, e não como classe do mecanismo. Se o registro deve dizer isso por extenso, é decisão do pesquisador.
 
 **O que falta a PT-28 é a declaração da rival, e ela cabe em quatro frases:**
 

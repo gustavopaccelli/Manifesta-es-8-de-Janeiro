@@ -296,7 +296,7 @@ A adaptação ao projeto, com as três variantes e o checklist, está em [`03_AD
 
 **A genealogia, e ela foi corrigida no repositório em 10/10/2026.** Collier (tab. 1) declara: *"adapted from Bennett (2010), who builds on categories formulated by **Van Evera (1997)**"*. Logo os quatro testes — *straw-in-the-wind*, ***hoop***, ***smoking gun***, *doubly decisive* — são de **Van Evera (1997)**, na formulação de **Bennett (2010)**, na apresentação de **Collier (2011)**. A atribuição anterior a Beach e Pedersen saiu de seis lugares, e os três nomes entraram no registro de atribuições retiradas da checagem 7 do ciclo.
 
-**O teste que o codebook usa.** PT-28 afirma **condição necessária (*hoop test*)**, e a âncora em português é precisa: condição necessária *"tem que estar presente para um resultado ocorrer… mas ela não produz tal resultado quando isolada"* (CUNHA e ARAÚJO 2018, p. 97).
+**O teste que o codebook usa.** PT-28 usa o *hoop test* e o lê como teste de inferência sobre a hipótese: a tese exige que o dispositivo fosse pequeno, a evidência está no relatório da CPMI (p. 657), e a hipótese sobrevive sem se confirmar, porque a rival de seletividade prevê a mesma evidência. A obra de 2016 atribui o termo a Van Evera (1997), na impressa 287, e diz que o tipo de teste não define o método (impressa 269). A definição de condição necessária da âncora em português (CUNHA e ARAÚJO 2018, p. 97) continua valendo, mas a afirmação de PT-28 é dentro do caso. Reescrita em 11/12/2026: ver `docs/analise/11_HIPOTESES-RIVAIS-PT-28.md`, §5.
 
 ### 5.3 O manual em português
 

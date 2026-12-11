@@ -22,7 +22,7 @@ Está fora do codebook de propósito. Codebook guarda dados; isto guarda pergunt
 | Corpus | **139 peças / 14.991 p.** no manifesto, em 15 eixos — 105 PDFs e 34 âncoras não-PDF, estas conferidas por arquivo inteiro desde 25/10/2026. Da documental: **59 peças / 7.092 p.**; de literatura: 80 peças |
 | Figuras | SVG da cadeia causal e cronologia navegável. **São a única parte do aparato escrita à mão**, e duas guardas as cobrem: o passo 13 confere que todo registro do codebook aparece na figura, e a tabela-espelho do passo 8 confere o **nome do mecanismo** de cada ponto contra o campo — com linha de base em zero divergências |
 | Verificação | `bash scripts/ciclo.sh` — **18 passos**: 11 geradores e 7 conferidores, entre eles as **12 checagens estruturais**. Toda linha de base reprova com código de saída ≠ 0; nenhuma apenas avisa |
-| Controle de versão | git desde **20/09/2026**, 171 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 11/12/2026 |
+| Controle de versão | git desde **20/09/2026**, 172 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 11/12/2026 |
 | Tarefas abertas | **3** — 10, 28, 16. A lista vive na seção *Ordem de ataque*, gerada pelo passo 5, e 35 tarefas estão fechadas |
 | Decisões pendentes | **1**, em 1 natureza. A lista vive na seção *Decisões pendentes*, no fim deste arquivo, gerada pelo passo 6 |
 | **Redação do artigo** | **não iniciada — por decisão, é o último item da fila.** Desde 25/10/2026 ela não tem mais pré-requisito de dado: a tarefa 26 fechou e não há decisão de campo aberta no codebook. **Começá-la é decisão do pesquisador** |
@@ -1111,9 +1111,9 @@ H2 explica bem a tolerância prolongada (PT-20), a não interdição das caravan
 
 **E a comparação que sustenta isso é interna** — mesma corporação, mesma praça, sete dias de intervalo —, não entre grupos, que é onde a seletividade sempre teria o que dizer.
 
-### 27.4 A redação de PT-28 não muda; falta-lhe declarar a rival
+### 27.4 A justificativa de PT-28 muda; falta-lhe declarar a rival
 
-"Condição necessária (*hoop test*)" está exato. O que falta é o parágrafo da seção 5 do documento 11, que **não inseri**: é acréscimo ao `mecanismo_causal` e é decisão sua.
+**Reescrita em 11/12/2026.** A justificativa passou a tratar o *hoop test* como teste de inferência sobre a hipótese, e não como propriedade do mecanismo (`docs/analise/11_HIPOTESES-RIVAIS-PT-28.md`, §5). O rótulo permanece no registro. O parágrafo da seção 5 do documento 11, com a declaração da rival, é o que **não inseri**: é acréscimo ao `mecanismo_causal` e é decisão sua.
 
 ### 27.5 Falta uma coisa só, e é um *smoking gun* em potencial
 

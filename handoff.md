@@ -1,6 +1,6 @@
 # Handoff — Manifestações 8 de Janeiro
 
-**Escrito em 13/12/2026**, ao fim da sessão de 11 a 13/12. Todo estado aqui foi medido nesta data.
+**Escrito em 13/12/2026**, ao fim da sessão de 11 a 13/12, e **atualizado no mesmo dia** após a origem da cópia de 2016 ser declarada (seções 2, 4, 5.5 e 6). Todo estado aqui foi medido nesta data.
 
 > **Antes de afirmar qualquer estado, rode `bash scripts/ciclo.sh` e leia a última linha.** As cifras deste arquivo envelhecem. As listas de tarefas e de decisões não estão aqui: vivem nas seções geradas de `docs/PENDENCIAS-ANALITICAS.md`, que os passos 5 e 6 do ciclo regeneram.
 
@@ -16,7 +16,7 @@ Reconstruir, por *process tracing*, a cronologia causal do 8 de janeiro de 2023 
 ## 2. Em que pé está
 
 - **Ciclo:** verde. Última linha do log: `== OK — ciclo completo sem falhas`.
-- **Git:** `main` em `b059f33`, igual a `origin/main`. Nenhum commit desde então. Duas modificações estão na árvore, e são saída do próprio ciclo, não conteúdo: a data e o contador de commits em `docs/PENDENCIAS-ANALITICAS.md`, e a data em `reports/AUDITORIA-FONTES.md`. Ver a fricção do contador na seção 5. A cópia do livro de 2016 que apareceu na raiz em 13/12 foi para a Lixeira no mesmo dia (seção 5, item 5).
+- **Git:** `main` em `53f8562`, igual a `origin/main`, com a árvore limpa. Commits desta data: `78d95bf` (saída do ciclo e este handoff) e `53f8562` (procedência do livro de 2016: envio do autor). Ver a fricção do contador na seção 5. A cópia do livro de 2016 que apareceu na raiz em 13/12 foi para a Lixeira no mesmo dia (seção 5, item 5).
 - **Corpus:** 139 peças: 105 PDFs (14.991 p.) e 34 âncoras não-PDF. Documental: 59 peças, sendo 25 PDFs (7.092 p.). Literatura: 80 peças. Cifras de `README.md`, linha 32, e da linha de base da checagem 6.
 - **Codebook:** 105 registros. A classe de teste fica no texto de `mecanismo_causal`, por convenção, porque não há coluna para ela. PT-18 e PT-20A têm `CLASSE DE TESTE`, como smoking gun contra a rival de seletividade. PT-28 declara as duas rivais. **PT-19B continua sem classe e sem rival.**
 - **Camada A:** 44 linhas. Estado: 39 LIDO, 2 FICHA e 3 IMPEDIDO. Rota: 42 CORPUS e 2 FECHADO.
@@ -28,7 +28,7 @@ Reconstruir, por *process tracing*, a cronologia causal do 8 de janeiro de 2023 
 - **Decisões do pesquisador fora do ledger:** existem só nesta conversa. Pôr uma delas no ledger muda a contagem, e isso é decisão dele.
   - (a) Enunciar uma hipótese federal para PT-20A, que é ato do GSI e não cabe nas hipóteses centradas no DF.
   - (b) Se a menção "(hoop test)" no registro de PT-28 deve ser escrita por extenso.
-  - (c) Origem documentada da cópia do livro de 2016 em Fontes, que o pesquisador diz ser a legítima (seção 5, item 5). Falta dizer de onde veio, para o registro refletir isso.
+  - (c) ~~Origem documentada da cópia do livro de 2016~~ **Resolvida em 13/12:** o pesquisador declarou que veio de envio do autor. O registro de `PROCEDENCIA` foi reescrito em `53f8562`.
   - (d) Aceitar ou não a leitura de seletividade como teoria de dimensionamento. A classe de PT-18 e PT-20A depende dela.
   - (e) Dar classe e rival a PT-19B.
 - **Anexo 14 do relatório do interventor:** não está no corpus. Ele nomeia os atos de 02 e 03/01/2023, que são o que separa H1 de H6. A pergunta sobre ele foi feita em 11/12/2026 e não foi respondida. **Não a repita, a menos que o pesquisador traga o assunto.**
@@ -71,7 +71,10 @@ Commits em `main`, em ordem:
 
 Fora do git: `Protest logics cover_v1.pdf`, que estava na raiz sem commit, foi para a Lixeira em 11/12. É recuperável.
 
-Nesta data, 13/12: nenhum conteúdo rastreado mudou. O ciclo regenerou a data e o contador de commits (seção 2). Este `handoff.md` é novo e fica sem commit.
+Nesta data, 13/12, em dois commits:
+
+- **`78d95bf`**: o ciclo regenerou a data e o contador de commits do painel e a data da auditoria de fontes. Este `handoff.md` entrou no git.
+- **`53f8562`**: `PROCEDENCIA` do livro de 2016 registra envio do autor, declarado pelo pesquisador e não verificado pela editora. Manifesto e painel foram regenerados pelo ciclo.
 
 ## 5. O que deu errado, e por quê
 
@@ -85,7 +88,7 @@ Cada falha traz a causa e o estado. Os itens abertos estão marcados.
 
 4. **FALHA: livro de 2016 fora do inventário.** A regra 2 do README manda que uma fonte nova entre em `PROCEDENCIA` **e** em `Fontes/LEIA-ME_fontes.md`. Só o primeiro foi feito. O ciclo ficou verde, porque a checagem 3 confere `PROCEDENCIA` e não a prosa do inventário. *Por quê:* confiei que a checagem cobria as duas coisas. *Estado:* **aberto, de propósito.** A convenção do inventário, eixo por eixo, é decisão do pesquisador (memória `pendencias-fora-do-ledger`, item 2). Hoje o eixo 05 não nomeia o Beach de 2013, o Motta de 2015 nem o Almeida de 2003. Acrescentar só o livro de 2016 seria escolher uma convenção sem dizer.
 
-5. **FALHA: o livro de 2016 foi lido e ancorado antes de a origem ser conferida.** A cópia chegou sem comprovante de origem. O nome original do arquivo, conferido na transcrição de 11/12, cita o libgen.li, e o tamanho bate com a cópia de hoje (16.565.083 bytes). Ao mover o arquivo para Fontes eu o renomeei, e o registro de procedência não guardou o nome original: esse erro de registro é meu. Um nome com essa marca é indício, não prova. Eu escrevi antes que a cópia não tinha origem legítima, e isso foi mais forte do que os fatos. Usei a cópia para a leitura, para a seção 9 do doc. 03 e para a passagem sobre hoops, impressa na p. 201, que sustenta a justificativa de PT-28. *Por quê:* a procedência foi registrada depois do uso, e deveria ter sido conferida antes. *Estado:* **aberto.** O pesquisador afirma que a cópia de Fontes é a legítima. Em 13/12 ele mandou para a Lixeira a cópia idêntica que apareceu na raiz (mesmo SHA-256, com nome que cita o libgen.li). O registro público ainda diz que a procedência não foi verificada, e a origem documentada não está escrita em lugar nenhum. Falta o pesquisador informar de onde veio a cópia de Fontes (compra, biblioteca, envio do autor ou da editora). Hash prova que são o mesmo arquivo, não de onde ele veio. Se a cópia for trocada um dia, a citação precisa ser reconferida nas passagens que o registro e o doc. 03 usam.
+5. **FALHA: o livro de 2016 foi lido e ancorado antes de a origem ser conferida.** A cópia chegou sem comprovante de origem. O nome original do arquivo, conferido na transcrição de 11/12, cita o libgen.li, e o tamanho bate com a cópia de hoje (16.565.083 bytes). Ao mover o arquivo para Fontes eu o renomeei, e o registro de procedência não guardou o nome original: esse erro de registro é meu. Um nome com essa marca é indício, não prova. Eu escrevi antes que a cópia não tinha origem legítima, e isso foi mais forte do que os fatos. Usei a cópia para a leitura, para a seção 9 do doc. 03 e para a passagem sobre hoops, impressa na p. 201, que sustenta a justificativa de PT-28. *Por quê:* a procedência foi registrada depois do uso, e deveria ter sido conferida antes. *Estado:* **origem declarada, não verificada pela editora.** Em 13/12 o pesquisador informou que a cópia de Fontes veio de envio do autor, e o registro de `PROCEDENCIA` foi reescrito em `53f8562`. Em 13/12 ele também mandou para a Lixeira a cópia idêntica que apareceu na raiz (mesmo SHA-256, com nome que cita o libgen.li). Hash prova que são o mesmo arquivo, não de onde ele veio; a declaração do autor é a origem registrada. Se a cópia for trocada um dia, a citação precisa ser reconferida nas passagens que o registro e o doc. 03 usam.
 
 6. **FALHA: frase de smoking gun deixada no relatório.** Na rodada anterior, a frase que dizia que a combinação com os alertas era smoking gun de disfunção não acidental foi só sinalizada, não corrigida. *Por quê:* tratei a ressalva como se fosse a entrega. A frase estava errada pela lógica de Van Evera: a evidência passa no teste e não confirma nada, porque a rival de seletividade e a de descontinuidade também preveem alertas emitidos e dispositivo pequeno. *Estado:* corrigida em `6f34b37`, a pedido.
 
@@ -111,7 +114,9 @@ Cada falha traz a causa e o estado. Os itens abertos estão marcados.
 
 ## 6. Próximo passo
 
-**A cópia da raiz já foi para a Lixeira em 13/12**, depois de conferido o SHA-256 contra a de Fontes. **Próximo passo: o pesquisador informa de onde veio a cópia de Fontes** (seção 5, item 5). Com essa origem, a entrada `PROCEDENCIA` de `scripts/gerar_codebook.py` (linha 555) pode ser reescrita, e o manifesto e o codebook regenerados. Antes de commitar, rode `bash scripts/ciclo.sh` e leia a última linha. A decisão sobre trocar a cópia por edição da editora ou de biblioteca continua aberta, e destrava a conferência das citações de PT-28 e a entrada no inventário (item 4).
+**A cópia da raiz já foi para a Lixeira em 13/12**, depois de conferido o SHA-256 contra a de Fontes. **A origem da cópia de Fontes já foi declarada** (envio do autor) e registrada em `53f8562`.
+
+**Próximo passo:** a convenção do inventário `Fontes/LEIA-ME_fontes.md` (item 4), que é decisão do pesquisador sobre como nomear os eixos. Antes de qualquer commit, rode `bash scripts/ciclo.sh` e leia a última linha. A decisão sobre trocar a cópia por edição da editora ou de biblioteca continua aberta, e destrava a conferência das citações de PT-28.
 
 A ordem de ataque segue 10, 28 e 16. As três dependem de material ou decisão do pesquisador: os dois livros da 10, o conjunto da ACLED da 28, e a 16 vem depois das duas.
 

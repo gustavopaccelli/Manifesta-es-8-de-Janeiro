@@ -623,6 +623,10 @@ BASE_ARQUIVOS_POR_DIRETORIO = {
         "JUNG_Disentangling-protest-cycles_Mobilization-15-1_2010.pdf",
         "KRIESI-HUTTER-BOJAR_Contentious-episode-analysis_Mobilization-24-3_2019.pdf",
         "Livro_Process tracing.pdf",
+        # ACRESCENTADO EM 13/12/2026: MEYER e STAGGENBORG (1996), entregue pelo pesquisador
+        # por envio de PDF do JSTOR. Peca de referencial, NAO e item da camada A nem ancora
+        # registro; sustenta o conceito de contramovimento ("Movements, Countermovements").
+        "MEYER-STAGGENBORG_Movements-countermovements-political-opportunity_AJS-101-6_1996.pdf",
         "MAYNTZ_Mechanisms-in-the-analysis-of-social-macro-phenomena_PSS-34-2_2004.pdf",
         "MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies-14-5_2015.pdf",
         "McADAM-TARROW-TILLY_Dynamics-of-Contention_Cambridge-2001.pdf",

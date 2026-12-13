@@ -2,19 +2,19 @@
 
 > **Peça gerada por `scripts/gerar_registro_leitura.py`. Não edite à mão.** É a resposta a um defeito com data: em 21/10/2026 eu relatei seis verbetes como *"lidos-a-ler"* e **os seis estavam lidos**, porque copiei uma lista de 30/09 do documento que **pedia** a leitura em vez de abrir o que a **registrava**. O estado de leitura vivia em prosa espalhada por sete documentos, e nada no ciclo conferia.
 
-**139 peças no corpus. 82 com estado MEDIDO, 57 com estado DECLARADO.**
+**140 peças no corpus. 82 com estado MEDIDO, 58 com estado DECLARADO.**
 
 ## 1. Como o estado é estabelecido — e a maior parte não é declarada
 
 | Origem | Quantas | Como |
 |:--|--:|:--|
 | **MEDIDO** | 82 | a peça **ancora registro** com `fonte_pagina`, e o passo 9 do ciclo confere a transcrição contra a folha do PDF. Leitura parcial **demonstrável**, não afirmada |
-| **DECLARADO** | 57 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
+| **DECLARADO** | 58 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
 
 | Estado | Peças |
 |:--|--:|
 | `ILEGIVEL` | 1 |
-| `LIDO_INTEGRAL` | 39 |
+| `LIDO_INTEGRAL` | 40 |
 | `LIDO_PARCIAL` | 97 |
 | `NAO_LIDO` | 2 |
 
@@ -73,6 +73,7 @@
 | `Livro_Process tracing.pdf` | 104 | **LIDO_PARCIAL** | DECLARADO | trechos conceituais com página — condição necessária e suficiente, p. 92 e 97 | docs/analise/09_CONCEITO-MECANISMO.md |
 | `MACHAMER-DARDEN-CRAVER_Thinking-about-mechanisms_Philosophy-of-Science-67-1_2000.pdf` | 25 | **LIDO_INTEGRAL** | DECLARADO | integral, 25 folhas (PDF), pp. 1-25; impressa = folha; lida em 11/12/2026 | docs/analise/16_CAMADA-A-MOBILIZATION.md |
 | `MAYNTZ_Mechanisms-in-the-analysis-of-social-macro-phenomena_PSS-34-2_2004.pdf` | 23 | **LIDO_INTEGRAL** | DECLARADO | integral, 23 folhas | docs/analise/09_CONCEITO-MECANISMO.md |
+| `MEYER-STAGGENBORG_Movements-countermovements-political-opportunity_AJS-101-6_1996.pdf` | 34 | **LIDO_INTEGRAL** | DECLARADO | JSTOR, pp. 1628-1660 (AJS 101(6), 1996), integral, com referências. Lida em 13/12/2026. Proposições 1 a 14 e a tese central: interação entre movimento e contramovimento aumenta quando o Estado habilita sem satisfazer os desafiantes; estrutura federal e alternância de arena (Prop. 1, 8, 9); oposição a movimento ancorada em ameaça de valores (Prop. 3). Não ancora registro: é referencial. | docs/referencial/05_REGISTRO-DE-LEITURA.md |
 | `MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies-14-5_2015.pdf` | 22 | **LIDO_INTEGRAL** | DECLARADO | integral, 22 folhas (PDF), referências inclusas; versão on-line, com paginação própria de 1 a 20 (folha = página + 2); citada como 2014, pelo próprio PDF ('Published online: 13 Aug 2014'); lida em 11/12/2026 | docs/analise/16_CAMADA-A-MOBILIZATION.md |
 | `McADAM-TARROW-TILLY_Dynamics-of-Contention_Cambridge-2001.pdf` | 411 | **LIDO_PARCIAL** | DECLARADO | trechos definidores citados por folha impressa: brokerage 26, certification 145 e 158, mobilizing structures 45, threshold 307, scale shift 332, difusão 333; offset impressa = PDF − 24 | docs/referencial/01_QUADRO-TEORICO-METODOLOGICO.md |
 | `SNOW-BENFORD-McCAMMON-HEWITT-FITZGERALD_Framing-perspective-25-anos_Mobilization-19-1_2014.pdf` | 24 | **LIDO_INTEGRAL** | DECLARADO | integral; o ARQUIVO tem 24 folhas e o ARTIGO tem 23 — a linha de copyright diz 23-45 e a folha 24 é anúncio da editora; offset impressa = PDF + 22 | docs/analise/16_CAMADA-A-MOBILIZATION.md |

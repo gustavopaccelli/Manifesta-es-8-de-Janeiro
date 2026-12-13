@@ -1449,6 +1449,16 @@ PROCEDENCIA["Fontes/05_Bibliografia-teorica/ALMEIDA_Opportunity-organizations-th
     "in authoritarian settings. American Journal of Sociology 109(2): 345-400. Versão "
     "publicada, com cabeçalhos da revista na folha 1. SERVE A: contenção induzida por ameaça "
     "e onda de protesto (PT-09 e PT-12 pelo uso declarado na triagem; ficha 4).")
+PROCEDENCIA["Fontes/05_Bibliografia-teorica/MEYER-STAGGENBORG_Movements-countermovements-political-opportunity_AJS-101-6_1996.pdf"] = (
+    "PDF do JSTOR enviado pelo pesquisador em 13/12/2026 e copiado para Fontes/05 no mesmo dia. "
+    "Carimbo de download de 13/12/2026 na folha 1; Licença JSTOR: uso acadêmico individual, "
+    "redistribuição vedada — não vai ao remoto público (o *.pdf de Fontes/ já é ignorado pelo git).",
+    "literatura",
+    "MEYER, David S.; STAGGENBORG, Suzanne. Movements, countermovements, and the structure of "
+    "political opportunity. American Journal of Sociology 101(6): 1628-1660, 1996. "
+    "JSTOR 2782114. SERVE A: conceito de contramovimento e a estrutura de oportunidade política "
+    "(proposições da seção de análise, ver docs/referencial). ",
+)
 PROCEDENCIA["Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies-14-5_2015.pdf"] = (
     "Entregue pelo pesquisador na raiz do repositório em 11/12/2026 e movido para esta "
     "pasta no mesmo dia. Origem de aquisição não declarada ao projeto. PDF da Taylor & "

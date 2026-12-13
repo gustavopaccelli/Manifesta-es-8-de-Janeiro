@@ -519,7 +519,9 @@ def main():
         # 104 -> 105 PDFs, 14.536 -> 14.991 paginas: entra BEACH-PEDERSEN, Causal Case
         # Study Methods (Michigan, 2016), 455 folhas, entregue pelo pesquisador na raiz
         # em 11/12/2026 e LIDO EM PARTES na mesma data. Documental segue 25 / 7.092.
-        BASE = (105, 14991, 25, 7092)
+        # 105 -> 106 PDFs, 14.991 -> 15.025 paginas em 13/12/2026: entra MEYER e STAGGENBORG
+        # (1996), referencial sobre contramovimento, por PDF do JSTOR. Nao e item da camada A.
+        BASE = (106, 15025, 25, 7092)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "

@@ -553,8 +553,10 @@ PROCEDENCIA["Fontes/05_Bibliografia-teorica/McADAM-TARROW-TILLY_Dynamics-of-Cont
 # partes na mesma data; a leitura esta no registro de leitura e na secao 9 de
 # docs/referencial/03_ADAPTACAO-METODOLOGICA.md.
 PROCEDENCIA["Fontes/05_Bibliografia-teorica/BEACH-PEDERSEN_Causal-Case-Study-Methods_Michigan-2016.pdf"] = (
-    "Arquivo entregue pelo pesquisador na pasta raiz do projeto em 11/12/2026. "
-    "Procedência da cópia não verificada: a editora não foi consultada.",
+    "Arquivo enviado pelo autor ao pesquisador (origem declarada pelo pesquisador em "
+    "13/12/2026, não verificada pela editora). Entregue na pasta raiz do projeto em "
+    "11/12/2026 e movido para Fontes/ depois. Hash SHA-256 conferido com a cópia da raiz, "
+    "já descartada.",
     "bibliografia",
     "BEACH, D.; PEDERSEN, R. B. 'Causal Case Study Methods: Foundations and Guidelines "
     "for Comparing, Matching, and Tracing'. Ann Arbor: The University of Michigan Press, "

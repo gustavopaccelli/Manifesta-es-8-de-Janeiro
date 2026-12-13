@@ -31,7 +31,7 @@ Reconstruir, por *process tracing*, a cronologia causal do 8 de janeiro de 2023 
   - (c) ~~Origem documentada da cópia do livro de 2016~~ **Resolvida em 13/12:** o pesquisador declarou que veio de envio do autor. O registro de `PROCEDENCIA` foi reescrito em `53f8562`.
   - (d) Aceitar ou não a leitura de seletividade como teoria de dimensionamento. Aceita pelo pesquisador; a classe de PT-18 e PT-20A depende dela.
   - (e) **Decidida em 13/12, por delegação:** teste de inferência de sobra (hoop test) contra a H6, no registro de PT-19B.
-- **Anexo 14 do relatório do interventor:** não está no corpus. Ele nomeia os atos de 02 e 03/01/2023, que são o que separa H1 de H6. Procurado em 13/12/2026, a pedido do pesquisador: não foi localizado em buscas abertas nem nas páginas lidas. O Congresso em Foco fala em 15 documentos anexos e a Folha PE, em 17; a contagem não confere. A Carta Capital publica um PDF do relatório, `1-RELATÓRIO-FINAL.pdf`, em https://www.cartacapital.com.br/wp-content/uploads/2023/01/1-RELAT%C3%93RIO-FINAL.pdf, que não foi aberto para ver se traz anexos. Se não trouxer, o Anexo 14 não está em fonte aberta que eu tenha achado; o pesquisador pode baixar e disponibilizar.
+- **Anexo 14 do relatório do interventor:** não está no corpus nem no PDF da Carta Capital. Esse PDF foi baixado e lido em 13/12/2026: é byte a byte o arquivo de `Fontes/03_T0_8-de-janeiro/` (mesmo SHA-256, 62 páginas, texto idêntico), com a lista de anexos nas pp. 61-62 e nenhum anexo reproduzido. O Anexo 14 aparece em duas passagens: na p. 61, como "Atos de nomeação e publicação de férias de Anderson Gustavo Torres, e demais autoridades"; e na p. 58, que o cita para a viagem do secretário a Orlando, "embora não estivesse de férias". Os atos de 02 e 03/01 já estão reproduzidos no corpo, na p. 36 (DODF 02, de 03/01/2023). Segundo o documento 11, §6.2, a separação entre H1 e H6 depende deles. **Conflito em aberto:** a tarefa 24 da ordem de ataque, já fechada, diz que a troca de cargos centrais não se confirma, mas o DODF que o relatório reproduz mostra a troca de secretário-executivo e de subsecretário de Inteligência. Antes de usar qualquer um dos dois, conferir o DODF na fonte primária. Procurado em buscas abertas em 13/12/2026: não localizado. O Congresso em Foco fala em 15 documentos anexos, e a Folha PE, em 17.
 
 ## 3. Arquivos envolvidos
 
@@ -119,7 +119,7 @@ Cada falha traz a causa e o estado. Os itens abertos estão marcados.
 
 **A cópia da raiz já foi para a Lixeira em 13/12**, depois de conferido o SHA-256 contra a de Fontes. **A origem da cópia de Fontes já foi declarada** (envio do autor) e registrada em `53f8562`.
 
-**Pendente do pesquisador:** baixar o PDF indicado no §2 e disponibilizá-lo, se quiser que eu confira se ele traz o Anexo 14.
+**Pendente:** conferir o DODF de 03/01/2023 na fonte primária, para resolver o conflito com a tarefa 24 (§2). O Anexo 14 segue sem fonte aberta localizada.
 
 **Próximo passo:** a convenção do inventário `Fontes/LEIA-ME_fontes.md` (item 4), que é decisão do pesquisador sobre como nomear os eixos. Antes de qualquer commit, rode `bash scripts/ciclo.sh` e leia a última linha. A decisão sobre trocar a cópia por edição da editora ou de biblioteca continua aberta, e destrava a conferência das citações de PT-28.
 

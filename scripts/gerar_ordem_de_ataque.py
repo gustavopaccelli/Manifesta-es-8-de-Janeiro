@@ -132,7 +132,7 @@ def guarda_g4(d):
 
 # --------------------------------------------------------------- medidas ---
 def medir_camada_a():
-    """Conta os 44 da camada A por estado de leitura, sem rede.
+    """Conta a camada A por estado de leitura, sem rede.
 
     Importa `localizar_camada_a` em vez de reimplementar: é o mesmo
     `estado()` que gera a planilha, e duas contagens do mesmo universo por
@@ -400,11 +400,13 @@ def autoteste():
             assert campo in v, "medido_a_mao sem " + campo
 
     chaves = medir(d)
-    # 43 -> 44 em 11/12/2026: entra a obra de 2016 (Causal Case Study Methods), em FICHA.
-    assert chaves["camada_a_total"] == "44", chaves["camada_a_total"]
+    # A contagem vem da triagem, por import do mesmo gerador da planilha, e não de um literal.
+    import localizar_camada_a as _camada_a
+    _total = len(_camada_a.carregar())
+    assert int(chaves["camada_a_total"]) == _total, chaves["camada_a_total"]
     soma = sum(int(chaves["camada_a_" + k])
                for k in ("lidos", "fichas", "impedidos", "pendentes"))
-    assert soma == 44, "os quatro estados da camada A não somam 44: " + str(soma)
+    assert soma == _total, "os quatro estados da camada A não somam {}: {}".format(_total, soma)
 
     # Prova negativa 1: chave inexistente aborta, em vez de sair no texto.
     try:
@@ -479,7 +481,7 @@ def autoteste():
     assert "### Fechadas" in bloco and "### Abertas" in bloco
     assert "{{" not in bloco, "sobrou chave não substituída no bloco"
     assert bloco.count("\n| ") >= len(d["tarefas"]), "linha de tarefa perdida"
-    print("autoteste OK — ledger íntegro, 44 na camada A, G4 limpa, "
+    print("autoteste OK — ledger íntegro, camada A conferida com a triagem, G4 limpa, "
           "seis provas negativas")
 
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-Onde ler cada um dos 44 itens da camada A — o passo que antecede a leitura.
+Onde ler cada item da camada A — o passo que antecede a leitura.
 
 Passo 3 do encaminhamento do item 11.3 da agenda (tarefa 17 da "Ordem de
 ataque") começa aqui. A triagem de `scripts/triar_dois.py` disse *quais* obras
@@ -14,7 +14,7 @@ disso não sobrevive à leitura — as dez fichas de
 `docs/analise/08_BIBLIOGRAFIA-METODOLOGICA.md` nomeiam quatro modos de falha,
 e a segunda leva de 29/09 nomeou um quinto. Este script não lê nenhuma obra. Ele
 responde a pergunta anterior: **desta lista, o que eu consigo abrir?** A resposta
-divide os 44 em rotas de acesso, e só a primeira delas permite ficha hoje.
+divide a camada A em rotas de acesso, e só a primeira delas permite ficha hoje.
 
 O TERCEIRO REGISTRO, E O QUE ELE ACRESCENTA. A verificação de 29/09 usou dois
 eixos — o DOI resolve (CrossRef, DataCite) e o título registrado casa com o
@@ -381,7 +381,7 @@ LIDOS = {
         "Fontes/05_Bibliografia-teorica/ALMEIDA_Opportunity-organizations-threat-induced-contention_American-Journal-of-Sociology-109-2_2003.pdf"),
     "10.1080/14742837.2014.947253": (
         "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
-        "Taylor & Francis, integral, 22 folhas (PDF), referências inclusas; versão on-line, com paginação própria de 1 a 20 (folha = página + 2); citada como 2015 pelo fascículo 14(5), pp. 576-595, segundo o registro do DOI (o arquivo não traz essa paginação); a coluna ano traz a data on-line; cite por folha do PDF",
+        "Taylor & Francis, integral, 22 folhas (PDF), referências inclusas; versão on-line, com paginação própria de 1 a 20 (folha = página + 2); ano 2014 pelo próprio PDF ('Published online: 13 Aug 2014' e 'To cite this article: (2014)', folha 1); o fascículo 14(5) é de 2015 pelo registro do DOI, não pelo documento; cite por folha do PDF",
         "Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-opportunities-GMOs_Social-Movement-Studies-14-5_2015.pdf"),
     "10.1177/0267323112441007": (
         "11/12 entregue pelo pesquisador na raiz; movido para Fontes/05 no mesmo dia",
@@ -820,8 +820,9 @@ def autoteste():
     assert normalizar("<i>Event</i> Catalogs, as Theories") == "event catalogs as theories"
 
     linhas = carregar()
-    # 43 -> 44 em 11/12/2026: entra a obra de 2016 (Causal Case Study Methods), lida em partes.
-    assert len(linhas) == 44, "a camada A tem 44 itens; achei {}".format(len(linhas))
+    # A contagem nao e literal: sai da triagem. A conferencia exata da planilha e a
+    # comparacao de bytes de conferir_planilha_camada_a.py.
+    assert linhas, "a camada A esta vazia na triagem"
 
     for doi, caminho in NO_CORPUS.items():
         assert (RAIZ / caminho).exists(), "arquivo declarado no corpus nao existe: " + caminho
@@ -1017,7 +1018,7 @@ def autoteste():
     finally:
         NO_CORPUS[_doi_nos_dois] = _guardado
 
-    print("autoteste OK — 44 itens, normalizador, as quatro rotas, os quatro "
+    print("autoteste OK — itens da triagem, normalizador, as quatro rotas, os quatro "
           "estados, as duas guardas de declaracao (disco e LIDOS), o contrato do "
           "cache e dez provas negativas")
 
@@ -1085,8 +1086,8 @@ def main():
         return 0
 
     linhas = carregar()
-    if len(linhas) != 44:
-        print("ABORTA: a camada A tem {} itens, nao 44".format(len(linhas)))
+    if not linhas:
+        print("ABORTA: a camada A esta vazia na triagem")
         return 1
 
     guardado = cache_lido()
@@ -1104,7 +1105,7 @@ def main():
         print("consultei {} DOIs no OpenAlex; {} vieram do cache".format(
             len(novos), len(linhas) - len(novos)))
     else:
-        print("todos os 44 vieram do cache de {}".format(CACHE.relative_to(RAIZ)))
+        print("todos os {} vieram do cache de {}".format(len(linhas), CACHE.relative_to(RAIZ)))
 
     saida, divergencias = montar_planilha(linhas, guardado)
     contagem = {"CORPUS": 0, "ABERTO": 0, "VITRINE": 0, "FECHADO": 0}
@@ -1155,7 +1156,7 @@ def main():
     # Legivel e o que tem camada de texto: CORPUS e ABERTO menos o IMPEDIDO, que e arquivo
     # sem texto (o Tarrow de 2009). Somar a rota contava esse arquivo como legivel.
     legiveis = sum(1 for d in saida if d["rota"] in ("CORPUS", "ABERTO") and d["estado"] != "IMPEDIDO")
-    print("Legíveis hoje: **{}** dos 44.".format(legiveis))
+    print("Legíveis hoje: **{}** dos {}.".format(legiveis, len(carregar())))
     print("Planilha: {}".format(SAIDA.relative_to(RAIZ)))
 
     if divergencias:

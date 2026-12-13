@@ -22,9 +22,9 @@ Está fora do codebook de propósito. Codebook guarda dados; isto guarda pergunt
 | Corpus | **139 peças / 14.991 p.** no manifesto, em 15 eixos — 105 PDFs e 34 âncoras não-PDF, estas conferidas por arquivo inteiro desde 25/10/2026. Da documental: **59 peças / 7.092 p.**; de literatura: 80 peças |
 | Figuras | SVG da cadeia causal e cronologia navegável. **São a única parte do aparato escrita à mão**, e duas guardas as cobrem: o passo 13 confere que todo registro do codebook aparece na figura, e a tabela-espelho do passo 8 confere o **nome do mecanismo** de cada ponto contra o campo — com linha de base em zero divergências |
 | Verificação | `bash scripts/ciclo.sh` — **18 passos**: 11 geradores e 7 conferidores, entre eles as **12 checagens estruturais**. Toda linha de base reprova com código de saída ≠ 0; nenhuma apenas avisa |
-| Controle de versão | git desde **20/09/2026**, 177 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 13/12/2026 |
+| Controle de versão | git desde **20/09/2026**, 178 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 13/12/2026 |
 | Tarefas abertas | **3** — 10, 28, 16. A lista vive na seção *Ordem de ataque*, gerada pelo passo 5, e 35 tarefas estão fechadas |
-| Decisões pendentes | **1**, em 1 natureza. A lista vive na seção *Decisões pendentes*, no fim deste arquivo, gerada pelo passo 6 |
+| Decisões pendentes | **2**, em 2 naturezas. A lista vive na seção *Decisões pendentes*, no fim deste arquivo, gerada pelo passo 6 |
 | **Redação do artigo** | **não iniciada — por decisão, é o último item da fila.** Desde 25/10/2026 ela não tem mais pré-requisito de dado: a tarefa 26 fechou e não há decisão de campo aberta no codebook. **Começá-la é decisão do pesquisador** |
 
 > **O que este painel NÃO repete, de propósito.** As tarefas e as decisões abertas têm cada uma a sua seção gerada, e listá-las aqui seria a quarta cópia — a contabilidade deste projeto já envelheceu quatro vezes por cópia à mão, e o histórico está nos itens 49, 78, 83 e 90. **Os itens numerados abaixo são um log cronológico:** a cifra dentro de um item era verdade no dia dele e fica como está.
@@ -6436,13 +6436,19 @@ Não ficou pendência de dados sob responsabilidade minha. Fica para o pesquisad
 
 **A ordem não é de prioridade, e sim de natureza.** Dentro de cada grupo, a ordem é a de nascimento.
 
-**São uma decisões abertas, em uma naturezas:** o remoto é público (1).
+**São duas decisões abertas, em duas naturezas:** hipótese do registro (1) · classe e rival (1).
 
-### O remoto é público
+### Hipótese do registro
 
 | Decisão | Nasceu | Onde |
 |:--|:--|:--|
-| **A higiene que sobrou da tarefa 15:** os PDFs do corpus que seguem no **histórico** do git — removê-los exige reescrita e `push --force` —, o PDF versionado em `.backup_pre_lula/`, os oito `.docx` de síntese, e o ramo `backup-antes-de-destrackear-pdfs`, que segue local. **Deixada para o final por decisão do pesquisador em 10/12/2026:** o repositório público não é prioridade; o foco é o banco de dados do processo. | 13/10/2026 | §46.5 |
+| **Enunciar uma hipótese federal para PT-20A.** O ato é do GSI, fora das hipóteses centradas no DF. Três alternativas foram propostas em 13/12/2026 e aguardam escolha do pesquisador. | 13/12/2026 | §27 |
+
+### Classe e rival
+
+| Decisão | Nasceu | Onde |
+|:--|:--|:--|
+| **Dar classe de teste e rival a PT-19B.** PT-19B ainda não tem classe nem rival. Interpretações propostas em 13/12/2026 aguardam escolha do pesquisador. | 13/12/2026 | §2 |
 
 ### Decididas
 
@@ -6464,6 +6470,9 @@ Não ficou pendência de dados sob responsabilidade minha. Fica para o pesquisad
 | ~~A regra de contagem e a unidade (D2)~~ | ✅ 09/12/2026 — regra aplicada, com a composição (a) de `composicao-61` |
 | ~~A guarda temporal dos campos de resposta e mecanismo (D3)~~ | ✅ 09/12/2026 — checagem 11 no ciclo, zero acusada no codebook atual |
 | ~~A composição dos 61 pedidos~~ | ✅ 09/12/2026 — composição (a) adotada; (b) fica registrada como leitura descartada |
+| ~~A higiene que sobrou da tarefa 15: os PDFs do corpus que seguem no histórico do git — removê-los exige reescrita e `push --force` —, o PDF versionado ~~ | ✅ 13/12/2026 — esquecida pelo pesquisador ("fora do escopo"); o histórico do git não é reescrito |
+| ~~A menção '(hoop test)' no registro de PT-28~~ | ✅ 13/12/2026 — por extenso em PT-28 |
+| ~~A leitura de seletividade como teoria de dimensionamento~~ | ✅ 13/12/2026 — aceita pelo pesquisador |
 
 **O que NÃO está nesta lista, e por quê.** As quatro dívidas de Beach e Pedersen, as cobranças dos onze verbetes e a cristalização de quadro **não são decisões**: são trabalho de redação, e a tarefa 16 as cobre. Os limites declarados do aparato **não são decisões suas**: são propostas minhas, e vivem nas seções dos itens que as nomearam. **E esta frase nomeava quatro deles até 27/10/2026, quando três haviam sido fechados no mesmo dia** — a extensão da G2 e da G4 a `reports/` (item 93), a guarda da exceção ociosa (item 92) e a extensão aos manuais e ao inventário (item 94). **Enumerar limites aqui é fazer à mão o que este arquivo existe para gerar**, e por isso a enumeração saiu em vez de ser corrigida.
 

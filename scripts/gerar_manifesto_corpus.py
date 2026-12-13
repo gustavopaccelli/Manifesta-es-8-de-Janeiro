@@ -221,6 +221,16 @@ def main():
             print("      %s" % l["caminho"])
     else:
         print("  OK — toda peça tem rota de obtenção declarada")
+    # GUARDA DE BYTE DO NAO-PDF FORA DO MANIFESTO (decidida em 13/12/2026, pelo pesquisador:
+    # "resolva"). Gold e Peña fica fora do manifesto por recorte deliberado (seção 11.5 do
+    # doc. 12), mas o byte dele passa a ser vigiado por hash fixado aqui. Trocar o arquivo
+    # sem trocar este hash reprova o ciclo; trocar o hash é decisão registrada aqui.
+    GOLD_PENA = "Fontes/12_Camada-T-1_Literatura/GOLD-PENA_Rise-of-the-contentious-right_LAPS-63-3_2021_versao-aceita.md"
+    GOLD_PENA_SHA256 = "cdff68c52e0f54b90ba136285de56929beb7385d354d75c0904885632ebf9100"
+    if sha256(GOLD_PENA) != GOLD_PENA_SHA256:
+        print("FALHA: %s mudou de byte — o hash fixado é %s" % (GOLD_PENA, GOLD_PENA_SHA256))
+        return 1
+    print("  OK — byte de Gold e Peña confere com o hash fixado")
     return 0
 
 

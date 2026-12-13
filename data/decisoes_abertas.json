@@ -153,11 +153,50 @@
     },
     {
       "id": "higiene-historico",
-      "estado": "aberta",
+      "estado": "decidida",
       "natureza": "o remoto é público",
       "o_que": "**A higiene que sobrou da tarefa 15:** os PDFs do corpus que seguem no **histórico** do git — removê-los exige reescrita e `push --force` —, o PDF versionado em `.backup_pre_lula/`, os oito `.docx` de síntese, e o ramo `backup-antes-de-destrackear-pdfs`, que segue local. **Deixada para o final por decisão do pesquisador em 10/12/2026:** o repositório público não é prioridade; o foco é o banco de dados do processo.",
       "onde": "46.5",
-      "nasceu": "13/10/2026"
+      "nasceu": "13/10/2026",
+      "quando": "✅ 13/12/2026 — esquecida pelo pesquisador (\"fora do escopo\"); o histórico do git não é reescrito"
+    },
+    {
+      "id": "hoop-test-extenso",
+      "estado": "decidida",
+      "natureza": "redação do registro",
+      "o_que": "**A menção '(hoop test)' no registro de PT-28.** **DECIDIDA em 13/12/2026, pelo pesquisador (\"Resolva\"): escrever por extenso** — 'teste de inferência de sobra (hoop test)' —, na `mecanismo_causal` de PT-28. Zero registro mudou de classe.",
+      "onde": "27",
+      "nasceu": "13/12/2026",
+      "quando": "✅ 13/12/2026 — por extenso em PT-28"
+    },
+    {
+      "id": "seletividade-dimensionamento",
+      "estado": "decidida",
+      "natureza": "teoria de dimensionamento",
+      "o_que": "**A leitura de seletividade como teoria de dimensionamento.** **DECIDIDA em 13/12/2026, pelo pesquisador (\"Aceite\"): aceita.** A classe de teste de PT-18 e PT-20A depende dela, e ela passa a valer como premissa declarada do projeto.",
+      "onde": "4",
+      "nasceu": "13/12/2026",
+      "quando": "✅ 13/12/2026 — aceita pelo pesquisador"
+    },
+    {
+      "id": "hipotese-federal-pt20a",
+      "estado": "aberta",
+      "natureza": "hipótese do registro",
+      "o_que": "**Enunciar uma hipótese federal para PT-20A.** O ato é do GSI, fora das hipóteses centradas no DF. Três alternativas foram propostas em 13/12/2026 e aguardam escolha do pesquisador.",
+      "onde": "27",
+      "nasceu": "13/12/2026",
+      "quando": "",
+      "depende": "escolha do pesquisador entre as alternativas"
+    },
+    {
+      "id": "pt19b-classe-rival",
+      "estado": "aberta",
+      "natureza": "classe e rival",
+      "o_que": "**Dar classe de teste e rival a PT-19B.** PT-19B ainda não tem classe nem rival. Interpretações propostas em 13/12/2026 aguardam escolha do pesquisador.",
+      "onde": "2",
+      "nasceu": "13/12/2026",
+      "quando": "",
+      "depende": "escolha do pesquisador entre as interpretações"
     }
   ],
   "depois": [

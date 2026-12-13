@@ -232,7 +232,7 @@ Acrescentar, ao fim do item, o tratamento de hipóteses rivais e o limite de des
 | Onde | Acréscimo | Custo | Ganho |
 |:--|:--|--:|:--|
 | §2, camada discursiva | Cammaerts (2012) na disputa de nomeação | ~12 palavras | Ancora em teoria o que hoje se apoia só no Manchetômetro |
-| §2, parágrafo do Sri Lanka | Motta, Renata (2015) | ~8 palavras | Converte a correção empírica em contribuição teórica |
+| §2, parágrafo do Sri Lanka | Motta, Renata (2014) | ~8 palavras | Converte a correção empírica em contribuição teórica |
 | §3, item 2 | Mahoney (2012) junto a Beach e Pedersen | ~6 palavras | Sustenta a lógica dos testes |
 | §2, camada organizacional | Almeida (2003) sobre contenção induzida por ameaça | ~20 palavras | Responde à objeção de que não houve abertura política |
 

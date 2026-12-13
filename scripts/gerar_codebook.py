@@ -1455,10 +1455,11 @@ PROCEDENCIA["Fontes/05_Bibliografia-teorica/MOTTA_Transnational-discursive-oppor
     "Francis com carimbo de download da New York University, 30/04/2015, na folha 1. LIDO "
     "INTEGRALMENTE, 22 folhas, com referências",
     "literatura",
-    "MOTTA, Renata (2015). Transnational discursive opportunities and social movement risk "
+    "MOTTA, Renata (2014). Transnational discursive opportunities and social movement risk "
     "frames opposing GMOs. Social Movement Studies 14(5): 576-595. DOI 10.1080/14742837.2014.947253. "
-    "Publicado on-line em 13/08/2014. O fascículo e as páginas vêm do registro do DOI (Crossref e "
-    "OpenAlex); o PDF é a versão on-line, sem a paginação do fascículo. SERVE A: oportunidade "
+    "Ano pelo próprio PDF: 'Published online: 13 Aug 2014' e 'To cite this article: (2014)', na "
+    "folha 1. O fascículo 14(5) é de 2015 pelo registro do DOI (Crossref e OpenAlex), não pelo "
+    "documento; o PDF é a versão on-line, sem a paginação do fascículo. SERVE A: oportunidade "
     "discursiva e quadro de risco (ficha 5).")
 
 # QUATRO FONTES DA CAMADA A, entregues pelo pesquisador na raiz em 11/12/2026 e lidas

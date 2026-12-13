@@ -574,6 +574,11 @@
         "Meyer, David S.",
         "Staggenborg"
       ]
+    },
+    "Fontes/02_T-1_Articulacao/DODF-002_Decreto-02-01-2023_Cupula-SSPDF_2023-01-03.pdf": {
+      "estado": "LIDO_PARCIAL",
+      "o_que": "lida em PARTE, 50 p., paginação impressa igual à do PDF. Lidas por extração de texto: p. 13 (decreto de 02/01/2023 com os seis atos da SSP-DF) e p. 23 (portarias da SSP-DF, com as assinaturas de Júlio Danilo e Milton Rodrigues Neves). O restante foi pesquisado por texto, sem leitura integral: a busca pelos seis nomes, por PMDF e por 'Operações Integradas' não achou ato sobre eles fora da p. 13. Baixada do arquivo oficial do DODF em 13/12/2026; SHA-256 1014c6166fb06239de3f475707bd23703263b7ff988f228d67a6c6e47c8a3138.",
+      "registrado_em": "docs/PENDENCIAS-ANALITICAS.md"
     }
   },
   "fora_do_corpus": {

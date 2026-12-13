@@ -146,7 +146,9 @@ O anexo 14 do relatório do interventor é nomeado: "**Atos de nomeação e publ
 
 **A terceira é a disjunção que o conjunto de hipóteses tem de resolver**, enunciada por testemunha e não pelo pesquisador — e o projeto já tem a resposta para um dos ramos: **PT-19B refuta o primeiro**, porque a informação chegou, por canal dedicado criado para isso.
 
-#### 30/09/2026 — o Diário Oficial não confirma a troca do escalão
+#### 30/09/2026 — o Diário Oficial não confirma a troca do escalão (corrigido em 13/12/2026)
+
+> **Correção de 13/12/2026.** A varredura desta data errou para 03/01: o nº 2 do DODF, p. 13, publica a troca do secretário executivo, do subsecretário de Inteligência e do subsecretário de Ensino e Gestão de Pessoas, em decreto de 02/01/2023. A contagem de três decretos está errada: são quatro, e o parágrafo abaixo sobre H6 deixa de valer como está. O quadro completo está em `docs/PENDENCIAS-ANALITICAS.md`, §30.1. Reavaliar H6 é decisão do pesquisador.
 
 Varridas todas as seções do DODF de **02 a 09/01/2023** — 1.740 matérias em 177 páginas —, os atos de pessoal da SSP-DF são **três**: a nomeação de Torres (decreto de 1º/01, DODF 001 p. 16), a troca do Chefe da **Ajudância de Ordens do Gabinete** (decreto de 03/01, DODF 003 p. 35) e a exoneração de Torres (decreto de 08/01). **A Ajudância de Ordens é o apoio pessoal do secretário, não a estrutura de planejamento e coordenação.**
 
@@ -157,6 +159,8 @@ Varridas todas as seções do DODF de **02 a 09/01/2023** — 1.740 matérias em
 ### 6.3 Um segundo achado, que nenhuma das seis hipóteses previa
 
 O relatório da CPMI (p. 874) registra que **Fernando de Sousa Oliveira, que estava no comando da SSP-DF no dia 8**, tinha o nome ainda **não publicado no DODF** — era "apenas um '**funcionário de fato**' na Administração Pública do GDF" —, disse não ter sido apresentado formalmente "sequer ao governador, muito menos aos comandantes das forças", e teve a **nomeação oficial publicada só em 9 de janeiro**, início das férias formais de Torres.
+
+> **Correção de 13/12/2026.** A publicação em 9 de janeiro que este parágrafo atribui à CPMI não se sustenta: o Diário Oficial nº 2, de 03/01/2023, p. 13, publicou a nomeação de Fernando de Sousa Oliveira como secretário executivo, antes do dia 8. O depoimento de que ele não foi apresentado formalmente aos comandantes não é contradito pelo Diário Oficial. A conclusão seguinte, e a reabertura de H4, dependem dessa premissa; mantê-la, revisá-la ou retirá-la é decisão do pesquisador.
 
 **Quem estava na cadeira no dia 8 não tinha autoridade formal sobre os comandos que precisaria acionar.** Isso não é omissão, não é seletividade e não é sobrecarga: é **defeito de autoridade formal**, e reforça H4 — a ruptura da cadeia de comando —, que a seção 2 havia classificado como aninhada em H1. Depois deste achado, H4 merece ser reexaminada como hipótese autônoma.
 

@@ -521,7 +521,11 @@ def main():
         # em 11/12/2026 e LIDO EM PARTES na mesma data. Documental segue 25 / 7.092.
         # 105 -> 106 PDFs, 14.991 -> 15.025 paginas em 13/12/2026: entra MEYER e STAGGENBORG
         # (1996), referencial sobre contramovimento, por PDF do JSTOR. Nao e item da camada A.
-        BASE = (106, 15025, 25, 7092)
+        # 106 -> 107 PDFs, 15.025 -> 15.075 paginas, 25 -> 26 documentais, 7.092 -> 7.142
+        # em 13/12/2026: entra o DODF nº 2 de 03/01/2023 (decreto de 02/01/2023, nomeacoes
+        # e exoneracoes da cupula da SSP-DF), baixado do arquivo oficial, porque a varredura
+        # de 30/09 nao o achou. Lido em parte: p. 13 e p. 23 integrais, o resto por busca.
+        BASE = (107, 15075, 26, 7142)
         if (n, total, doc_n, doc_total) != BASE:
             falhas.append("corpus mudou: {} PDFs / {} páginas, {} documentais / {} p. "
                           "(era {} / {}, {} / {}) — mova a linha de base com a "

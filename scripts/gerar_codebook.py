@@ -534,6 +534,17 @@ PROCEDENCIA["Fontes/02_T-1_Articulacao/DODF-003_Decreto-03-01-2023_Ajudancia-de-
     "Gabinete, que é apoio pessoal do secretário e não a estrutura de planejamento. Ancora a "
     "divergência registrada em PT-18A.",
 )
+# DODF 002: entrou em 13/12/2026, porque a conferência corrigiu a varredura de 30/09, que
+# não achou os atos do decreto de 02/01/2023. Ainda não ancora registro.
+PROCEDENCIA["Fontes/02_T-1_Articulacao/DODF-002_Decreto-02-01-2023_Cupula-SSPDF_2023-01-03.pdf"] = (
+    "Diário Oficial do Distrito Federal — portal oficial dodf.df.gov.br", "oficial",
+    "DODF nº 002, de 03/01/2023, 50 p. Seção II, p. 13: decreto de 02/01/2023 com seis atos da "
+    "SSP-DF — nomeia Fernando de Sousa Oliveira secretário executivo e exonera Milton Rodrigues "
+    "Neves; nomeia Marília Ferreira de Alencar e exonera George Estefani de Souza do Couto da "
+    "Subsecretaria de Inteligência; nomeia Ricardo Borda D'Agua de Almeida Braga e exonera Heitor "
+    "da Costa Antunes da Subsecretaria de Ensino e Gestão de Pessoas. Não ancora registro ainda; "
+    "a ancoragem de PT-18A por este documento é decisão de codificação.",
+)
 
 # Cânone de mecanismos, acrescentado à mão em 29/09/2026: a triagem dos DOIs das
 # sínteses (item 23 da agenda) mostrou que as obras de que o codebook toma o

@@ -2,20 +2,20 @@
 
 > **Peça gerada por `scripts/gerar_registro_leitura.py`. Não edite à mão.** É a resposta a um defeito com data: em 21/10/2026 eu relatei seis verbetes como *"lidos-a-ler"* e **os seis estavam lidos**, porque copiei uma lista de 30/09 do documento que **pedia** a leitura em vez de abrir o que a **registrava**. O estado de leitura vivia em prosa espalhada por sete documentos, e nada no ciclo conferia.
 
-**140 peças no corpus. 82 com estado MEDIDO, 58 com estado DECLARADO.**
+**141 peças no corpus. 82 com estado MEDIDO, 59 com estado DECLARADO.**
 
 ## 1. Como o estado é estabelecido — e a maior parte não é declarada
 
 | Origem | Quantas | Como |
 |:--|--:|:--|
 | **MEDIDO** | 82 | a peça **ancora registro** com `fonte_pagina`, e o passo 9 do ciclo confere a transcrição contra a folha do PDF. Leitura parcial **demonstrável**, não afirmada |
-| **DECLARADO** | 58 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
+| **DECLARADO** | 59 | a peça **não ancora registro**: informa o desenho sem sustentar dado. O estado vive em `data/estado_de_leitura.json`, que é dado e não prosa |
 
 | Estado | Peças |
 |:--|--:|
 | `ILEGIVEL` | 1 |
 | `LIDO_INTEGRAL` | 41 |
-| `LIDO_PARCIAL` | 96 |
+| `LIDO_PARCIAL` | 97 |
 | `NAO_LIDO` | 2 |
 
 **Vocabulário.** `LIDO_INTEGRAL` · `LIDO_PARCIAL`, com o que foi lido · `NAO_LIDO` · `ILEGIVEL`, no corpus e sem camada de texto · `NAO_DECLARADO`, quando **nenhum documento do repositório registra o estado** — é confissão, não suposição.
@@ -43,6 +43,7 @@
 | `TRF4_Revista-97_Acordao-ACr-5046512-94_2018-01-24.pdf` | 657 | **LIDO_PARCIAL** | MEDIDO | ancora 2 registro(s) com 5 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `TSE_RCand-0600903-50_Acordao_2018-09-01.html` | 0 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 3 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `DODF-001_Decreto-01-01-2023_Nomeacao-Torres-SSPDF_2023-01-02.pdf` | 66 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 8 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
+| `DODF-002_Decreto-02-01-2023_Cupula-SSPDF_2023-01-03.pdf` | 50 | **LIDO_PARCIAL** | DECLARADO | lida em PARTE, 50 p., paginação impressa igual à do PDF. Lidas por extração de texto: p. 13 (decreto de 02/01/2023 com os seis atos da SSP-DF) e p. 23 (portarias da SSP-DF, com as assinaturas de Júlio Danilo e Milton Rodrigues Neves). O restante foi pesquisado por texto, sem leitura integral: a busca pelos seis nomes, por PMDF e por 'Operações Integradas' não achou ato sobre eles fora da p. 13. Baixada do arquivo oficial do DODF em 13/12/2026; SHA-256 1014c6166fb06239de3f475707bd23703263b7ff988f228d67a6c6e47c8a3138. | docs/PENDENCIAS-ANALITICAS.md |
 | `DODF-003_Decreto-03-01-2023_Ajudancia-de-Ordens-SSPDF_2023-01-04.pdf` | 66 | **LIDO_PARCIAL** | MEDIDO | ancora 1 registro(s) com 8 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `PGR_Denuncia_PET-12100_Nucleo-1_2025-02-18.pdf` | 272 | **LIDO_PARCIAL** | MEDIDO | ancora 4 registro(s) com 12 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |
 | `GDF-SSP_Relatorio-Interventor-Federal_Cappelli_2023-01-27.pdf` | 62 | **LIDO_PARCIAL** | MEDIDO | ancora 6 registro(s) com 27 folha(s) citada(s); o passo 9 do ciclo confere a transcrição contra a folha | o próprio codebook (`fonte_pagina`) |

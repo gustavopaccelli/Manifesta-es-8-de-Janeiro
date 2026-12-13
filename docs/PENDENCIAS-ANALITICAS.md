@@ -19,10 +19,10 @@ Está fora do codebook de propósito. Codebook guarda dados; isto guarda pergunt
 | Codebook | **105 sub-eventos × 18 campos** — JSON, CSV e XLSX gerados de uma fonte única, com zero divergências. Zero vazios em `mecanismo_causal` e em `autonomia_movimento` |
 | Classes de verificação | **72 em fonte primária** · 32 confirmados por outra via · **0 a verificar** · 1 inferência declarada. O critério das três condições está escrito em `metadados.vocabulario_status_classe` desde 25/10/2026 |
 | Ancoragem documental | **105 de 105 registros** com arquivo vinculado · 105 com página ou localizador estrutural · 105 com transcrição literal no campo. Nenhum registro sem arquivo. |
-| Corpus | **140 peças / 15.025 p.** no manifesto, em 15 eixos — 106 PDFs e 34 âncoras não-PDF, estas conferidas por arquivo inteiro desde 25/10/2026. Da documental: **59 peças / 7.092 p.**; de literatura: 81 peças |
+| Corpus | **141 peças / 15.075 p.** no manifesto, em 15 eixos — 107 PDFs e 34 âncoras não-PDF, estas conferidas por arquivo inteiro desde 25/10/2026. Da documental: **60 peças / 7.142 p.**; de literatura: 81 peças |
 | Figuras | SVG da cadeia causal e cronologia navegável. **São a única parte do aparato escrita à mão**, e duas guardas as cobrem: o passo 13 confere que todo registro do codebook aparece na figura, e a tabela-espelho do passo 8 confere o **nome do mecanismo** de cada ponto contra o campo — com linha de base em zero divergências |
 | Verificação | `bash scripts/ciclo.sh` — **18 passos**: 11 geradores e 7 conferidores, entre eles as **12 checagens estruturais**. Toda linha de base reprova com código de saída ≠ 0; nenhuma apenas avisa |
-| Controle de versão | git desde **20/09/2026**, 181 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 13/12/2026 |
+| Controle de versão | git desde **20/09/2026**, 182 commits, **remoto PÚBLICO** em `gustavopaccelli/Manifesta-es-8-de-Janeiro.git` — e é por ele ser público que os PDFs do corpus saíram do versionamento em 21/10/2026. Último commit: 13/12/2026 |
 | Tarefas abertas | **3** — 10, 28, 16. A lista vive na seção *Ordem de ataque*, gerada pelo passo 5, e 35 tarefas estão fechadas |
 | Decisões pendentes | **0**, em 0 naturezas. A lista vive na seção *Decisões pendentes*, no fim deste arquivo, gerada pelo passo 6 |
 | **Redação do artigo** | **não iniciada — por decisão, é o último item da fila.** Desde 25/10/2026 ela não tem mais pré-requisito de dado: a tarefa 26 fechou e não há decisão de campo aberta no codebook. **Começá-la é decisão do pesquisador** |
@@ -1147,11 +1147,13 @@ Mas entra **H6 — descontinuidade administrativa**, e ela é a rival mais forte
 
 CPMI p. 874: **Fernando de Sousa Oliveira, no comando da SSP-DF no dia 8, tinha o nome ainda não publicado no DODF** — era "apenas um '**funcionário de fato**'" —, disse não ter sido apresentado formalmente "sequer ao governador, muito menos aos comandantes das forças", e teve a nomeação publicada só em **9 de janeiro**, início das férias formais de Torres.
 
+> **Correção de 13/12/2026.** A publicação que este item descreve não se sustenta: o Diário Oficial nº 2, de 03/01/2023, p. 13, publicou a nomeação de Fernando de Sousa Oliveira como secretário executivo, antes do dia 8. O depoimento que a CPMI registra, de que ele não foi apresentado formalmente aos comandantes, não é contradito pelo Diário Oficial. A conclusão seguinte depende dessa premissa, e mantê-la, revisá-la ou retirá-la é decisão sua.
+
 **Quem estava na cadeira não tinha autoridade formal sobre os comandos que precisaria acionar.** Não é omissão, não é seletividade, não é sobrecarga: é **defeito de autoridade formal**, e reabre H4 como hipótese autônoma, não mais aninhada em H1.
 
 ### 28.3 O que a tarefa 22 mudou, e o que não
 
-**Não fechou a questão: trocou a pergunta.** Não é mais "o subdimensionamento prova omissão?", e sim "**a desorganização do escalão de planejamento em 02-03/01 explica o dispositivo do dia 8 sem recurso a dolo?**". A resposta depende de quais foram as exonerações de 03/01 e de quem as assinou — que o **anexo 14** do relatório do interventor nomeia e o corpus não tem.
+**Não fechou a questão: trocou a pergunta.** Não é mais "o subdimensionamento prova omissão?", e sim "**a desorganização do escalão de planejamento em 02-03/01 explica o dispositivo do dia 8 sem recurso a dolo?**". A resposta depende de quais foram as exonerações de 03/01 e de quem as assinou — que o **anexo 14** do relatório do interventor nomeia e o corpus não tem. *Correção de 13/12/2026: quais foram as exonerações de 03/01 está no DODF nº 2, p. 13, que o corpus agora tem; o decreto é do governador e não declara motivo.*
 
 ### 28.4 Três fatos novos, e nenhum está no codebook
 
@@ -1160,7 +1162,7 @@ Conferido: `02/01/2023`, `DODF`, `funcionário de fato` e `férias formais` têm
 
 ### 28.5 A 24 avançou dentro do corpus — a descontinuidade é demonstrável
 
-O anexo 14 **não está no PDF**: o relatório lista quinze anexos na p. 61 e termina na 62. Mas a CPMI documenta a descontinuidade em três lugares, e eles bastam para firmar H6 como hipótese séria:
+O anexo 14 **não está no PDF**: o relatório lista dezessete anexos nas pp. 61 e 62. Mas a CPMI documenta a descontinuidade em três lugares, e eles bastam para firmar H6 como hipótese séria:
 
 - **p. 834** — Fernando de Sousa Oliveira "afirmou que **não houve qualquer repasse de informações ou transição no período**";
 - **p. 1070** — o coronel Naime declara que "**todos os grupos referentes à Polícia Militar [...] estavam silenciados** durante o período de sua licença", e que o seu substituto "negou ter recebido qualquer informação, **porque não participava dos grupos 'Perímetro', 'Difusão' ou 'Sisp'**";
@@ -1199,9 +1201,13 @@ Os itens 23 e 25 desta agenda dizem "31 dos 82 registros" ao descrever a cobertu
 ---
 
 
-## 30. Tarefas 24 e 13 — o Diário Oficial contraria o interventor, e uma expressão não estava na fonte — ✅ 30/09/2026
+## 30. Tarefas 24 e 13 — a varredura do Diário Oficial errou em 03/01 (corrigido em 13/12/2026), e uma expressão não estava na fonte — ✅ 30/09/2026
 
 ### 30.1 Tarefa 24: a varredura do DODF
+
+> **Correção de 13/12/2026.** A varredura abaixo errou para o dia 03/01. O Diário Oficial nº 2, de 03/01/2023, p. 13, publica um decreto de 02/01/2023 com seis atos da SSP-DF: nomeia Fernando de Sousa Oliveira secretário executivo e exonera Milton Rodrigues Neves do mesmo cargo; nomeia Marília Ferreira de Alencar para a Subsecretaria de Inteligência, no lugar de George Estefani de Souza do Couto; nomeia Ricardo Borda D'Agua de Almeida Braga para a Subsecretaria de Ensino e Gestão de Pessoas, no lugar de Heitor da Costa Antunes. O arquivo está no corpus, em `Fontes/02_T-1_Articulacao/DODF-002_Decreto-02-01-2023_Cupula-SSPDF_2023-01-03.pdf`. A troca de ocupantes de cargos centrais **se confirma** no Diário Oficial. O relatório (p. 36) diz que Fernando foi nomeado "no dia 03.01.2023": o decreto é de 02/01, e a publicação, de 03/01. A varredura registrou três decretos; são quatro. O registro não diz o texto pesquisado nem o modo da busca, e por isso não consigo dizer por que ela deu zero para os nomes e para a Subsecretaria de Inteligência em 02 e 03/01.
+>
+> A CPMI (p. 874) afirma que o nome de Fernando não havia sido publicado no DODF no dia 8, e que a nomeação oficial sairia somente no dia 9. O nº 2 contradiz a primeira afirmação. A edição ordinária de 09/01 (nº 6) não traz nenhum ato dele; edições extraordinárias não foram verificadas.
 
 Portal oficial `dodf.df.gov.br`, 02 a 09/01/2023, **todas as seções, 1.740 matérias em 177 páginas**. Atos de pessoal da SSP-DF encontrados: **três**.
 
@@ -1708,7 +1714,7 @@ Você delegou a decisão. **Gohn (2019) fecha PARCIALMENTE a tarefa 10, e num n�
 | 20 | ~~Escrever as hipóteses rivais de PT-28~~ — H3 e H5 refutadas com evidência já ancorada; H2 sobrevive e relocaliza o ônus | 27 | ✅ 30/09 |
 | 22 | ~~Datar a posse de Torres na SSP-DF~~ — 02/01/2023, em duas fontes; H2 enfraquece e entra H6 | 28 | ✅ 30/09 |
 | 23 | ~~Codificar os três fatos novos~~ — **PT-18A**, registro próprio; codebook a 83 | 29 | ✅ 30/09 |
-| 24 | ~~Obter os atos de 02-03/01/2023~~ — DODF varrido; a troca de "cargos centrais" **não se confirma** | 30.1 | ✅ 30/09 |
+| 24 | ~~Obter os atos de 02-03/01/2023~~ — DODF de 02 a 09/01 varrido em 30/09, que achou três decretos e não os do nº 2; o nº 2, de 03/01/2023, lido em 13/12/2026: a troca de "cargos centrais" **se confirma** (p. 13). A varredura de 30/09 errou; ver 30.1 | 30.1 | ✅ 30/09 |
 | 13 | ~~Decidir o "Conclusão dos julgamentos" de PT-61~~ — a expressão **não estava no balanço**; reformulada | 30.2 | ✅ 30/09 |
 | 14 | ~~Codificar a camada $T_{-1}$ conjuntural~~ — **6 de 7** codificados na fonte com página, em **quatro** rodadas: a camada conjuntural **brasileira inteira**, de junho de 2013 à pandemia. A segunda rodada tirou a descontinuidade 2013→2015 do codebook; a terceira executou os oito encaminhamentos, renomeou dois mecanismos e **tirou de PT-02 a "tolerância policial", que a leitura contradisse**; a quarta fechou PT-06 e **retificou o mecanismo dele** — a infraestrutura informacional antecede a pandemia. Resta contextual só **PT-08**, e a lacuna dele é literatura comparada sobre o Capitólio | 31, 32, 34, 35 | ✅ 04/10 |
 | 15 | ~~Higiene do repositório: licença, remoto, `.backup_pre_lula/`, ponteiros no JSON~~ — executada, e era **mais apuração que decisão**: o que havia para decidir já estava decidido pelo conteúdo do corpus. **27 das 40 peças de literatura não podem ser redistribuídas**, e os PDFs estão no histórico do git — o remoto público deste repositório não existe. Nasceram daí o `MANIFESTO-CORPUS.csv` com SHA-256 e rota de obtenção, a **checagem 8** do ciclo, `exportar_aparato.py` e `LICENCA-E-DISTRIBUICAO.md`. **O que restou não é tarefa, é decisão sua:** a licença da sua obra (46.6), o backup versionado e o folder de 37,4 MB em 6 páginas (46.5) | 46 | ✅ 13/10 |

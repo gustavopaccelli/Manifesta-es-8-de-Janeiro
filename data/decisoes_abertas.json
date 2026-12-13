@@ -1,7 +1,7 @@
 {
   "_leia_me": "LEDGER DAS DECISOES DO PESQUISADOR, criado em 27/10/2026 (item 90). Fonte da verdade da secao 'Decisoes pendentes' de docs/PENDENCIAS-ANALITICAS.md, que e GERADA por scripts/gerar_decisoes.py entre marcadores HTML. Nao editar a secao a mao: o ciclo sobrescreve. A razao de existir: as pendencias viviam nas secoes 'O que isto deixa' de cada item da agenda, que sao INSTANTANEOS DATADOS e nao lista viva -- em 25/10/2026 a colheita item a item devolveu oito pendencias ja resolvidas por itens posteriores. O defeito nao era a prosa: era NAO HAVER UM LUGAR UNICO ONDE VIRAR O BIT. As secoes de cada item ficam como estao, porque sao o registro do que se sabia naquele dia; esta secao e o que vale hoje. ATENCAO AO ESCREVER AQUI: os campos de PROSA sao lidos pelo pesquisador na agenda, e vao ACENTUADOS. Comentario de codigo neste repositorio vai sem acento; prosa para ele, nunca.",
   "_limite_declarado": "Este ledger conserta a COPIA, nao o JUIZO. Ele da um lugar unico para registrar que uma decisao saiu, e deriva a contagem; ele NAO detecta sozinho que uma decisao foi resolvida noutro item. Isso continua sendo leitura humana, e a guarda G-A existe para que ao menos o PONTEIRO nunca aponte para secao inexistente.",
-  "revisada": "09/12/2026",
+  "revisada": "13/12/2026",
   "antes": [
     "**As decisões abaixo são suas, e nenhuma delas bloqueia as tarefas abertas.** A lista é gerada de `data/decisoes_abertas.json`: **fechar uma decisão é virar um campo**, e a contagem acompanha. **O que não está aqui não está pendente** — as seções *\"O que isto deixa\"* de cada item da agenda são o registro do que se sabia naquele dia, e várias delas foram resolvidas por itens posteriores.",
     "**A ordem não é de prioridade, e sim de natureza.** Dentro de cada grupo, a ordem é a de nascimento."
@@ -180,23 +180,21 @@
     },
     {
       "id": "hipotese-federal-pt20a",
-      "estado": "aberta",
+      "estado": "decidida",
       "natureza": "hipótese do registro",
-      "o_que": "**Enunciar uma hipótese federal para PT-20A.** O ato é do GSI, fora das hipóteses centradas no DF. Três alternativas foram propostas em 13/12/2026 e aguardam escolha do pesquisador.",
+      "o_que": "**Enunciar uma hipótese federal para PT-20A.** O ato é do GSI, fora das hipóteses centradas no DF. **DECIDIDA em 13/12/2026, pelo pesquisador, por delegação (\"Resolva as duas com a sua recomendação\"): fronteira de competência entre o GSI e a SSP-DF**, enunciada no `mecanismo_causal` de PT-20A, com o que ela prevê e o que falta ao corpus. As outras duas alternativas ficam como rivais a testar: a rotina de coordenação federal, pela dispensa em fins de semana anteriores, e a desmobilização política de transição, que exigiria uma instrução política que o corpus não atribui a ninguém. **É recomendação aceita, não achado:** a razão que o GSI deu para a dispensa não está no corpus.",
       "onde": "27",
       "nasceu": "13/12/2026",
-      "quando": "",
-      "depende": "escolha do pesquisador entre as alternativas"
+      "quando": "✅ 13/12/2026 — fronteira de competência, enunciada em PT-20A; as rivais ficam para teste"
     },
     {
       "id": "pt19b-classe-rival",
-      "estado": "aberta",
+      "estado": "decidida",
       "natureza": "classe e rival",
-      "o_que": "**Dar classe de teste e rival a PT-19B.** PT-19B ainda não tem classe nem rival. Interpretações propostas em 13/12/2026 aguardam escolha do pesquisador.",
+      "o_que": "**Dar classe de teste e rival a PT-19B.** **DECIDIDA em 13/12/2026, pelo pesquisador, por delegação: teste de inferência de sobra (hoop test) contra a rival de descontinuidade administrativa (H6).** A evidência passa e confirma pouco, porque a não conversão do alerta é prevista também pela omissão dolosa, e a separação entre H6 e H1 fica para os atos de 02 e 03/01, que o corpus não tem. Descartada a classe de *smoking gun*, porque a evidência não é única da H6. Uma perna da rival cai: o alerta chegou ao topo da SSP-DF.",
       "onde": "2",
       "nasceu": "13/12/2026",
-      "quando": "",
-      "depende": "escolha do pesquisador entre as interpretações"
+      "quando": "✅ 13/12/2026 — hoop test contra H6, declarado no registro de PT-19B"
     }
   ],
   "depois": [

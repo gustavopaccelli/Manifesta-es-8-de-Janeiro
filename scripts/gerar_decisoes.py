@@ -102,9 +102,15 @@ def montar(d):
         out += [par, ""]
 
     n = len(abertas)
-    out += ["**São {} decisões abertas, em {} naturezas:** {}.".format(
-        PALAVRA.get(n, str(n)), PALAVRA.get(len(grupos), str(len(grupos))),
-        " · ".join("{} ({})".format(nat, len(xs)) for nat, xs in grupos)), ""]
+    if n:
+        out += ["**São {} decisões abertas, em {} naturezas:** {}.".format(
+            PALAVRA.get(n, str(n)), PALAVRA.get(len(grupos), str(len(grupos))),
+            " · ".join("{} ({})".format(nat, len(xs)) for nat, xs in grupos)), ""]
+    else:
+        # Sem nenhuma aberta, a frase de contagem diz "nenhuma" em minúscula de
+        # propósito: a prova negativa 2 procura essa palavra na saída.
+        out += ["**Decisões abertas: nenhuma.** Todas as decisões do ledger estão "
+                "decididas; a lista abaixo é a das decididas.", ""]
 
     for nat, xs in grupos:
         out += ["### " + nat[0].upper() + nat[1:], "",
@@ -178,27 +184,40 @@ def autoteste():
 
     # Prova negativa 2: decidir uma decisão tira-a da lista aberta E muda a
     # contagem — é o defeito que esta peça existe para matar.
-    copia = json.loads(json.dumps(d))
+    # Quando o ledger real não tem nenhuma aberta (como em 13/12/2026, depois de
+    # fechar as duas últimas), a prova usa uma aberta SINTÉTICA: o que se testa
+    # é o mecanismo, e ele não pode depender de haver pendência real.
+    base = json.loads(json.dumps(d))
+    if not any(x["estado"] == "aberta" for x in base["decisoes"]):
+        base["decisoes"].append({
+            "id": "prova-sintetica", "estado": "aberta", "natureza": "prova",
+            "o_que": "**Decisão sintética**, só para a prova negativa 2.",
+            "onde": "2", "nasceu": "13/12/2026", "quando": ""})
+    copia = json.loads(json.dumps(base))
     viva = next(x for x in copia["decisoes"] if x["estado"] == "aberta")
     viva.update(estado="decidida", quando="✅ 99/99")
-    antes = montar(d)
+    antes = montar(base)
     depois = montar(copia)
-    n0 = len([x for x in d["decisoes"] if x["estado"] == "aberta"])
+    n0 = len([x for x in base["decisoes"] if x["estado"] == "aberta"])
     assert PALAVRA.get(n0) in antes and PALAVRA.get(n0 - 1) in depois, \
         "a contagem não seguiu o estado"
     assert viva["o_que"][:60] not in depois.split("### Decididas")[0], \
         "a decisão fechada continua na lista aberta"
 
-    # Prova negativa 3: decidida sem data é pega.
+    # Prova negativa 3: decidida sem data é pega. A decisão da cópia perde a
+    # data ANTES da prova: sem isso, a prova passava sempre, porque a mensagem
+    # "a decidida sem data passou" também contém "sem data".
     copia = json.loads(json.dumps(d))
     copia["decisoes"][0]["estado"] = "decidida"
+    copia["decisoes"][0].pop("quando", None)
     try:
         for x in copia["decisoes"]:
             if x["estado"] == "decidida":
                 assert x.get("quando"), "decidida sem data: " + x["id"]
-        raise AssertionError("a decidida sem data passou")
     except AssertionError as erro:
         assert "sem data" in str(erro), erro
+    else:
+        raise AssertionError("a decidida sem data passou")
 
     bloco = montar(d)
     assert bloco.startswith("## Decisões pendentes — revista em ")

@@ -18,20 +18,20 @@ Reconstruir, por *process tracing*, a cronologia causal do 8 de janeiro de 2023 
 - **Ciclo:** verde. Última linha do log: `== OK — ciclo completo sem falhas`.
 - **Git:** `main` em `53f8562`, igual a `origin/main`, com a árvore limpa. Commits desta data: `78d95bf` (saída do ciclo e este handoff) e `53f8562` (procedência do livro de 2016: envio do autor). Ver a fricção do contador na seção 5. A cópia do livro de 2016 que apareceu na raiz em 13/12 foi para a Lixeira no mesmo dia (seção 5, item 5).
 - **Corpus:** 139 peças: 105 PDFs (14.991 p.) e 34 âncoras não-PDF. Documental: 59 peças, sendo 25 PDFs (7.092 p.). Literatura: 80 peças. Cifras de `README.md`, linha 32, e da linha de base da checagem 6.
-- **Codebook:** 105 registros. A classe de teste fica no texto de `mecanismo_causal`, por convenção, porque não há coluna para ela. PT-18 e PT-20A têm `CLASSE DE TESTE`, como smoking gun contra a rival de seletividade. PT-28 declara as duas rivais. **PT-19B continua sem classe e sem rival.**
+- **Codebook:** 105 registros. A classe de teste fica no texto de `mecanismo_causal`, por convenção, porque não há coluna para ela. PT-18 e PT-20A têm `CLASSE DE TESTE`, como smoking gun contra a rival de seletividade. PT-28 declara as duas rivais. **PT-19B recebeu classe e rival em 13/12: teste de inferência de sobra (hoop test) contra a H6.**
 - **Camada A:** 44 linhas. Estado: 39 LIDO, 2 FICHA e 3 IMPEDIDO. Rota: 42 CORPUS e 2 FECHADO.
 - **Ordem de ataque (gerada):** 3 tarefas abertas, na ordem 10, 28 e 16.
   - **10:** obter os textos que o mapa de Gohn (2019) nomeia. O cânone foi reduzido pelo pesquisador em 10/12/2026 a dois livros: Solano (org.) e Campos Mello.
   - **28:** ler e julgar o conjunto da ACLED que o pesquisador pode fornecer.
   - **16:** a redação. Depende das tarefas 3, 4, 5, 6, 9 e 10, e a 10 é a única ainda aberta entre elas. Vem depois da 28 na ordem.
-- **Decisões pendentes (gerada):** 1, `higiene-historico`.
-- **Decisões do pesquisador fora do ledger:** existem só nesta conversa. Pôr uma delas no ledger muda a contagem, e isso é decisão dele.
-  - (a) Enunciar uma hipótese federal para PT-20A, que é ato do GSI e não cabe nas hipóteses centradas no DF.
-  - (b) Se a menção "(hoop test)" no registro de PT-28 deve ser escrita por extenso.
+- **Decisões pendentes (gerada):** nenhuma aberta depois de 13/12. O autoteste de `scripts/gerar_decisoes.py` passou a provar a contagem com uma aberta sintética (§5, item 13).
+- **Decisões do pesquisador:** (a) e (e) foram decididas em 13/12, por delegação, e estão no ledger. (b) e (d) já estavam lá. (c) foi resolvida pela procedência (§5, item 5).
+  - (a) **Decidida em 13/12, por delegação:** fronteira de competência entre o GSI e a SSP-DF, enunciada no registro de PT-20A. As rivais, rotina federal e desmobilização política, ficam para teste.
+  - (b) Se a menção "(hoop test)" no registro de PT-28 deve ser escrita por extenso. Decidida: por extenso.
   - (c) ~~Origem documentada da cópia do livro de 2016~~ **Resolvida em 13/12:** o pesquisador declarou que veio de envio do autor. O registro de `PROCEDENCIA` foi reescrito em `53f8562`.
-  - (d) Aceitar ou não a leitura de seletividade como teoria de dimensionamento. A classe de PT-18 e PT-20A depende dela.
-  - (e) Dar classe e rival a PT-19B.
-- **Anexo 14 do relatório do interventor:** não está no corpus. Ele nomeia os atos de 02 e 03/01/2023, que são o que separa H1 de H6. A pergunta sobre ele foi feita em 11/12/2026 e não foi respondida. **Não a repita, a menos que o pesquisador traga o assunto.**
+  - (d) Aceitar ou não a leitura de seletividade como teoria de dimensionamento. Aceita pelo pesquisador; a classe de PT-18 e PT-20A depende dela.
+  - (e) **Decidida em 13/12, por delegação:** teste de inferência de sobra (hoop test) contra a H6, no registro de PT-19B.
+- **Anexo 14 do relatório do interventor:** não está no corpus. Ele nomeia os atos de 02 e 03/01/2023, que são o que separa H1 de H6. Procurado em 13/12/2026, a pedido do pesquisador: não foi localizado em buscas abertas nem nas páginas lidas. O Congresso em Foco fala em 15 documentos anexos e a Folha PE, em 17; a contagem não confere. A Carta Capital publica um PDF do relatório, `1-RELATÓRIO-FINAL.pdf`, em https://www.cartacapital.com.br/wp-content/uploads/2023/01/1-RELAT%C3%93RIO-FINAL.pdf, que não foi aberto para ver se traz anexos. Se não trouxer, o Anexo 14 não está em fonte aberta que eu tenha achado; o pesquisador pode baixar e disponibilizar.
 
 ## 3. Arquivos envolvidos
 
@@ -48,7 +48,8 @@ Reconstruir, por *process tracing*, a cronologia causal do 8 de janeiro de 2023 
 | `docs/PENDENCIAS-ANALITICAS.md` | Agenda: §27.4 à mão; painel, ordem e decisões gerados | §27.4 editado; o resto é gerado |
 | `data/ordem_de_ataque.json` | Ledger de tarefas | Gera a seção *Ordem de ataque* |
 | `data/decisoes_abertas.json` | Ledger de decisões | Gera a seção *Decisões pendentes* |
-| `data/estado_de_leitura.json` | Censo de leitura: `_leia_me`, `pecas`, `fora_do_corpus` | Editado: livro de 2016 como LIDO_PARCIAL |
+| `data/estado_de_leitura.json` | Censo de leitura: `_leia_me`, `pecas`, `fora_do_corpus` | Editado: livro de 2016 como LIDO_INTEGRAL (13/12) |
+| `scripts/gerar_decisoes.py` | Seção de decisões pendentes da agenda; autoteste com três provas negativas | Editado em 13/12: sem aberta, a contagem diz "nenhuma"; prova 3 corrigida (§5, item 13) |
 | `data/processed/camada_a_acesso.csv` | Planilha da camada A | Gerado à mão por `localizar_camada_a.py`; o ciclo não o regera |
 | `data/processed/triagem_dois.csv` | Triagem dos DOIs; CRLF e BOM, que devem ser preservados | Editado: linha do livro de 2016 |
 | `scripts/gerar_codebook.py` | `PROCEDENCIA`, linha 555 | Editado: procedência do livro de 2016 |
@@ -104,6 +105,8 @@ Cada falha traz a causa e o estado. Os itens abertos estão marcados.
 
 12. **FALHA: conceito trocado em documento antigo.** `docs/analise/09_CONCEITO-MECANISMO.md` confundiu "singularidade" com o *level of operation* do livro de 2016. *Por quê:* usei o conceito sem conferi-lo na fonte. *Estado:* corrigido com errata em `9a66507`.
 
+13. **FALHA: autoteste que não podia falhar.** A prova negativa 3 de `scripts/gerar_decisoes.py` passava sempre, porque a mensagem "a decidida sem data passou" contém "sem data", e a prova 2 exigia uma decisão aberta, que deixou de existir quando (a) e (e) foram decididas. *Por quê:* a prova foi escrita sobre o ledger de um dia, e não sobre o mecanismo. *Estado:* corrigido em 13/12. A prova 3 tira a data da cópia antes de testar, e a prova 2 usa uma aberta sintética quando o ledger não tem nenhuma.
+
 **Pendência menor, não falha:** na camada A, a coluna `ano` da linha de Motta continua com 2014, que é a data on-line. A linha traz nota explicando, e a citação é 2015. Decidir se a coluna deve seguir a citação é do pesquisador.
 
 **Fricções conhecidas**, que não são falhas, mas vão voltar:
@@ -115,6 +118,8 @@ Cada falha traz a causa e o estado. Os itens abertos estão marcados.
 ## 6. Próximo passo
 
 **A cópia da raiz já foi para a Lixeira em 13/12**, depois de conferido o SHA-256 contra a de Fontes. **A origem da cópia de Fontes já foi declarada** (envio do autor) e registrada em `53f8562`.
+
+**Pendente do pesquisador:** baixar o PDF indicado no §2 e disponibilizá-lo, se quiser que eu confira se ele traz o Anexo 14.
 
 **Próximo passo:** a convenção do inventário `Fontes/LEIA-ME_fontes.md` (item 4), que é decisão do pesquisador sobre como nomear os eixos. Antes de qualquer commit, rode `bash scripts/ciclo.sh` e leia a última linha. A decisão sobre trocar a cópia por edição da editora ou de biblioteca continua aberta, e destrava a conferência das citações de PT-28.
 
